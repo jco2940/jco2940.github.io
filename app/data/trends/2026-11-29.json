@@ -2,6 +2,931 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "theshadowoftotalitarianismonthekeyboard",
+   "title": "The Shadow of Totalitarianism on the Keyboard",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYjg0S2U1TGNwM0ZuVTZxMGlGMnBZbWpnWjllRGc1UG44c1BVOTZrMEM1U2ZNU2dhN01lb01LUE84VTNySllLRE1UeDJCWThiWHJNWkEyTzc2NEV4WXBnZUU2c2poYVZRc2ZEb1BFMFY5SjdFQ3QweEZ5a2tfQ1Z1bUpyTVdzQTg?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-11-29T14:56:48.000Z",
+   "fields": [],
+   "summary": "키보드에 나타난 전체주의의 그림자"
+  },
+  {
+   "id": "howdidnorthkoreaattainworldclassstatusinhacking",
+   "title": "How did North Korea attain world-class status in hacking?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMkVUUmRvNmlCTHlmbkhOeUIzUUtWbmFDTG91UGxnMzhUMzlVZ3NCUEd2dWExY2gycUxkYTJfT0VNSV9mYmVBMl84ZGtmbDhrdEhiT2pRQUpPU3Y0VEFHNEJYQkdzamUwd0lncFRYb3lBajV0NFlGOHlrWDZtZm1FMFJBMnFrcDJQZVRMU1JiNG1ENV8wMXZn?oc=5",
+   "source": "The Business Standard",
+   "country": "US",
+   "published": "2026-11-29T14:55:00.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "북한은 어떻게 해킹 분야에서 세계 최고 수준에 이르렀나?"
+  },
+  {
+   "id": "キーボード上の全体主義の影朝鮮コラム",
+   "title": "キーボード上の「全体主義」の影【朝鮮コラム】",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUkxiMkRVY1FoOTVaMnh0V1JmV0RORERZNjhlMldhcm10LVhWcGRZSFQ1ekkteElUd3NBS3pfa2VPVFA2bVVSNjZFczhKQzlKNzhLb2JRQU54cEM1clpzLVN4WDZReS1oWUlYckVnc0xBQUlYQTZDajdwX0IyVnhCTg?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-11-29T14:55:00.000Z",
+   "fields": [],
+   "summary": "키보드상의 「전체주의」의 그림자【조선칼럼】"
+  },
+  {
+   "id": "northkoreaskimcouldmeetchinasxiinearlydecemberreport",
+   "title": "North Korea’s Kim could meet China’s Xi in early December: Report",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdW5qVC1MYkZHU2QxUEt1aVBycVVoMFJDb2JyLTZXT0xOQ0xIeFUxRnNRQTRHbDh3RUJCbHd0RXM1bE94dnpta09jbmY2UEFmbEF4bTlmYXlUSGdMZ0hwZWpBbWNSOTJ5OFNBUGEyajNJOXRHODVudllJak1SZF8zeE03aGxXYTNyaEQwRkFkZ3JHNjBuWno3R19uMWdlODFRZWNsbXJsSGNzZlVTNGQ5OA?oc=5",
+   "source": "Saudi Gazette",
+   "country": "US",
+   "published": "2026-11-29T14:54:00.000Z",
+   "fields": [],
+   "summary": "북한 김 위원장, 12월 초 시진핑 회담 가능성"
+  },
+  {
+   "id": "securitycrisisrootarmyslackofwilltofight",
+   "title": "Security Crisis Root? Army's Lack of 'Will to Fight'",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNEFhbUlGVmJBQ0hESDk4QjYxcDJsVHVnUTAyYmRsZDFLbWNQLXp4V3R0c3VVV1VHbjNOQ1JEUWdyY1YtUUI0b0NlQjViLXJNZkJJdUNZeTdSczlHNDlHOFNRTjRoOV9aWmFqeTRTbDVjV1ZtUkxiU1VLT1YwREgzWVpZYVBUc2c?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-11-29T14:50:17.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "안보위기의 뿌리? 육군의 '전투 의지' 부족"
+  },
+  {
+   "id": "キムユンドクが会った人安保危機の根源核でも同盟でもなく戦う意志なき軍隊",
+   "title": "【キム・ユンドクが会った人】安保危機の根源、核でも同盟でもなく「戦う意志」なき軍隊",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlBrdW04aHk0ZGY5M1llWWRyZ1AydDdsVl9wdUM0OFZlVHdvLXNYekdHN25kTElza1M1WGFPV1B6REloWk16QXNKekdRRmtaVlc3SzBXTlRCMEYyeTRXN0pnWERsYnlhM3RlckMxVzJacE1ZQkljRUNBSnhNcUpQMw?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-11-29T14:46:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "【김윤덕이 만난 사람】 안보위기의 근원, 핵도 동맹도 아닌 ‘싸울 의지’ 없는 군대"
+  },
+  {
+   "id": "кимченынможетпоехатьвкитайвначаледекабрясми",
+   "title": "Ким Чен Ын может поехать в Китай в начале декабря — СМИ",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82N2haZnhVLXdXTFc3c1lNWmtNaUd0ekl1azRIMUtTWjAwWldxazAybWFoQ0EzZkx4T3U4RUswWkk3SEx5RkdxeEdEdFhSVUYyNU42VXB4Tkp1XzRBVkhibklyVU8xVzdNNWRmS3lscGFlbHFITm9RT3ZVb0U?oc=5",
+   "source": "365Info.kz",
+   "country": "RU",
+   "published": "2026-11-29T14:41:07.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 12월 초 중국 방문할 듯 - 언론"
+  },
+  {
+   "id": "北朝鮮金総書記が近く訪中の可能性フェンス撤去も動向は依然不明",
+   "title": "北朝鮮・金総書記が近く訪中の可能性 フェンス撤去も動向は依然不明",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0taUtTY01SeXNKaUN3cUpud180aXpjSXpNN2Q0QnRyR1pqM2R4dFNHZGVXcV9KSUozMzFlZTF3YUxOTGkxM2ZWR2diYw?oc=5",
+   "source": "TVer",
+   "country": "JP",
+   "published": "2026-11-29T14:20:44.000Z",
+   "fields": [],
+   "summary": "북한·김 총서기가 가까이 방중할 가능성 울타리 철거도 동향은 아직 불명"
+  },
+  {
+   "id": "kimjongunpreparespossiblechinavisitforxisummit",
+   "title": "Kim Jong Un Prepares Possible China Visit for Xi Summit",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wdzRnR0dDT2I4NUdWTVpzQmlBSDItbmU1WXZpcDl5cnNFZkVmTDFBUVdPR2hvN3c5WVJVeDdoTzRoMDhHNnBGYXhNRS0yOVlWeHVJQktHdWVyR25V?oc=5",
+   "source": "cwibc.co.id",
+   "country": "US",
+   "published": "2026-11-29T14:13:21.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 시 정상회담 위해 중국 방문 준비"
+  },
+  {
+   "id": "securitymeasuresfuelreportsofkimxichinasummit",
+   "title": "Security Measures Fuel Reports of Kim Xi China Summit",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tWTZzN2lUWDV3YU1NbG1wNXZTRkpTZV9Xekg4ckgtZW96X3FoZHFPYUNJMU5id0VWTF9EVGNBQ05tSWt6c1VnQXp4RzJ3bjhuUnUzODVn?oc=5",
+   "source": "Peradaban.id",
+   "country": "US",
+   "published": "2026-11-29T14:11:41.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김시진 중국 정상회담의 보안 조치 연료 보고서"
+  },
+  {
+   "id": "kimjongunweighschinavisitamidbordersecuritymeasures",
+   "title": "Kim Jong Un Weighs China Visit Amid Border Security Measures",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96MlJxR2RJMEVOVzZyWlZFQlhlTy1aUk93dENrWDdPa3V1ZXgwLUVfUlE0VW1GMVNQcExMX2drVVlOYmVOWWdGcjZoT1JfM0V2UDlyeFZ1ZVFwTHQ1d1J6ZA?oc=5",
+   "source": "Demokratis.co.id",
+   "country": "US",
+   "published": "2026-11-29T14:10:33.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 국경 보안 조치 속에서도 중국 방문 고려"
+  },
+  {
+   "id": "kyodoкитайскийисеверокорейскийлидерымогутвстретитьсявначаледекабря",
+   "title": "Kyodo: китайский и северокорейский лидеры могут встретиться в начале декабря",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56QUxLVElUUjZlUDJiUEJRRXRLOUdnbHUxV3V4SURwOS1XV2RqVGJkSWxMcUhqQk9zcHpNeHgyMGUxYXN4V2NvZFdR0gFKQVVfeXFMTnpBTEtUSVRSNmVQMmJQQlFFdEs5R2dsdTFXdXhJRHA5LVdXZGpUYmRJbExxSGpCT3Nwek14eDIwZTFhc3hXY29kV1E?oc=5",
+   "source": "BFM.ru",
+   "country": "RU",
+   "published": "2026-11-29T14:09:47.000Z",
+   "fields": [],
+   "summary": "교도통신 \"북·중 정상 12월 초 회담 가능성\""
+  },
+  {
+   "id": "kimjongunmovestostrengthenchinatiesaheadofg20",
+   "title": "Kim Jong Un Moves to Strengthen China Ties Ahead of G20",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVNTZzbE10MHBkZzhkTjlQeDA0TG8tNzV5Z0swOXpOelM0OVl2Y0tzNXMzTHoxdzh4elU1NjNBaUVUY3EtdWhXZjIwcjNac2hwcnJ0WWZqdlhXUzZk?oc=5",
+   "source": "SuaraGarut.ID",
+   "country": "US",
+   "published": "2026-11-29T14:08:51.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, G20 앞두고 중국 관계 강화 나서"
+  },
+  {
+   "id": "northkoreanleaderkimjongunsvisittochinaseemstobeimminenthasbeendetectedoneaftera",
+   "title": "North Korean leader Kim Jong-un's visit to China seems to be imminent has been detected one after an..",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wS2NWUGZyaGlFc0toX3A2dFlVS2MxZVpCMXotOEZnTGZWMkh2ejQtNndfX0xkeXB3aGVsN092WWhtVEFDXzhjb3lQVmdxUWMyRnZV?oc=5",
+   "source": "매일경제",
+   "country": "US",
+   "published": "2026-11-29T13:58:58.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 북한 국무위원장의 중국 방문이 임박한 것으로 보이는 것이 연이어 감지됐다."
+  },
+  {
+   "id": "北朝鮮の金正恩キムジョンウン国務委員長の中国訪問が差し迫っているとみられる情況が中朝国境地域で相次いで捕捉された29日政府筋と現地発の報道によると金総書記が専用",
+   "title": "北朝鮮の金正恩（キム·ジョンウン）国務委員長の中国訪問が差し迫っているとみられる情況が中朝国境地域で相次いで捕捉された。 29日、政府筋と現地発の報道によると、金総書記が専用列車便で訪中する際に通る..",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yY0pPREdLRnMxOUw0azBpeWtNN2pQOUcwdjVCRm1LNjRWeldWXy1pTmM0ZHFjbmtUdThJMlE3OWdRZTRpWTF4LVdhMkd1NjYyQllr?oc=5",
+   "source": "매일경제",
+   "country": "JP",
+   "published": "2026-11-29T13:58:58.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한 김정은 국무위원장의 중국 방문이 임박한 것으로 보이는 정황이 중조 국경 지역에서 잇따라 포착됐다. 29 일 정부 근무지와 현지 출판물에 따르면 김 총서기가 전용 열차 항공편으로 방문 할 때 다녔다."
+  },
+  {
+   "id": "jnnカメラが捉えた一時フェンス設置中朝国境付近中国丹東市の鉄道橋周囲で北京北朝鮮大使館の新施設も完成か習主席と会談の可能性韓国メディアtbsnewsdig",
+   "title": "JNNカメラが捉えた「一時フェンス設置」 中朝国境付近中国・丹東市の鉄道橋周囲で 北京・北朝鮮大使館の新施設も完成か 習主席と会談の可能性 韓国メディア | TBS NEWS DIG",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRaW92ZTNkb24yZUxtRjA1eWRfU2REQ2dkZF9SelNIMjBNMWk5cjFvMEhxTmRuZWVUTW1QdDdMU2dGN3RnLTZibTRhNzFsaHhBWlNfWC1VTGRlZ3Jl?oc=5",
+   "source": "TBS NEWS DIG",
+   "country": "JP",
+   "published": "2026-11-29T13:46:02.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "JNN카메라가 포착한 「일시 울타리 설치」"
+  },
+  {
+   "id": "北朝鮮金総書記が近く訪中の可能性フェンス撤去も動向は依然不明2026年11月29日掲載日テレnewsnnn",
+   "title": "北朝鮮・金総書記が近く訪中の可能性 フェンス撤去も動向は依然不明（2026年11月29日掲載）｜日テレNEWS NNN",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa2RMTnE1dEhtbkpBTXFBcnlrNUFKV2dZeWFBQnM5dVBqOUpJVU16VmZNZVBVb1RTUmNYR05wTEMyajdjal9vQVh4ZGREdHFxMTlwZVlmY21ZdkZNTG5JZkw4MlBOSGVxUjk1aUlYNlRJMTkzZ3M4ejl5cHpKM2J4LXo5MkU?oc=5",
+   "source": "日テレNEWS NNN",
+   "country": "JP",
+   "published": "2026-11-29T13:46:00.000Z",
+   "fields": [],
+   "summary": "북한·김 총서기가 가까이 방중의 가능성 울타리 철거도 동향은 아직 불명(2026년 11월 29일 게재)"
+  },
+  {
+   "id": "назападевыяснилиоткудаукндрармиягениальныххакеров",
+   "title": "На Западе выяснили, откуда у КНДР армия гениальных хакеров",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeWhQQTVHODlLQ2tZZmpPbktwd1h1ZEVBRTZUUUFISl9aSEQxN1JaNEh0OWZqbmVsdnNZWFRJR200ZldQUTZ6TDlnZnh6T2lvaF96ZTdYWUh6ZVNFWDMtUkN4S3MweDlQYjBFMFRSNVJrZzhwMTEwdTg2aUJCN1YzWkVaM3VTd9IBiwFBVV95cUxOY2pOaE9yLTBaMF9tcHBmWXlkTkxiT3NreWhTY0lFUWVWcnpKVkdCWHhGalNNSGhkSUZkTkFBR3p4WTJFMk1ZR09Rd0RIQk5wNko1LW5tRmhBZ241OGhraUJMaHhlNVdXQUo3R3QxOWpXclRHRlR6T1lNeW5kOXVhVFhTTzFTSWJGZ3ZN?oc=5",
+   "source": "NEWS.ru",
+   "country": "RU",
+   "published": "2026-11-29T13:30:00.000Z",
+   "fields": [
+    "security",
+    "economy"
+   ],
+   "summary": "서방세계는 북한이 뛰어난 해커들로 구성된 군대를 어디서 얻었는지 알아냈습니다."
+  },
+  {
+   "id": "вяпонииузналиопланахкимченынанадекабрь",
+   "title": "В Японии узнали о планах Ким Чен Ына на декабрь",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1VackNVN3lMR05NOUtqU3pyQTJMUFYxMTRPdnp4U3ZJdVdJTHAwN0VGSVNQZEljVy14STRTejJXaDh5STRkWWszV09KTl94VUo4X3Bac3lKVkQ0Rm8yRUdyUVNQVFVSSXBpZjhqV1QtNXhBdV81b3d1RnRIM21BVGJlU0o3SlBVTmtjeG5icDZzTGdVeGpkdERtOEfSAaIBQVVfeXFMTVhLdE1rWjJfQXNyUEpGN1FOT25ESjZUQy1SRkd5aW5HMmw1SG5aLUdOdjNMSGdnS0lsc0JsdkJocWp4VkpuM01IOG40SG8yS3dqeUh4cTRFdVR1Tk92QTZrLXN0SFU4MFQ2Q2VtVklCXzVPMUdpSDNpaGZHc2ZhTHZHV2hYbW1KTWE2VDNqQlRQSXg5bUR3UjhJQ2NER1Q2R0Nn?oc=5",
+   "source": "NEWS.ru",
+   "country": "RU",
+   "published": "2026-11-29T13:23:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "일본은 김정은의 12월 계획을 알고 있었다"
+  },
+  {
+   "id": "заморозили50тысячсолдатэкспертобъяснилдемаршкндрпротивроссии",
+   "title": "\"Заморозили\" 50 тысяч солдат: эксперт объяснил демарш КНДР против России",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbF9TUC1mQTNPbU9SeFJlaWlHYk1yU1hnTG0wbThfcGdkNk1fN3F6aHVBclhkQXI2RXNYUEZjaC1uNGx6ZlN4N2FMdHJ0RGZ4d3JaUnlNVmRkX2R0UDRTcVNUMEpRcmlSSXQxXzBKOVlwNWlDekl3T3BPNV81MlVZMnlPSThaOE8waFIwanlyd0lRckdTdkU4bjBQRmtMTnA2Z2NXaVZjWmkwT03SAbABQVVfeXFMTS16aWJpSHY5akdVYXBVOUI0VkwxRDF6N1h0TEcwMjZZUUtkT0I1TThiV0RCN0ZyamVKU2h0MHczWU5lNFpXenU1X2cyMWo0TTNaOEw0TUFkdTRuNG1pMHM4TTlLalhMX3liZ1lHQlFXNExDSU1PRnhCeGJBd3VOQVR2TWxEejhROFQwZ2h4aDFGRGRzMUZFcFh6YnRNZkdqVGIwanJ4LU05dXd1UFJaZlA?oc=5",
+   "source": "24 Канал",
+   "country": "RU",
+   "published": "2026-11-29T13:18:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "5만 명의 군인이 \"동결\"되었습니다: 한 전문가가 북한의 러시아에 대한 철수를 설명했습니다"
+  },
+  {
+   "id": "presidentleesayskimjongunschinavisitpossiblebutnotconfirmedurgescalmresponse",
+   "title": "President Lee Says Kim Jong-un's China Visit Possible but Not Confirmed, Urges Calm Response",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xWXRibmNVajFnYjEySEUtclB2Q3RlWk1ZeG5hMVVIMDJqYU1UVjJpS2hEa3RmT0pROExMbk1qNEJqSnp4NURlek0xTXVwOHUzSDZKYzRTand1ay02V1JWaFQxQjBMRF90aDZvT0ln?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "GB",
+   "published": "2026-11-29T13:16:57.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이대통령 \"김정은 방중 가능성은 있으나 확정은 아니다\", 침착한 대응 촉구"
+  },
+  {
+   "id": "сошкольнойскамьивэлитныекибервойскаоткудаукндртакмногоэлитныххакеров",
+   "title": "Со школьной скамьи — в элитные кибервойска: Откуда у КНДР так много элитных хакеров",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmFLVEY3UlZJTUNCU19YaGhzV3QxNm11a1daUlVqenJESDJXLWw3TWxEaHFJdGF1QXQ0a0JRcW9XeEpCM29KMHZYREZCbnh6alJVRDUwYVVHemZOaHdDZ3J1aVRzZEtHUnZLM1VvR0htN0FrU2JLVUM1U0lNYkdBMVBpUFh2NmlHMlZiM3ZSbnZ3aDhLUG9zejhWaERzZw?oc=5",
+   "source": "Life.ru",
+   "country": "RU",
+   "published": "2026-11-29T13:12:42.000Z",
+   "fields": [
+    "security",
+    "economy",
+    "education"
+   ],
+   "summary": "학교에서 엘리트 사이버 부대까지: 북한은 어디서 그렇게 많은 엘리트 해커를 확보하는가?"
+  },
+  {
+   "id": "이대통령김정은방중가능성있지만확정아냐전월세대책준비중",
+   "title": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐...전월세 대책 준비 중\"",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxVkk1RkRBMm9aZlRyTWxuN1htRWZIRzR1MXZINElHdmg4TmlYd2xGc1ZZb1FnOVB6dC05UFptVklySG15dENDNGRaWklJUGg3Z051RjJNd24tVEFCeHZPOFppdVM3SzktT3pjZWtlbw?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-11-29T12:56:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이 대통령 \"김정은 방중 가능성 있지만 확정 아냐...전월세 대책 준비 중\""
+  },
+  {
+   "id": "김정은방중열차곧출발하나단둥곳곳신호포착",
+   "title": "김정은 '방중 열차' 곧 출발하나...단둥 곳곳 신호 포착",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IV1RhUS1iTFNjQ2V6OTJZQXdoWGtOX2wxeEZLdE5LMlpseDB2cGZhbHlwM05WODY2NGtxNGx1VElPbEcyblk4WFFMNWlHd0Y3NzFhM0tCemNUdmhqUDdSR3A1Z3d3UGY0QklfLUhlVQ?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-11-29T12:52:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 '방중 열차' 곧 출발하나...단둥 곳곳 신호 포착"
+  },
+  {
+   "id": "screensremovednearamnokriver",
+   "title": "Screens removed near Amnok River",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RY0ZFWXIxWnRkdXgyTlpIZFEtQUpYZk9JVEVzNE00YzltVXFJaEZzenNONUpTbnhwSFNnM2Y1NEs4a3VOYkpQbUxqS1F0Yk1uZi1JQjBMZ2lyVEhsdGM3S09Za3ZlLVdkY0tBU1Z3cUs?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "GB",
+   "published": "2026-11-29T12:49:37.000Z",
+   "fields": [],
+   "summary": "압록강 부근의 스크린 제거"
+  },
+  {
+   "id": "партнёрствогосударстввконечномсчётевсегдадержитсянахарактеренародов",
+   "title": "«Партнёрство государств в конечном счёте всегда держится на характере народов»",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV095QnRWVVl5U0xvMHF5c3VoRzFWZEpBT3IwbXNRdEhyY0EzZmFkbW5oNUhYRHgxSGhjeVhmMmFod2dSS3BkbkVxNlhuQl9ha2dvWVJEWjkzUzExOVQ5VXh5RDBHUEZfNUNRSnRoNWhTbzJXelBrbmMwRTlXVTVWZXRZcFgteDBnRzB3RDJiZ1lXUEZoc0ZnUnhkSWJ1SFhNc0VCRVJvbm10ckVLX1ZGTmx0b1pyTGRS?oc=5",
+   "source": "За рубежом",
+   "country": "RU",
+   "published": "2026-11-29T12:44:22.000Z",
+   "fields": [],
+   "summary": "“국가의 파트너십은 궁극적으로 항상 국민의 성격에 달려 있습니다.”"
+  },
+  {
+   "id": "hotelbookingsblockedprotectivebarriersappearamidsignsofkimjongunspotentialchinav",
+   "title": "Hotel Bookings Blocked, Protective Barriers Appear Amid Signs of Kim Jong-un's Potential China Visit",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04MFVIVHZtQnFTdXV6NnAwcEJFd1N1VVhNOEMyQ2NVdGVPN011azY4LWRmUVc0cGZoTnlFMVZfMlBGWHpyWlA3R2lReGtKbW83c3ZvdGFSUE1mSmUyU1gzWUlHMVJZaVJZR1QxMlJ30gFmQVVfeXFMT3V6N3VuVVgzMG96aXFuWmxxSUpGeVQtRzRCdVVlV3VUQkdlYXNJd0pNQTdyS2J4OS1DbS1HWmJ0T2NSeG1kTVFMWjRtdGwyMVFfTHZOM19GSXUwZV8wVERVTHNMZXlB?oc=5",
+   "source": "SBS 뉴스",
+   "country": "GB",
+   "published": "2026-11-29T12:26:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "호텔 예약 차단·김정은 방중 조짐 속에 방벽 등장"
+  },
+  {
+   "id": "leesayskimjonguntripremainsunconfirmedforxisummit",
+   "title": "Lee says Kim Jong-un trip remains unconfirmed for Xi summit",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYkJOc0hiREtCVG1PUkJNLWFxc2JfdWJjcTc1VTNXalM1bVRtd2EzMEdfUDJ4LWM2THFxRUQ2dTlCaWZPRmx5N2pnTWdoYkZvbWNwaEJWaW1tRGtKMzB6WktzMFZqc0RHTXVVLUVrWFBuNHN3MHk3VzJpNkdRRXRib1loa3VQR19ldlFseGJ1UTZNUmVNblFDQzNWNTlfbnY3Y0Jr0gGfAUFVX3lxTE9PUl9tT2pxcGpRS2tYeHdncWZYNklteVlVMW0tMVFQeHdOVDZnb1JOTmRKbmZjb3F2a25DX3lzeWpUTFoxOE5NaDBDc2p2Mlg4NFY0OTNoMnZrNjkyYUV6WDF2YW1xckdER3JYMG1FOTVGcXpRNlVzOGUwZ1JxalZUMFJNZ0hZMkoyaGs1VWpYaE9oeEtPWVBncGU1eFhQYw?oc=5",
+   "source": "The News International",
+   "country": "GB",
+   "published": "2026-11-29T12:24:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이 \"시진핑 회담, 김정은 방북 아직 미확정\""
+  },
+  {
+   "id": "아버지돌아가시자모든특혜를회수한북한",
+   "title": "아버지 돌아가시자 모든 특혜를 회수한 북한?!",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yZ0tSRTFRSWhYOXhqMDUzQ1p6NFlVYm9OaXhydVI2YXNUZmVfLUZ0cDZ3RDhvU0VPaVlTeVdQenlpcTdGRmZISFV2ZlhxemJjUm1wTkdyQ0p5Nk1oc05j?oc=5",
+   "source": "채널A",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-11-29T12:21:00.000Z",
+   "fields": [],
+   "summary": "아버지 돌아가시자 모든 특혜를 회수한 북한?!"
+  },
+  {
+   "id": "李大統領北朝鮮金正恩氏の訪中観測になぜやきもきするのか",
+   "title": "李大統領、北朝鮮・金正恩氏の訪中観測に「なぜやきもきするのか」",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWh3cF9DLUFXTmhUMHdQWXhoN2wxNW9Xekd5NVJHQ1pZUmRuZVREajRsTG5FQ0hXaHU4VjJKdkNTSTh3a0RkMkREZHVtdVYySVU3X0RvOVZmWEtYbmpaOHV2SFFVVElVTjNWeFJQNHdrb2djUk8yQy1NN1dMWGhtN1ZRRkdNYUFoZnQ0SHBB?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-11-29T12:09:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이 대통령, 북한 김정은 씨의 방중 관측에 \"왜 야키모키하는가\""
+  },
+  {
+   "id": "didnorthkoreareallyjustcutoffmilitaryaidtorussia",
+   "title": "Did North Korea Really Just Cut Off Military Aid to Russia?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYWRaRkdvcEVSYkpISlItVURTWmh0dURqWVBFdlZvd21pTTFDVTVBWThOYm8wTFI2dGZEOWIycnlhWmFfRXBVd3VBWVMzQzF5VHJWR3BJa3BqMUtLUXBzS1k0QzUyS1BZcmM2T2I0Xzcwb3JQeHhaNG1FY2Y1UTA5S1VUbTZwdVFGeUktMGlvUmRFckRhaXlNNXl1MlVtbkxkNFROREhxOUNEN1U?oc=5",
+   "source": "The National Interest",
+   "country": "GB",
+   "published": "2026-11-29T12:05:53.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한은 정말 러시아에 대한 군사지원을 중단했을까?"
+  },
+  {
+   "id": "слухиовизитекимченынавкитайвначаледекабрявотеляхданьдунаприостановленобронирован",
+   "title": "Слухи о визите Ким Чен Ына в Китай в начале декабря… в отелях Даньдуна приостановлено бронирование",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BTmJGbm9ValFodHZOaEpxOHdYMHJMRXJVY2toNUhFZ1gxSE55Yml3VzhRbTNqQnFhQUdoQ3k5M2JUd3FFTkY1N1h2MldsSmx2TzdyYkJQLVdjSE1yQnBEbFpR?oc=5",
+   "source": "재경일보",
+   "country": "RU",
+   "published": "2026-11-29T12:05:26.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 12월 초 방중 루머… 단둥 호텔 예약 중단"
+  },
+  {
+   "id": "传金正恩12月初访华丹东酒店暂停预订国际财经日报",
+   "title": "传金正恩12月初访华…丹东酒店暂停预订: 国际 : 财经日报",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEWjlla2JJVzdpWEdteFdkMGYyMC1WbGlYa1c0WnJVckNVX3RzM0c5UnVLWlVWUTRfa3dnNGZSUHhFaFljN3k5Q0NGLWthejZqNzRYdkNMRE1rS2ZRMEtUNUhR?oc=5",
+   "source": "재경일보",
+   "country": "CN",
+   "published": "2026-11-29T12:05:11.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 12월 초 방중설…단둥 호텔 예약 중단 : 국제 : 파이낸셜 데일리"
+  },
+  {
+   "id": "northkorealaunchesnewaichatbotwithchillingwarningaboutunculturedquestions",
+   "title": "North Korea launches new AI chatbot with chilling warning about ‘uncultured questions’",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGh0c2xBS005TXNUcmttQTc5NWpVY0RUQzJpSUFybXl6N2FXN2c2V29VQlktVGxKWnJ3MGN2NHUxblQ5UUo5UUJmNnhaaVEtM1RsTjBJR3pwNUVKWUZ6S1Q5dExmV2drMWFVc0JXLUhpc1g2QnZ0RXlSRG9xemZITVRFRmpzSUVIakJHdGVMVk5JRjZlWXE0VUExcHFENUhEeUdETXRRTHdWaWVsT1FOUGJVVW3SAboBQVVfeXFMTmNHVFRnX01EVnNYVU5FQ19mZnRHQWhpdXVla29sSHhLSmk2UFkwWW9KQTVxY0RfT1UxZ0s5SFM2U1RYWGtTazJJTk5TRjFzNldDQkpXZWRNTVVaSC1JMHZWYWxRYmRMZDFXMTJzNkpaS0VnZkFIV2MtNUFFc2R4b0hUNFdELVNnRVVQZVVib3YtLXVRdUNwU1hUZTFuV1BvM1lHVlV4N0FTeU9RRTNKOWR3OVZUZEVOQ2Rn?oc=5",
+   "source": "Metro.co.uk",
+   "country": "GB",
+   "published": "2026-11-29T12:01:00.000Z",
+   "fields": [
+    "security",
+    "society"
+   ],
+   "summary": "북한, '비교양적 질문' 경고하는 새로운 AI 챗봇 출시"
+  },
+  {
+   "id": "kyodoкимченынможетвстретитьсяссицзиньпиномвначаледекабря",
+   "title": "Kyodo: Ким Чен Ын может встретиться с Си Цзиньпином в начале декабря",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMUxSVVlHQVBkdWRub2dJTXRydTlYWWNPdmFlVHIzSVdVVGFUdEo0MWhCWHJfQWljRGRvUXhZMlJ5YmxnMV8zT1kzVlZvU2taNnJjZE1xQXVkNEZqX0hqa3ozRk5udVRSVllFZmZseTJPNVRWWk0yUFJ0T1hrSzdvblNvaDJ6NG5nY1pnS3Q1S1M4NVk?oc=5",
+   "source": "Life.ru",
+   "country": "RU",
+   "published": "2026-11-29T11:56:57.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "교도통신 \"김정은, 12월 초 시진핑과 회담 가능성\""
+  },
+  {
+   "id": "leebacksnorthkoreachinasummitdespiteuncertaintyoverprospects",
+   "title": "Lee Backs North Korea-China Summit Despite Uncertainty Over Prospects",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMjZkRl80X2hBc2pSQUhNX29WUE9Vd1k1WlpoVFRsdWtfQ3NGc0xXQ0tJUXBTYzRkaVpleHNMOXI1U2FBMjBfQ1F3dWw0a1NuWlN1SGZrWnVLU2pybEZjRWxlZ3RsWUFyT1hxVmtaUldFdV8zRlQ5Y2tLTDMwUkdpQ1dTRlVBSjFnVUl4eDJYV19sUWNoYVItRXdoX0EyR25rQ2txOTNZeG1hXzNU?oc=5",
+   "source": "Modern Diplomacy",
+   "country": "GB",
+   "published": "2026-11-29T11:50:17.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이, 전망 불투명에도 불구하고 북-중 정상회담 지지"
+  },
+  {
+   "id": "俄罗斯军事专家识别出朝鲜的热核弹头",
+   "title": "俄罗斯军事专家识别出朝鲜的热核弹头。",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEVpMGFnbUVpS1RSd2ZMWC1TNk5XejkyM3ZiZGlmaTRocDhqWU1NRlkxVXF3aU9uREVsNFlOWjF5bGVneG5FeWEyakw2N1ktOUNXd3lkMUV3YmR4U1U0TUVibHE2d01FZnRlXzRPX185NDN0Y0J6SHExd2Y2enFSVVN0WmwxVXlya0hib0JOZE1ZTmo4Mnkwc05WMA?oc=5",
+   "source": "Vietnam.vn",
+   "country": "CN",
+   "published": "2026-11-29T11:42:51.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아 군사 전문가들이 북한의 열핵탄두를 확인했습니다."
+  },
+  {
+   "id": "北朝鮮国民に客観的な情報を米国政府は撤退し残るは民間の努力のみエキスパートトピ高英起へのコメント",
+   "title": "「北朝鮮国民に客観的な情報を」米国政府は撤退し、残るは民間の努力のみ #エキスパートトピ(高英起)へのコメント",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDZNQ1VlZHB6b3ROTDZXR1BseXNTVGhPb3U4U2hPUUlhaXZDdW1yVkxjbjhwa1RYVWMzSWFoVjVOUlpiZ2dNM0F1WUpwZk1ORkttejV4eUFmU01iWHRqZnVJUU9feHZ5TnpnbktsTVdBWmw3TXl2SlNGbWJONDNrMEVrVWgzckd4TXB5anpB?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-11-29T11:39:48.000Z",
+   "fields": [],
+   "summary": "'북한 국민에게 객관적인 정보를' 미국 정부는 철수하고 남는 것은 민간의 노력만 # 전문가 토피"
+  },
+  {
+   "id": "northkoreaunveilsfountainofwisdomaichatbotwithstrictlimits",
+   "title": "North Korea unveils ‘Fountain of Wisdom’ AI chatbot with strict limits",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0VHYWJwRzlUTGthSnRwNXdKdXBZWWNxSW02V1gtQnlOVTkwbVBDY3c1d2swaTNfdWtaYzhtVExEYkJfelhKYzcwalk1aEdXSmdseWR3d3JQOXUxYVlkN0hiTmxhUmdyZng5ckRERGgwTk5aSFU4OTBza3RkZTRZc2duRHRWSFkzS1Z6MlF2Y093RWJPaG53SWlXRm0tbk9IaC1JclZvRjRGdG9tUWc00gGrAUFVX3lxTE9FQmN4eUE5R0pIQ0lPbEQzZk1yMUFZX2VYWDhsWXFZMWFtVi1PTnktRG5HS3Z2ekJvSjFMQWZ6UkdfMjBDbER4UkYzalVFYmZYbFVyaFp0LWRjSnU5SG11cFkzUV9vNHhOQ2ZES0NFU2t5d21jRW1ReFN0ZnJBclJCYUFlT0lvcVBrWnFtM0dQc0w5RFV6aHR1QThqSFRtdEJIblpxM3RHRnZkMA?oc=5",
+   "source": "The News International",
+   "country": "GB",
+   "published": "2026-11-29T11:38:00.000Z",
+   "fields": [],
+   "summary": "북한, 엄격한 제한 적용한 AI 챗봇 '지혜의 샘' 공개"
+  },
+  {
+   "id": "北朝鮮の金正恩総書記の中国訪問に関していくつかの新たな兆候が現れている",
+   "title": "北朝鮮の金正恩総書記の中国訪問に関して、いくつかの新たな兆候が現れている。",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanlGYU9Gd0ZpVjlDN3ZNRk5QTGtxcFB3TGM5ai10LTFnSnotczVaQTFPeHdXWHR3YVowM3dZUTEwVGlVNmpoYUhlVi1ES3UwTGw3T0ZUcEVGUnVyTUxiT1J2aDRnaGE2QzBQcFRzVjJzVWI5T00zYms4WFo2bjhEVFpQeWItV0dMR0hXZm9mNGV6eXdselNDV1h5R09zR183dUk0R25rTGVUQQ?oc=5",
+   "source": "Vietnam.vn",
+   "country": "JP",
+   "published": "2026-11-29T11:31:35.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한의 김정은 총서기 중국 방문에 대해 몇 가지 새로운 징후가 나타났다."
+  },
+  {
+   "id": "cnnhownorthkoreabuilttheworldsbesthackerarmy",
+   "title": "CNN: How North Korea built the world's best hacker army",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR016Szk1OW5DWU52NEVrdWdLcVRZTGNfZUhwT0JERjlDQmR5WjdBb1BSYjRzYXlyUzVYZ183WWl0dXpNTDRrWnlqVE4xbFhiZVpxdTBKUFZHTVNwbFh3Nms0LWZQenQ0YjJBY3NtaGpoOGRwY3ZuWmpibFB5VTdGcHFlSnZQc0V5TlltZU54LTI0LVE1UHc?oc=5",
+   "source": "Gazeta Express",
+   "country": "GB",
+   "published": "2026-11-29T11:21:00.000Z",
+   "fields": [
+    "security",
+    "economy"
+   ],
+   "summary": "CNN: 북한은 어떻게 세계 최고의 해커 군대를 구축했나요?"
+  },
+  {
+   "id": "侵攻支援の北朝鮮兵に戦死者多数派兵3年目ロシア関係の実態",
+   "title": "侵攻支援の北朝鮮兵に戦死者多数 派兵3年目、ロシア関係の実態",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBId3hhZ1Y5SENuazhLSjNnbWZwOWhmMUZNa0ZsOUdrelpqQkNJWEJzcDVjaWFVUzdHeWdTZ3ZwX2N1Q1BhYlc3QVJEN1o5UEFQVVZrOHE4cUQ1STItSC1GU1lZa2xvMDJT?oc=5",
+   "source": "毎日新聞",
+   "country": "JP",
+   "published": "2026-11-29T11:18:40.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "침공지원의 북한병에 전사자 다수 파병 3년째, 러시아 관계의 실태"
+  },
+  {
+   "id": "丹东酒店暂停预订多处捕捉到kimjongun即将访华的信号综合",
+   "title": "丹东酒店暂停预订……多处捕捉到Kim Jongun即将访华的信号（综合）",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMUVtT2o2ZWpPb05kYVY1NXdoRjV6R2QtSlZLbjVmWm1iV3dZTkV3Sk1YdW5vaXhmWGxGUjlGVThsM3RXVlF1Q1NaMjlIdEw5WEppOXRSd2g0N0N2WnM4cjlsS1k?oc=5",
+   "source": "아시아경제",
+   "country": "CN",
+   "published": "2026-11-29T11:18:23.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "단둥 호텔 예약 중단…김정은 방중 신호 다수 포착(종합)"
+  },
+  {
+   "id": "кимченынисицзиньпинмогутвстретитьсяужевначаледекабря",
+   "title": "Ким Чен Ын и Си Цзиньпин могут встретиться уже в начале декабря",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXZVdXEtNzlnQkFqMkdOU21jYi1aczZyMFBBajAyMVlYdkxzQlNxOEVfa0pqdm9HaTZ5T1JDOVFleUdhUDZDSllqSDZmVEZGUV85WnExOU1obk1RaDg0b0Z3cXpZUHdua243Vjc0OWl1NjJ1UWV4RGtlNy11NzRkanF0Z2xWZjNOdmVmMHRfU3hONDh6a2JTZ3Rpb0NyN2E0eVdzY0M4NEdCRnFxRGc?oc=5",
+   "source": "ВФокусе Mail",
+   "country": "RU",
+   "published": "2026-11-29T11:08:53.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은-시진핑, 이르면 12월 초 회담 가능성"
+  },
+  {
+   "id": "北朝鮮金総書記来月にも訪中か",
+   "title": "北朝鮮 金総書記 来月にも訪中か",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uZ0cwT0xCeFo3LVVWWThBMWNHZS10dkx6UU9IclVBeGg4VktoMnE3VHRWWTZyM0pIQXU5WXBQdDBLSnRzTW9YenVpNGJBQk1XSGtLWlNIaDd1NGFQdC1v?oc=5",
+   "source": "千葉テレビ放送",
+   "country": "JP",
+   "published": "2026-11-29T10:56:23.000Z",
+   "fields": [],
+   "summary": "북한 김총서기 다음 달에도 방문 중인가"
+  },
+  {
+   "id": "kimjonguncreatesaichatbotasdespotissueslonglistofbannedsearches",
+   "title": "Kim Jong-un creates AI chatbot as despot issues long list of BANNED searches",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sRGVXTGhNOUFiTFdibXF2akNXdkE5VDB0eGZMTzlvOVdQRXVZT0s4QVVWMjZBWE1mQ1dpWEtjd01PREZocHkzN0FnMTFzcXRFNUV3RmNCd0FUdThIbXdCVEFBU0ZKV0VEeFRwVVFpSTY5VWo3OGxWelFn?oc=5",
+   "source": "The Sun",
+   "country": "GB",
+   "published": "2026-11-29T10:51:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은은 독재자가 금지된 검색 목록을 발행하면서 AI 챗봇을 만들었습니다."
+  },
+  {
+   "id": "北朝鮮金総書記来月にも訪中かabematimes",
+   "title": "北朝鮮 金総書記 来月にも訪中か（ABEMA TIMES）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OMjd1bzYxSWZlMXJJTktiemNrLXg5OFVkUnZrTE5fX0VrVEZHWjNkdTV4eFdIcWxPMHJ1b2ZzVW5XTWJuZG5tNEFfdjhzS2pLMzFqSzlndGFoWVZGYTRrS0NyYzY3WElsR3VFY3ZWd1FPTWNPbzNfUWRCRDU2QTA?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-11-29T10:48:16.000Z",
+   "fields": [],
+   "summary": "북한 김총서기 다음달에도 방문 중(ABEMA TIMES)"
+  },
+  {
+   "id": "写真画像北朝鮮金総書記来月にも訪中か1枚目",
+   "title": "【写真・画像】北朝鮮 金総書記 来月にも訪中か 1枚目",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lTFk1NnR0bTluNnkwNEJhOExvR0NKZ1VCVE1xaUsyYkd0S3Q4Rjk0ajBRM2VzT0c1c2t0T0pSVkdvZ1ZTSklOZktCQ3FFZWRHS1QxMDlTOFlFQQ?oc=5",
+   "source": "ABEMA TIMES",
+   "country": "JP",
+   "published": "2026-11-29T10:46:00.000Z",
+   "fields": [],
+   "summary": "【사진·이미지】북한 김 총서기 다음 달에도 방중인가 1장째"
+  },
+  {
+   "id": "写真画像北朝鮮金総書記来月にも訪中か2枚目",
+   "title": "【写真・画像】北朝鮮 金総書記 来月にも訪中か 2枚目",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ENTNuMUFZT19tNHdhTWFWTG5HamNhd2owclV6Um0wMXhUOFRUVF9KTmUzdmxIb1FtQ2pDTzQ1eldLUXNvZm5xSTRSeF8xQVU2X0NPUVRadjlGb1U5Y3Vmbw?oc=5",
+   "source": "ABEMA TIMES",
+   "country": "JP",
+   "published": "2026-11-29T10:46:00.000Z",
+   "fields": [],
+   "summary": "【사진·이미지】북한 김 총서기 다음 달에도 방중인가 2장째"
+  },
+  {
+   "id": "北朝鮮を追われた金正恩総書記と妹が学んだ因縁の国の外交官なぜスイスだけ平壌の微妙な線引き",
+   "title": "北朝鮮を追われた「金正恩総書記と妹が学んだ因縁の国」の外交官―なぜスイスだけ？平壌の「微妙な線引き」",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVNxYVlNbWhnVnN1eFl1Q3BER1VOQmFfazBhX29JOC1uUGVGWmF3LUVnWUVROHhOVmhCd21wb2d5VGxMcjljZEdOR0ttcUNtbWxoNXhtVVF1bGFSUUtOZk9ualFkU09uVVpfMGJ5MUdOOGJ3Njl1Y3Y0WXRsMlYyV1k0MGVlbHBy?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-11-29T10:43:15.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한을 쫓긴 ‘김정은 총서기와 여동생이 배운 인연의 나라’의 외교관―왜 스위스만? 평양의 '미묘한 획'"
+  },
+  {
+   "id": "northkoreasnewaichatbotcomeswithchillingwarningoverkimjongun",
+   "title": "North Korea's new AI chatbot comes with chilling warning over Kim Jong-un",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOXlhLWNNdTNHeXdXZUNTQlc3VmE5ZWFTSmE2SlZocDE0MU1oZEg4YmpyaDAwdnpiLVBYNlFOVTgwNTNKcmRTazUzZ2Q3bEhXSlFFQ3Y4YXFiRklRRkJIVU4xbDUxOTZqZHY1NGM4WXE4Q216LVJJU2pqa1lvYTE4Z1MyTGhoa2dIUmdF0gGQAUFVX3lxTFBPY25XdEpjQlU1VWxKR3pWdGdzZXA0VkpKbGN6VkF6S0daTU5uTkxoTkZQRFY0a1FfQkM5RlN3djdOYzR6NmJCUTFQeXh5U1ZHVkk0YkttQjFSTmotZnlONTVSY2xzbHllUUg1d2FSWlhOeWo3V1d5cEduWVFjYWNNNXItUm5TMUVyRHdJNlVpYQ?oc=5",
+   "source": "Daily Express",
+   "country": "GB",
+   "published": "2026-11-29T10:38:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한의 새로운 AI 챗봇은 김정은에 대한 소름 끼치는 경고를 담고 있습니다."
+  },
+  {
+   "id": "leechinanorthkoreasummitdifficulttopredict",
+   "title": "Lee: China-North Korea summit difficult to predict",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnp3Z3E2MVJjRS1naFVoeERIWE8wOUJVVFBLeGs0ODllS2F2X2tBX2ppckJETlYwVDhCRzJnRzNPUGFyZlBxd1llaGtNcHg1UVNmQ2NhLXZILXRweFVkOW9RZk10U1VySktxT0ZaQTJuYjNZMGNER3YyV0l5ZWtQamRIVF9BX04tUFl2VHdaNDFPVjVCRlBiOGdSRQ?oc=5",
+   "source": "Breakingthenews.net",
+   "country": "GB",
+   "published": "2026-11-29T10:36:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이: 북중 정상회담은 예측하기 어렵다"
+  },
+  {
+   "id": "朝鲜展示智慧之泉人工智能聊天机器人",
+   "title": "朝鲜展示“智慧之泉”人工智能聊天机器人",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbDQwT3JmNTQ0OENFRVdxMkxZaTc2bGFZbF9uUGZINUtwcHQwMjJWMUpub29FNi0tMXFYcDlOSTI1SzBTN1V5ZVJDVjlTSE01aE9JeVFZbEhfOTh1MHVLR2hTZnBoSUlOSlZFSzRBRld0Yk5DZFczMnhGdnpNTWo2VkItRDRPeElKVUVpcS1mOFpmOWhEX3RDMHV0ODdQUQ?oc=5",
+   "source": "Mezha.net",
+   "country": "CN",
+   "published": "2026-11-29T10:32:00.000Z",
+   "fields": [],
+   "summary": "북한, 인공지능 챗봇 '지혜의 샘' 시연"
+  },
+  {
+   "id": "leesaysseoulpreparedforallscenarioswithpossiblenorthkoreachinasummit",
+   "title": "Lee says Seoul prepared for all scenarios with 'possible' North Korea-China summit",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON25XcnZIT1czd2FqY0hlcDNtdThLeFBTcGh4N3pGZnNQYUxGZ0R1OExGMFR6bjVOa2g4bE15NGJQX2xpRS1VV0NfY3NzRXpqUnEzZVZSOEF4UWNxS24tSHpsMzdfVnlUa1E4UWNBa0ExZkNiTU5kRHZ2d3U4U3ZPY3daMXJhazJmbWp4Z01iSV9wNVIyT3p1dUx1UDJWdWx6WURycFg4eXozVlNyQlVPMDhUTUxFUFR0ejF2eF9NVVZYa2RIZjJPUw?oc=5",
+   "source": "Korea JoongAng Daily",
+   "country": "GB",
+   "published": "2026-11-29T10:30:27.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이 \"북·중 정상회담, 모든 시나리오 준비돼 있다\""
+  },
+  {
+   "id": "社论3个月前预告人已经入境公开有何危险",
+   "title": "[社论]3个月前预告，人已经入境，公开有何危险？",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1ZWVTEzQXZfaXk2Ti1vcjExVVlwWFJCeVMwMUdZaWlZdms0VzR2Yi1CYWVXYy1yMU0xS0dwRUhYdW5aQXJuOUJCQkhMVlMzRl8yVXBiXzFITXBpQUVmOTNHTUhhd2NOa0F4RmZYWWY2Z3RrR0hJaFR0Ql93emdhZkJ1Z2I1NDdORlQyZVg3bWI1WWh4cW5uYzBFUFZWWTY5?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-11-29T10:28:57.000Z",
+   "fields": [],
+   "summary": "[사설] 3개월 전에 입국했다고 발표했는데, 공개하면 무슨 위험성이 있나요?"
+  },
+  {
+   "id": "автомобильныймостмеждуроссиейикндрпрактическиготовкначалудвижения",
+   "title": "Автомобильный мост между Россией и КНДР практически готов к началу движения",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMTBuWEdkdy1hRW96dVF3V3ZDSzBQUFJhNF9NRE52dWFwd2NGRU5qbkppeEROZ25KSHRMOHFlZktuRWxIVEozWWpoZ1BUNnlmdnRSRndHcEVwaWtaeHVpeVUzTGlWQkc4LUFZdURFMENiT2NCOG9qWDM1MDN2RXJNX3I2R2ZJSUxlaW1hRjhlUkFPbHNpNVU2UExtRjRHem5fcTV0eG5EcHhLenNuUWtxUVc5MVhjdnNVd09XZEJXT216d1hp?oc=5",
+   "source": "TKS.RU",
+   "country": "RU",
+   "published": "2026-11-29T10:28:22.000Z",
+   "fields": [],
+   "summary": "러시아와 북한 간 도로 교량이 거의 통행 준비를 마쳤습니다."
+  },
+  {
+   "id": "泽连斯基曾预计朝鲜再派3万至5万援军赴俄但平壤至今按兵不动是为何",
+   "title": "泽连斯基曾预计朝鲜再派3万至5万援军赴俄，但平壤至今按兵不动是为何？",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVmNJY0VRQnpXcUJSaHRrWUxpNjV2R2dlbjdzcS1LVktjSDlUSWFGaERZQ1d5bHJCTi0yUjNvZjBoZlhVVTVlUFZlTXo0SnI4bm05T3hfVm5lcGFCX1phRHhMdmxpV2wxTFJrVUpxRXJIQlV2VHZ5WThfc19TWXYzT2FCYW9xTHBDanNqLUZmNDRzb1FMSVlvT0xGclBTeFhHNHZDRG9OQTd3Q180TDJtaVRHMVJ1UGpmbXpiUDdrNDNxRDV3VXV5VGNmYlhnb2c5RzRpQ3pkTXRWbWQtRGduMzVQeDRRRm00Rl9jOGt0WFJsZzY3QTRyMXlWOXMzZ9IB_gFBVV95cUxPVmNJY0VRQnpXcUJSaHRrWUxpNjV2R2dlbjdzcS1LVktjSDlUSWFGaERZQ1d5bHJCTi0yUjNvZjBoZlhVVTVlUFZlTXo0SnI4bm05T3hfVm5lcGFCX1phRHhMdmxpV2wxTFJrVUpxRXJIQlV2VHZ5WThfc19TWXYzT2FCYW9xTHBDanNqLUZmNDRzb1FMSVlvT0xGclBTeFhHNHZDRG9OQTd3Q180TDJtaVRHMVJ1UGpmbXpiUDdrNDNxRDV3VXV5VGNmYlhnb2c5RzRpQ3pkTXRWbWQtRGduMzVQeDRRRm00Rl9jOGt0WFJsZzY3QTRyMXlWOXMzZw?oc=5",
+   "source": "DW.com",
+   "country": "CN",
+   "published": "2026-11-29T10:15:52.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 북한이 러시아에 추가로 3만~5만명의 증원군을 파견할 것으로 예상했는데, 북한이 지금까지 병력을 억제한 이유는 무엇일까?"
+  },
+  {
+   "id": "中朝边境铁路架设围挡设施引猜测李在明习金会难以预测但值得期待",
+   "title": "中朝边境铁路架设围挡设施引猜测，李在明：“习金会”难以预测但值得期待",
+   "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNM3owVzhKanRmUkMxYXdQNFFEc2dEVVJJVUo4SWJqOXl0RnRGRjVnMlJlSXA4YlZsUUZ6ZGl4dDYyNldqekRaUzktLUNLS1U5ckNaMTVzLUxNR3ZabWEzZFJaTFBjNm12U2hReUI4N0EtVDlLNFJnaEprai1jLWR1c3VCUFBHT1RoVGI2cDJ4QklSeGFfM1FsVkRXbzhpQWtLNTg1TldTUTkxcGx6ZE9BN045N19qbjVLTFpwQU13R21qWVRHMVpEMFc0Y2U5eEJLV2RhOUFzTWN3MDZZVTNyRS0yaU91RVZvSlVWbGxhWGR3QUQwdXlmdTR5eVJ6eE0tUnhvX25lZlJNaDJ2SzJfZENVdmhEbnZPZElOQ2kwRkd5ckRzdmZQTllSNlBLVm1IcDhpaXh6WnNFOFRRWGloWVR5NlRsc0VxUEljeFptQUxldHlBbmV1andLS3VoTU1VYy03VjFRR012TjRlbnNSSmxpTHdKLXNJS19PbU5QTWEtVngtVnZnX1NENDU2N1RnWnIySTFPS05OT0RRckRXbVJpdnZhZmFNWG5mTzI4MUkyMmMxMGF0RWFrSHNqTmZKeTRxcWZhcFg3WGRnYS02NWk4Ukl1Zw?oc=5",
+   "source": "RFI",
+   "country": "CN",
+   "published": "2026-11-29T09:54:21.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "중국-북 국경 철도에 울타리 시설이 설치되는 것이 추측을 불러일으켰습니다. 리자이밍: '시진핑 만남'은 예측하기 어렵지만 기대해볼 만하다"
+  },
+  {
+   "id": "kimschinavisitappearsincreasinglylikely",
+   "title": "Kim’s China visit appears increasingly likely",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajM1OVpuM0tTdXFQUExJbmJYQkFoQ0NpUUdUN2RPWDc3WnpZSGdKazJqaTNoOFRNdFE4NHF3NlFEUmxUd1ZaOTZEaWlCallMbE81Unl4NmREeURvMXR6M1BiTEZjV1VDVWViYkpEOHFXblFuZ0FFQVg1UTdHV3FKemh3WUpkd0h0a2p4enRQS3lnWjYxcUp2WU1n?oc=5",
+   "source": "Korea JoongAng Daily",
+   "country": "GB",
+   "published": "2026-11-29T09:52:30.000Z",
+   "fields": [],
+   "summary": "김 위원장 중국 방문 가능성 높아져"
+  },
+  {
+   "id": "southkoreasleejaemyungwelcomeschinanorthkoreasummitbutsaystoomanyvariablesmakeit",
+   "title": "South Korea’s Lee Jae Myung welcomes China–North Korea summit but says too many variables make it hard to predict",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTmZaMjdnd2xVZHRReEQzMUVDRkJmVzVSX0Q5VEtPaHMteVhjaGxJV1RuUTkwa3otbXR1bVhHQ045aXFsRlAzbTZkYzZUaVBOOGJCSVBoZEt2RTJLWjhrbnIzWXRlMldYUzZoVVJJQS11TzdGcjJuUUR3M1FILURYUldqcHFEQnZFTmJVWGowamZFSnFtQ19ZN1d3dmhmM0I0SzEtUVQyUFRPeXVleGp2OTRlV2FETU5HWWlDb0w5Ukg3c2NNRnRleVZzRU9xcEVrZ2lF?oc=5",
+   "source": "联合早报",
+   "country": "GB",
+   "published": "2026-11-29T09:51:17.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이재명 “북·중 정상회담 환영하지만 변수가 너무 많아 예측하기 어렵다”"
+  },
+  {
+   "id": "presidentleeiambothproallianceandproautonomyonkimjongunspossiblechinavisitnothin",
+   "title": "President Lee: \"I Am Both Pro-Alliance and Pro-Autonomy\" ... On Kim Jong Un's Possible China Visit: \"Nothing Has Been Confirmed\"",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHWHAxUVhfRWNmZDJETHp4OGVESEh5eEh6Tm5fSlJnb1BDZkFSUkZ2MmRXdkxkYTV4ZXFGTGMzcDNPQ2FscmYxSHpyTURjUTR5bXNYTW9YbmZxLUpwa2hfQmo4aTZ0MDJWSXdVMlh1ajVTZw?oc=5",
+   "source": "아시아경제",
+   "country": "GB",
+   "published": "2026-11-29T09:51:10.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이대통령 \"나는 친동맹이자 친자치\"…김정은 중국 방문 가능성에 \"아직 확인된 바 없다\""
+  },
+  {
+   "id": "2ndldleesaysnkoreanleadersvisittochinapossiblebutnotyetconfirmed",
+   "title": "(2nd LD) Lee says N. Korean leader's visit to China possible but not yet confirmed",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aWjBKRy1tdUkzcENhZEdfeWxvRllCemdVa2phUS1kNF9nU3NSQ20zdTNVdmFCYlI2TkF5c1N2ZG01TEhGaE1MNmlXdDU5bkFld0x0cDFvaWowdw?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "GB",
+   "published": "2026-11-29T09:41:33.000Z",
+   "fields": [],
+   "summary": "(2LD) 이 \"북 지도자 방중 가능성은 있지만 아직 확정은 아니다\""
+  },
+  {
+   "id": "デニスクラシク重傷を負った後も救助活動を続ける",
+   "title": "デニス・クラシク、重傷を負った後も救助活動を続ける",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaDZFQjd1UVN0d2pQeXJaM0ZrNk16ckhfQ2t3WFlUQllGcDB5VmRFd1VkMlJsZEkxSDV1c21NbEFCamVObW9QazAzcTUteXFQMzFtOHRuYktFcF9qSUhLZWxaaVo0bGQ0b05QNzFsMGpycHB1eWl4NEV1Mmo5Q0lJcXhzaFBQcG5xZ1FFT3hLT3dBdkFEeVpYT083SF8?oc=5",
+   "source": "Mezha.net",
+   "country": "JP",
+   "published": "2026-11-29T09:41:00.000Z",
+   "fields": [],
+   "summary": "데니스 클래식, 중상을 입은 후에도 구조 활동을 계속한다"
+  },
+  {
+   "id": "northkoreascyberarmyfromhollywoodattackstoglobalheists",
+   "title": "North Korea's Cyber Army: From Hollywood Attacks to Global Heists",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0tKbVVrSWN3c01YVmJ2bURXYURBTS1idXNYa0tUS2lxNE1JR01LcUxxWDBZZV8tWVlvSXJKM0x5d0hFQmtWclFnVGQtTFhwWmMyejdLZ25mWjg1RjB3QUE0aUdxSVBfTWE2N092eUxWZjdOSFVhbnFFeU5sQUFXcEs0ZzVuSHhhNTVkS2VCVjQxdllnNGR3cWpOVjdqUF9NOEY1bDJn?oc=5",
+   "source": "Ratopati",
+   "country": "GB",
+   "published": "2026-11-29T09:36:46.000Z",
+   "fields": [
+    "security",
+    "economy"
+   ],
+   "summary": "북한 사이버 군대: 할리우드 공격부터 글로벌 강도 사건까지"
+  },
+  {
+   "id": "northkoreacryptoheist13billionstolenbyhackers",
+   "title": "North Korea Crypto Heist: $13 Billion Stolen by Hackers",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MQURFLVJoYnBTUjh3aDBwWFptRE02RWxIZEpaNmpmQk9MWTZzcDZDWmp5R0oxWTFWZ0hPSFlEdG9EOGtTc3NTdnExNkdCZTU2YTAzalJOXzVPMERFV01Hejh3Y1pNS0xpWEpueEdZNA?oc=5",
+   "source": "JFeed",
+   "country": "GB",
+   "published": "2026-11-29T09:36:00.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "북한 암호화폐 강도: 해커들에 의해 130억 달러 도난"
+  },
+  {
+   "id": "leejaemyung总统我既是同盟派也是自主派谈及kimjongun可能访华称尚未确定",
+   "title": "Lee Jaemyung总统：“我既是同盟派，也是自主派”……谈及Kim Jong Un可能访华称“尚未确定”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KTmRZSGdIMzJxemdTdnZVR0VJRl9xa245d1Z4SGFka1NQa3AtcC1XVzdrbFdLNk5odHI0RlVmNVBuRi1XdG5ZM1F5NkdEWmpoeUZlX0FoX0phRjl3NGx3dzA2TUU?oc=5",
+   "source": "아시아경제",
+   "country": "CN",
+   "published": "2026-11-29T09:33:42.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이재명 대통령 \"나는 동맹이면서 독립\"…김정은 방중 가능성에 대해 \"아직 결정된 바 없다\""
+  },
+  {
+   "id": "southkoreasleesaysnorthkoreachinasummithardtopredictthoughdesirable",
+   "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5",
+   "source": "Reuters",
+   "country": "GB",
+   "published": "2026-11-29T09:33:35.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이 “북중 정상회담은 바람직하지만 예측하기 어렵다”"
+  },
+  {
+   "id": "金正恩総書記来月にも訪中か中国丹東で宿泊予約停止",
+   "title": "金正恩総書記 来月にも訪中か 中国・丹東で宿泊予約停止",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBod21rdFc3d2RMM0dvU1M4dFZWeUVlNWN5d2FQOFdrR0ZmVGQ3MVNQdm13M25peEV5V3RIUjF4d2JkVGs1R014ZzB1aC1vbWg1ZGFYQjFlUGZESkk?oc=5",
+   "source": "ABEMA",
+   "country": "JP",
+   "published": "2026-11-29T09:33:16.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 총서기 다음 달에도 방중인가 중국·단동에서 숙박 예약 정지"
+  },
+  {
+   "id": "北김정은방탄열차태양호탑승할듯베이징까지편도20시간",
+   "title": "北 김정은, 방탄열차 태양호 탑승할 듯…베이징까지 편도 20시간",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JNDhoU2I4cm5WemRsOWNMeXZoVkI5MzFXaWh3MzdJWlcyM0hiTi1sTGZITmtKRjY5X0JuX3ZYRkJfWUxScGZZX1NQY3h5Wkw2WWJSa0E0MlhxWDRjRVHSAWNBVV95cUxQNzFXLUZWUG9EVkF2NXNnVkFsbUMwR3diNThrZWR4YV9scGllSmoxNUg2encycEdNWHF4dTRnanl3QlJsTzMxNTZUTllwc2wwNS1LOXVSM0NrM3VZTERncFJUOGM?oc=5",
+   "source": "채널A",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-11-29T09:27:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "北 김정은, 방탄열차 태양호 탑승할 듯…베이징까지 편도 20시간"
+  },
+  {
+   "id": "сериалсмашковымнеожиданнополюбиливкндрцитируютпересмотревпонесколькораз",
+   "title": "Сериал с Машковым неожиданно полюбили в КНДР: «Цитируют, пересмотрев по несколько раз»",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUGppMU5YcWNHS21pY25HY2RiNmZBVDJEb0dpbktKMjFEMDBXaWNZQzl6MEF3STZFcHU4OVRHZUx4aXFZWjlrYi12RDVKRl8xY1pubW1BNzdwdDJ5d1RWNE9rT3pIZEZPRC1ZNVNSeURjbVpCZVRhbjVYRmxkbHpHdDZHMFpwVURBdTNhOFVUYVpJYnJUTkM0eFc3cHU3MGFHSzQ1R3AwNjJWb3dReWpISmY4Z082ZUpqVk0zOVotUTF3anU1ai1oVEFzY2VoOVJxYVhwOE9HMjZfZw?oc=5",
+   "source": "Киноафиша",
+   "country": "RU",
+   "published": "2026-11-29T09:19:38.000Z",
+   "fields": [],
+   "summary": "마쉬코프가 출연한 시리즈는 조선민주주의인민공화국에서 뜻밖의 큰 사랑을 받았다: \"여러번 보고 인용하고 있다\""
+  },
+  {
+   "id": "韩国总统李在明虽乐见中朝领导人峰会但变数太多难预料",
+   "title": "韩国总统李在明：虽乐见中朝领导人峰会 但变数太多难预料",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qTTZIQUl0WFlUemhfdmdqMldnVVUwOWxiaXR1aWd5a2l4N0syNEVNeUwzMFNWN1lpbTdaWkhoU0dFUE9ZNkZMVFY3Qk9lN2hsdE5LNk1GcDF1cm1UcUloXzJCUjBtWjBHdHhJ?oc=5",
+   "source": "联合早报",
+   "country": "CN",
+   "published": "2026-11-29T09:12:25.000Z",
+   "fields": [],
+   "summary": "이재명 대통령 \"북중 정상회담 기뻐하지만 예측 변수 너무 많아\""
+  },
+  {
+   "id": "southkoreasleesaysnorthkoreachinasummithardtopredictthoughdesirableasianews",
+   "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable, Asia News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUE1sTTBFbDFvRFliMXJ5ZktmVTBVWWNNM3prczRqaDRIcFd1YlpwczNaejdtUTBYQ1F3V2hEaEItcW5kVVJVaTZhbUpqWndOdXpQOUpsNVB6RkQ0U1h4RFVyYndVZ2k3ZnNiUXhsd3RPMzZzUmtPZ1MtWWJkeWJEbDVZNjJKZWd5VTdqQ0FyNVhnWVota2poSEJpeWJueDd2ZlB1ZVphTlg?oc=5",
+   "source": "AsiaOne.com",
+   "country": "GB",
+   "published": "2026-11-29T08:56:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이 “북-중 정상회담, 바람직하지만 예측하기 어렵다” - 뉴스와이어"
+  },
+  {
+   "id": "kimjongunmaymeetxijinpinginchinainearlydecemberreport",
+   "title": "Kim Jong Un may meet Xi Jinping in China in early December: Report",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeERCbF9Pb3hrZGxKZXNyYlZPYWRPdVpWdU1lblJ1UDMxdUYzUlNXLW91X3ZyVHVZWENhWmNtVnlWYktqRWVCTDhlMHVQdE4zMkU4Ymt3a2gyeEItS2I5c3V5N0hiRnNneHVPRTA0SnZDMkg4bm5ndjJ6ajctb2dPMkhseDgtblVONEpDOV9hdEpOZVlXZzkyVzFGZHJXWEF6VDZxVG1OV3JDSl9i?oc=5",
+   "source": "Türkiye Today",
+   "country": "GB",
+   "published": "2026-11-29T08:49:22.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 12월 초 중국에서 시진핑 만날 수도 있다"
+  },
+  {
+   "id": "leadleesaysdifficulttopredictnkoreachinasummit",
+   "title": "(LEAD) Lee says difficult to predict N. Korea-China summit",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WMVUxNHRRcDVoazF4ZXMwdGx6NWZNSkRlc1NzZXVlSnJhUUJNZU8xUFZIb1Q5Wl9hUFh6a2MxbkNSd1FjQ1JKTW9NdE5TZ0VmWGxJU0p5aVh3UQ?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "GB",
+   "published": "2026-11-29T08:45:46.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "(리드) 이 “북-중 정상회담 예측하기 어렵다”"
+  },
+  {
+   "id": "northkoreanleaderkimjongunsvisittochinahasvirtuallybeguncountingasthedandongarea",
+   "title": "North Korean leader Kim Jong-un's visit to China has virtually begun counting as the Dandong area in..",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNWktjY2xadlNvUmplV2xocGNEWDBDMWxhM3RsaDdyV2xzQ3I2TkpnTmJtaTVQVVJETmVXM0dJSExORWdJZjJWRWVudnctVWROcFM4?oc=5",
+   "source": "매일경제",
+   "country": "GB",
+   "published": "2026-11-29T08:35:40.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 북한 국무위원장의 방중이 사실상 단둥지역으로 간주되기 시작한 셈이다."
+  },
+  {
+   "id": "northkoreasfountainofwisdomaichatbotbarspoliticalquestions",
+   "title": "North Korea's 'Fountain of Wisdom' AI chatbot bars political questions",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMlp6OTZQRmFOZHlCSHFxdU9yTXI0Qjc0Sm9pZVhCZ0EtbFpwbUM1TEd6T3lCN3hqZnNnX2g1bmY5WXFkSEcwTW1MVGliSHhuRU9jbUNVLV80TTBRM1ozWm1Db2ZRRE5VMlJIdmgxQzdkZFdJR2xsYUVnVWppXzU5eGFpZFFUa2hJdzE5eWlqTkNLZw?oc=5",
+   "source": "MLQ.ai",
+   "country": "GB",
+   "published": "2026-11-29T08:32:56.000Z",
+   "fields": [],
+   "summary": "북한의 '지혜의 샘' AI 챗봇, 정치적 질문에 답하다"
+  },
+  {
+   "id": "日媒称金正恩或下月访华晤习近平李在明缓和半岛局势至关重要",
+   "title": "日媒称金正恩或下月访华晤习近平 李在明：缓和半岛局势至关重要",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnowOHFiOG9ud2ZTdGVRODF1NjVSQ2NMM0VVc3NhNTl5QnFfTEtKaWNFT2k0VEJ3d0o4b25aRk5iNEpucU5YQ2hxMlFlaGxzX3dvakFlbWd3MVQzSUVVM1M1YkpnWEtFZWxFdHJXZzdoemw2YmRJT1Z2S2xiQkk1YTlKRTR5dXNDWXFNbW95Y195bWtrdFhvbzE3Y21WME5HRXlj?oc=5",
+   "source": "香港電台",
+   "country": "CN",
+   "published": "2026-11-29T08:29:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "일본 언론은 김정은이 다음 달 중국을 방문해 시진핑을 만날 수도 있다고 전했다. 이재명: 한반도 상황을 완화하는 것이 중요하다."
+  },
+  {
+   "id": "朝鲜酒店与度假村在首尔釜山和济州进行泡菜分享活动支持弱势群体过冬",
+   "title": "朝鲜酒店与度假村在首尔、釜山和济州进行泡菜分享活动，支持弱势群体过冬",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKODVmMHBPVnpENkNvQ1NTOWNJR3FwQmcybjMtVU1QS2o3WHl3VnYxak13UU9TRGRxUHFQVkZVblllUnZrSW5IdWxvbDVUeFBtZTJwTGg2Mmw2Z1U?oc=5",
+   "source": "亚洲日报",
+   "country": "CN",
+   "published": "2026-11-29T08:28:00.000Z",
+   "fields": [],
+   "summary": "북한 호텔·리조트, 겨울철 취약계층 지원 위해 서울·부산·제주 등지서 김장 나눔 활동 실시"
+  },
+  {
+   "id": "northkoreashackerarmy3groups10peoplesanctioned",
+   "title": "North Korea’s Hacker Army: 3 Groups, 10 People Sanctioned",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS2Nkb3N1dmNJZGljbFpBd0dROEstR1NEQzdmSE1JNGdUZFIyc3BZeUdHempnM0lKVThYa0N4OWZZcjZpQ0tfZVBSTVVaSkdXLUpVc3NmZmdpV3VxYURYUTRsZm9Vb3NZc2JBSm9DWWRxUHp3c0JocDNVT1J4b2N0OG1IRHdRUU0?oc=5",
+   "source": "shattered.io",
+   "country": "GB",
+   "published": "2026-11-29T08:20:09.000Z",
+   "fields": [
+    "security",
+    "economy"
+   ],
+   "summary": "북한 해커군 3개 단체 10명 제재"
+  },
+  {
+   "id": "共同社将会晤习近平金正恩传12月访华即时国际20261129",
+   "title": "共同社：将会晤习近平金正恩传12月访华| 即时 | 国际 | 2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa1JiX1YtalYzM1UtNlo1U0Z1WV95MjJneC1RdTh5cHBYT1h6ZGlrbVV4azZsM2ZyWXE2cmhUY3htVDVOZGJkSVc1SmtaT2RYbC1sUVJpNmFoazZQQlAxWmE1VTMyejlfT1FYQmJQM25VM29mVTRra1VfTDlmTy1lVkR2QXQtd2R6RHA0a2doaGdzUE5VVUd2X2ptNEJDQlRLRU9uYVFqdVhGWWVpZUdac2JsTjZRZWkxWWJRNTkwa3VUYnJ6RmEwb1lJaGJ6OV83aVNBVlViSUQzQ21kb2JSQTZxREwzNjNCNUFSZG96ZnRxNHdLSmhqbEFfbmVGMUNvb3hJX29OZ2pjdUEwOGc?oc=5",
+   "source": "光明日报",
+   "country": "CN",
+   "published": "2026-11-29T07:53:33.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "교도통신: 김정은, 시진핑과 회담 예정, 12월 중국 방문 예정 | 인스턴트 | 국제 | 2026-11-29"
+  },
+  {
    "id": "김정은시진핑12월회담가능성단둥호텔예약막고가림막도종합2보",
    "title": "\"김정은·시진핑, 12월 회담 가능성\"…단둥 호텔 예약 막고 가림막도(종합2보)",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15OVF2bFVPRmhPVXpwYTBTREF1Uy01dGVOWW5qOGg5Z3dFanBvZE95ZFhUUmFLNHItbDR1by1tMENVMEl5Y1VJenV5YWpmcEJBN0hqTmozT2thWk9UQW1zctIBeEFVX3lxTE9YM20wY01SQTY1cWtHeDM3b2FzTGJOWFpIcDhVRHNCUDNTbWlUMWlPMXl2YlNYajh4ZnIyQXpxU05PRkVrWXF2Z3FSNjBwOE9rbkZ1U3pDWlA0MHU1ZE9OOVgzQmVzVElhQWo5WlFnWWlFUVAwMi1RZg?oc=5",
@@ -26,6 +951,19 @@
    "summary": "트럼프 떠나니 중국 가는 김정은?…북·미 대화 신호일지 불확실"
   },
   {
+   "id": "김정은방중임박설간다면왜",
+   "title": "김정은, 방중 임박설...간다면 왜？",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWaV8zQkxZaHhFaTlaeDNsUDFMc3hoLWtveFNKWFIxMzBoUGE2S1FqeXBLWHRsZ2ZEQnc3cWFZOENoX29IUm9wbXpKU0c2XzVDa2pkMXZ4TVpRQ1E1Q21pNUdpbHVUOUVzdmtnMTV3aw?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-11-29T07:42:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 방중 임박설...간다면 왜？"
+  },
+  {
    "id": "ларисадолинараскрылапланынавозвращениекконцертнойдеятельности",
    "title": "Лариса Долина раскрыла планы на возвращение к концертной деятельности",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjAxUTdYT294dW9Dc2U1MXhHN0hGSUh4RjRFYUhIRklzZDhpQTVQTV9EVEZhZndJQy1zQUI3N04wWlotZkVKLUhoT0F4Qmd0b3JSeFFvNjlqNDRBaW5EcTFJU2x4VTBQNE5raXd6R1F5T2RkT1dxQk9rSjRHU2NpdGFsTHAyLWtWQzhuX2YxX0Q3ZGEwS0MwQm93NFcycHNiSmfSAacBQVVfeXFMT3NuTlB2cVRwUDlsQ0NvZjZBZXBXcC1BUE9NZkUwRmE0MVgyMGdnT1FpRS1NRTVWM3U0dXRIanZhTzc2TVBJVm14WHY3MzRVNks2QUtldzJ2RTZmY2lPbXNNNFpjZVBOUTZGbkpaNEtiWF94Z0kwYVYwUmU3OU9Ud0NpRkF2TGJROHJKOXAxamZuTVJWX0JTd3NGaEJKLURQSnQzYmtMQzQ?oc=5",
@@ -34,6 +972,26 @@
    "published": "2026-11-29T07:35:00.000Z",
    "fields": [],
    "summary": "Larisa Dolina는 콘서트 활동 복귀 계획을 밝혔습니다."
+  },
+  {
+   "id": "中国4号人物王沪宁1517日访朝借朝中条约65周年合作提速",
+   "title": "“中国4号人物”王沪宁15~17日访朝…借朝中条约65周年合作提速",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUxWUVJpWmh1WXNwMVI0M2RDOF9nZENwRmJCNW9CWG5tbUllNUJ4a05EbXZNQm83SzFoeEJzQi1DR25EUjdscE5mMXNSUWdIZHVRbUJ1eGRlU0VQZWxPMC15RUM2a0lBUVZYTk9pVElDeGxscG80Qk9iT0taSEd5WGl4aWF3Z29sajdjaW53?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-11-29T07:33:01.000Z",
+   "fields": [],
+   "summary": "'중국 4인자' 왕후닝 15~17일 방북…북중조약 65주년 계기로 협력 속도 높여"
+  },
+  {
+   "id": "百日谎言第15集金裕贞朴珍荣的哭戏都非常不错代入感很强让人感受到沉浸式的心痛和悲伤",
+   "title": "#百日谎言#第15集金裕贞朴珍荣的哭戏都非常不错，代入感很强，让人感受到沉浸式的心痛和悲伤。 ​",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mdnJnODdHTG1rb3RBaUNfeXM5Wndub1ZGU29fNkRXNzhqaVpxREYyVmRQV2RXamdBT21XY3YzenIzXzVVU0ZpU2V4S01VVHkwUUktZnk0Zmh6eEpGRW90U1d6MA?oc=5",
+   "source": "新浪网",
+   "country": "CN",
+   "published": "2026-11-29T07:31:00.000Z",
+   "fields": [],
+   "summary": "#百日 거짓말# 15회 김유정과 박진영의 우는 장면이 너무 좋고, 공감력이 강해 몰입도와 슬픔을 느끼게 한다. ​"
   },
   {
    "id": "kimjongunmayvisitchinaforsummitwithxiinearlydecember",
@@ -173,6 +1131,19 @@
    "summary": "북한 지도자의 중국 방문 가능성이 보이는 준비 징후"
   },
   {
+   "id": "习近平未提及朝鲜无核化",
+   "title": "习近平未提及朝鲜无核化",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0FpYUZXTUdKZHpTVHRmUkJyandIMHdkS1FYa2pmVWNUdkg4QTkzN18wMVI0NDlGdXo3VnI1QUJ3bkttZUVUN2xUSUtfNzRDYTJTUTl6d3hjT1JFVHp6Q1JSLUYtc0x1aTdCMjlJOEFSRzJKNG1jZ2RCV3lTOE5WWElla3I0WUtrQ1VGd1dReVh3U25XR1ktR1BKdG9XOVpT?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-11-29T06:35:02.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "시진핑, 북한 비핵화 언급 안해"
+  },
+  {
    "id": "有钱是同胞没钱是外人00后朝鲜族不愿学韩语真相太扎心",
    "title": "有钱是同胞，没钱是外人！00后朝鲜族不愿学韩语，真相太扎心",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdldVMXJkdEdnd29jNFVWR1lPaHRlZUp3OUZtVWNFOUJVRmdiWTVCUk94ajVEYzhXLUI4OEJTOTgyMDduZ19DenQzU0JrMDZOWXFLNjh0VlZsZFMyWnZnazlVazZ3QlBoMTNzdUh0eUc0bHV6WXlaQ3dqR3FJekJnNFpfcjlHSlNVclZpaA?oc=5",
@@ -205,6 +1176,18 @@
     "politics"
    ],
    "summary": "정부, 김정은의 중국 방문설이 나오는 가운데 상황을 주시하고 있다"
+  },
+  {
+   "id": "韩媒称习近平告诉李在明金正恩或将访华韩总统府说习近平未提此事但表示密切关注",
+   "title": "韩媒称习近平告诉李在明金正恩或将访华，韩总统府说习近平未提此事但表示密切关注",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPOE9xUkx0QjFiLUQzVGZxMTFDTUdvSFN6MFVRejZzYXBfTTVkTVR6dWJlay1wZDl1QkxOZWpvempvd0xveExPcjlDajlaTnN1d3R6dWF3NlgtTVREdmtiT3lfLVJKQmlZeEFOdnBHQjNjTXA1bllQUnFJYjhBLVBtVlZzR19qSjVSb0l1M3J1QkNKbEZSY1NhVFVPVmhmY3FZQXcxZUhBMHYzVGNjcFpZX1BpRENtb1JPWTU1UXNjLUgwRDNuMzBOa1ZRdnJ0VlNxRnN4bFV2Y1lFczE1eXp3dXNsckZJVGJkeUdGLUxkSVA1NmFmV2U3bmNlWFVoZlF0LU14bVBONWIwakhnSmNLVWJoMk55cGN4bVJ4NnRKd1XSAaACQVVfeXFMTWhhcjdJUUp0MVJXR0lMZVFvZjcyUDFUNEY5X2xfUmNCMGI5b0VjMnVpNW9USDJsUXREWmtqZUt4bE9Ic0VQa2YtaGxQSS1fdS12Zm8wbkh1LWVFZ0tybGNLRF9tVE5CZFhrM3kzbkp1VjlQTlpOY1p1d09WYzEwTUJGOUZmWnk0czYzX2t5RnJWNmpZSWh1NTIwbU8tUWthamRuaTVodkZ3OUUtSVdyeXBWVm44QWd3V2x3RUpLUzdpY1RBTTlSTTNaV1RTR1k2b1N0a1Y3YUlWWDZ5cFJ1RlQ5cjFaNmQwVi1JY3Y1NFA1WGM3TDg0dEl4ZTFLU2hTMWF2MkxXM0N5ZS1wSUh2eVlXRUpfMjZTX1luNlJZNTJr?oc=5",
+   "source": "DW.com",
+   "country": "CN",
+   "published": "2026-11-29T06:22:37.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "한국 언론은 시진핑이 이재명에게 김정은이 중국을 방문할 수도 있다고 말했다고 주장했다. 청와대는 시진핑 주석이 이 문제에 대해 언급하지는 않았지만 깊은 우려를 표명했다고 전했다."
   },
   {
    "id": "couldxibringkimandtrumpbacktothetable",
@@ -288,6 +1271,18 @@
     "politics"
    ],
    "summary": "북-중 정상회담이 임박한 걸까? 단동 곳곳에서 보이는 준비 징후 : Global : JKN"
+  },
+  {
+   "id": "秦安俄乌战争升级朝鲜军队应该再次出动支援俄关键目标防御需要且有利于结束冲突",
+   "title": "秦安：俄乌战争升级！朝鲜军队应该再次出动支援，俄关键目标防御需要且有利于结束冲突",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMllTY2t5TldtcGhoYWRPSnJJWHc5endiR19iNWQ1OUNlSmJ4ZElGeWVSMXp3LTI0eUhQZWY3QTVlWXM2SmdkZU53aWVUdzRiSk9tOUZ2d19SZXpSMmEyeEh2aDU2eEo0aVNucHQwTzBPS1pxU0U3dnpfaEgweVZLWkJzMzFQQ3lWSDY0Xw?oc=5",
+   "source": "Sohu",
+   "country": "CN",
+   "published": "2026-11-29T05:53:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "진안: 러시아-우크라이나 전쟁이 격화되고 있습니다! 북한군은 다시 한번 지원군을 파견해야 한다. 러시아의 핵심 목표물을 방어하는 것은 분쟁을 종식시키는 데 필요하며 도움이 됩니다."
   },
   {
    "id": "金正恩访华可能性升温中朝首脑或于下月初再会晤",
@@ -399,6 +1394,16 @@
    "summary": "김정은이 다시 중국을 방문하는가? 단둥 철도에 장벽이 세워지고 호텔 예약이 중단되었습니다"
   },
   {
+   "id": "木原官房长官前往福井县视察北朝鲜绑架事件现场nhkworldjapannews",
+   "title": "木原官房长官前往福井县视察北朝鲜绑架事件现场| NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zRjFYUVE5WXQtNlBuVGpjTXhjWlNaZVBTaDlwbk9XdzJySTFXRVRJeHFwY3kxVVRFYi1nOXoxZ012YWdOMDhhbkhpX2ZBV1ZQSkFndnNTcVh6dXRCUlNTdzFnNE1TLUE?oc=5",
+   "source": "NHKニュース",
+   "country": "CN",
+   "published": "2026-11-29T05:26:46.000Z",
+   "fields": [],
+   "summary": "기하라 관방장관이 납북자 사건 현장을 시찰하기 위해 후쿠이현을 방문 | NHK WORLD-JAPAN 뉴스"
+  },
+  {
    "id": "waskimjongunssuddenvisittochinabecauseofdonaldtrumpssurpriseg20invitationforeign",
    "title": "Was Kim Jong Un's 'Sudden Visit to China' Because of Donald Trump's Surprise G20 Invitation? ... Foreign Policy and Security Officials on Alert",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzNU1kSlc4N1FBM1Jyc0I4OGpROG1rRkIxTGVjNmFnMGF4SVc5NnBoU0xwVzFYMTN5X081MVI5aTljbnNES20teXcyZXR0S3lNbHd0SDl5dUw?oc=5",
@@ -471,6 +1476,17 @@
     "politics"
    ],
    "summary": "김정은 '방중 열차' 곧 출발하나...단둥 곳곳서 신호 포착"
+  },
+  {
+   "id": "갈수록거침없고노골적인북한이젠대놓고핵위협자막뉴스",
+   "title": "갈수록 거침없고 노골적인 북한...이젠 대놓고 핵 위협 [자막뉴스]",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yNjlmd25EVUstQS1tbjVNNDBuQTJTM2JwQkZIdXFSRWI0aGV2VTk0VkxJeHRqUzhLR3FTdmg0VEZpSVBUcURCZXBWT2tYN0plQVBXRV9qTzhfU004QWc?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-11-29T04:36:00.000Z",
+   "fields": [],
+   "summary": "갈수록 거침없고 노골적인 북한...이젠 대놓고 핵 위협 [자막뉴스]"
   },
   {
    "id": "koreanstudentsinjapanarriveinpyongyang",
@@ -587,6 +1603,18 @@
    "summary": "북한, 12월 하순 당총회… 김정은 총서기 방중 관측, 대미 방침 행방에 주목 (KOREA WAVE)"
   },
   {
+   "id": "特朗普和金正恩漫画家的狂欢",
+   "title": "特朗普和金正恩——漫画家的狂欢",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaE5GUEthei1Zb1pvUWl5anBvbTM5SHNUV2Y1QVl0UXlsM3ExNEdpcnhZdzR6eldVN3dWRjRobFpuZUplWTBoa2Q2NWFJeUw1c3ZVQldmbkVZOHFnZW5TT1o3X0tEQ1VnZE0tUDhhSEx0YWdwVWlpT19MejNuXzBDeFFMSEJyM1hfNkhudkx4S2FlZ1ZhRDJ1bEZoS3JwRkY5ckk1UlM3Unp1NktSSno2cjVPMUhmaVBHcWdiSHBqZTdSUXFVRU9YVXA5X3RXUDB4a0JWZzlDLWQzaGNpSEtCc21JMWk?oc=5",
+   "source": "DW.com",
+   "country": "CN",
+   "published": "2026-11-29T04:09:43.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프와 김정은 – 만화가의 카니발"
+  },
+  {
    "id": "northkoreaunscientificempiricismmustbeeradicated",
    "title": "North Korea “Unscientific Empiricism Must Be Eradicated”",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlM3ZwWDVOZDBycloxa29oMkN3Z1h0aFVnZ0w0Q0x6MTVCMGpLU2xEck0zMTlBWHFFYzZOX2JnMHk3dnVENUdDajNqSkRmUnlLR1Rob0lTMHd1N0YzaGFzcGNENDJIV1V4MkloTzJB0gFuQVVfeXFMUGUzdnBYNU5kMHJyWjFrb2gyQ3dnWHRoVWdnTDRDTHoxNUIwaktTbERyTTMxOUFYcUVjNk5fYmcweTd2dUQ1R0NqM2pKRGZSeUtHVGhvSVMwd3U3RjNoYXNwY0Q0MkhXVXgySWhPMkE?oc=5",
@@ -641,6 +1669,16 @@
    "published": "2026-11-29T03:42:29.000Z",
    "fields": [],
    "summary": "포뮬러 1이 카타르 그랑프리 예선 우승자를 결정했습니다."
+  },
+  {
+   "id": "哪些国家领导人偏爱坐火车",
+   "title": "哪些国家领导人偏爱坐火车？",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSDQ3NTFJWTRoblROZVVFd3QwWEhjcngtZUdETHY5ZmNHdEZ1U1ZoSTJLS0VSVzhsVGJBcURxQVZlUW51VlhOUURLeExYbTBjY3psODMySlp4Z3dqZXE1NGJ4YUFROGlEQVBDeDBtb05tUnAycVR1OHM1by1NUXZwZkNsTTJua21EdjNXbzZUeEllQ1hsdEYzdEpBdG13MHdIcE9pWVJFd3BEU2g5X3o2aVRQcDUyYjY3SWhsclR2Y2lYRVBrSVFVOTQ0SENNQUNTWU4xR084bzU?oc=5",
+   "source": "DW.com",
+   "country": "CN",
+   "published": "2026-11-29T03:36:26.000Z",
+   "fields": [],
+   "summary": "어느 국가 지도자가 기차를 선호합니까?"
   },
   {
    "id": "screensinstalledhotelreservationsblockedpossibilityofnorthkoreachinasummit",
@@ -872,6 +1910,18 @@
     "politics"
    ],
    "summary": "북한의 스위스 외교관 폐쇄 조치에 대해 알아야 할 사항"
+  },
+  {
+   "id": "2026年首访选择平壤习近平如何延续中朝友谊",
+   "title": "2026年首访选择平壤 习近平如何延续“中朝友谊”",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxObGZ3LVdKeHczamY1RHhlSjhfUGJjSjlNWVNMR3IxTVpuR3V4NTMtMFpQeDVaZlZjbnpScG11SEw3a3JJWDF6MnBtMjZEaGN2YlJ5R2NzWXgyMjRQYVNNcGswek45NXRZYVFtOTRTTm4zQnM4MDQzLWFyZ01WY3pXQmJwYjJhWUpIWVZXOG42aW9LOGhNaU93Q2VEU0l0SU04c05FWG1yd1RfUnJFZGtVWS1LX0l6R254Z0ZreTRlN3hNNWZtRnJzb0FhY3k2RV9wVDJXNnF1NXI2c1F1emhkN2hobUY5elQ3Zm00UkhlOXFadWxKNEZxOXNSdllPZElzd1l5eU94WWk2R051YVZuS0xPbURNZlBtZ1dKN1BSVzIya2hHc1c0?oc=5",
+   "source": "DW.com",
+   "country": "CN",
+   "published": "2026-11-29T02:13:27.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "2026년 첫 방문지로 평양 선택: 시진핑은 어떻게 '중조 우호'를 이어갈 것인가"
   },
   {
    "id": "kimjongunandxijinpingpossibletoholdsummitinearlydecemberhotelreservationssuspend",
@@ -1574,6 +2624,18 @@
    "summary": "절묘한 타이밍의 핵시설 공개… 김정은의 속내가 보인다"
   },
   {
+   "id": "isanorthkoreachinasummitimminentsignsdetectedacrossvariouschannelsfullvideo",
+   "title": "Is a North Korea-China Summit Imminent? Signs Detected Across Various Channels (Full Video)",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TbDdWaExvSjVPSVBsNHVEMGtlVGlPS09rQkdSY1RrbXd5bmsyUnFMV1NxeDc3SGU4UmZKWi1wTDdHTThKSkdndXZVN2NNYVlrMkRpVHJnUmFDRUlOUFhuTnFTdk52c1IwclFtdjRR0gFmQVVfeXFMT1piTl9ZUTVUMjVYbEo4N2VkZk9pRkM1MnhUUkVSX2lBY3VYTVp3MHc5V0hVLVJTYUxmcVgtN2hJVVhXYjFZZ3dTNFE4eEZsUmV6anpuUXY0NGY0WHFKMFNYb1RuZEV3?oc=5",
+   "source": "SBS 뉴스",
+   "country": "GB",
+   "published": "2026-11-28T23:38:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북-중 정상회담이 임박한 걸까? 다양한 채널에서 감지된 징후(풀영상)"
+  },
+  {
    "id": "нетаньяхупредложилсоперникувозглавитьправительство",
    "title": "Нетаньяху предложил сопернику возглавить правительство",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVG1pTDRQSTdLZWtQUWUxeGs4ZEhPZVY0REQ0dFNVdUtoS1dqWVRRMW4ta1M5M0RobUpmWGg0UV9qNlNSQkVRMzk5RXJUdV9KT0wyNjQ3Q0ZDcUtYUEY4elNyVEJHTzlMcVBsZzdLVWlLNGFTYnRzdjM5bzdybnU4T0w2bU00VV80VWtfc0g0Vk4xY3dnZGEwbtIBmAFBVV95cUxQVG1pTDRQSTdLZWtQUWUxeGs4ZEhPZVY0REQ0dFNVdUtoS1dqWVRRMW4ta1M5M0RobUpmWGg0UV9qNlNSQkVRMzk5RXJUdV9KT0wyNjQ3Q0ZDcUtYUEY4elNyVEJHTzlMcVBsZzdLVWlLNGFTYnRzdjM5bzdybnU4T0w2bU00VV80VWtfc0g0Vk4xY3dnZGEwbg?oc=5",
@@ -1650,6 +2712,18 @@
    "summary": "수리 후 코스트로마 지역에 새로운 다리가 개통되었습니다"
   },
   {
+   "id": "zachxbt疑似为朝鲜黑客清洗bitget被盗资金的洗钱团伙公开求助",
+   "title": "ZachXBT：疑似为朝鲜黑客清洗 Bitget 被盗资金的洗钱团伙公开求助",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YUEpsNlVuZDV1eUk4RDFUOWhQM3FpTHZISkxxLXBGdDB5NXVTZE5rS2ZocWxOQ000SXMxbzJDZG1IYzhiMk1Eam5MVlllOThmakgwcWxaZw?oc=5",
+   "source": "ForesightNews",
+   "country": "CN",
+   "published": "2026-11-28T22:59:04.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "ZachXBT: 북한 해커들에게 비트겟의 자금을 훔친 돈세탁 갱단이 도움을 요청합니다"
+  },
+  {
    "id": "ロシアの無人機生産特区に北朝鮮労働者かカード窃盗事件の判決文が手がかり写真枚国際ニュース",
    "title": "ロシアの無人機生産特区に北朝鮮労働者か…カード窃盗事件の判決文が手がかり 写真枚 国際ニュース",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93RE5peFc0OTFzR3JBb0kyWDhzdlNjTjZPemFCWTRVazFsbGI5WmVTaGhPWXBrTjZNUGdNakxMaTVjbko4YWpjRmtYNWFJNGdIaDY5V0t5enN5cVRjN0Zsa0VlMlYwWXhoY1hKVFVxeWIwS2xjdFhTVVRmLTI3ek0?oc=5",
@@ -1712,6 +2786,18 @@
     "society"
    ],
    "summary": "北, 탄광촌 철거민 생활안전 대책 마련...실제론 주민들 큰 어려움"
+  },
+  {
+   "id": "李在明泽连斯基首会晤朝鲜军俘虏尊重自由意志予以人道主义解决",
+   "title": "李在明·泽连斯基首会晤…“朝鲜军俘虏，尊重自由意志予以人道主义解决”",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRHhUWmZFX2FVWF80MDAxVmRIVW1kOHRKT2d0enpEQjZXZklQX3M0ZFUxSkM5RkM3ckNPbEw4OHFmTURUV2pkU2xFVVAxUWRucWZCSEZ5cFdkdFNDMjBJdG1RY0pXLWtKNHVuM1AtYWtoVHVKSk10a3lJLVJkdmkwRzlCWGJIay1iU1ltMTdxOGlYbThWYWJxMlVvWmFDbWJL?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-11-28T22:17:13.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "이재명 대통령과 젤렌스키 만났는데…\"북군 포로들은 자유의사 존중하고 인도적 해법 마련해야\""
   },
   {
    "id": "압록강변호텔예약중단현재단둥상황은",
@@ -2007,6 +3093,16 @@
     "economy"
    ],
    "summary": "정보파트너 '의회신문'의 메시지로 정치경제 소식을 전해드립니다."
+  },
+  {
+   "id": "ваэропортубудапештанашли70кгмарихуанывчемоданах",
+   "title": "В аэропорту Будапешта нашли 70 кг марихуаны в чемоданах",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczVWZ1B1QjVTSWhOTTJOTlNSX2VNUjVKVHowMW5IVmpPWUlCYzdkVkVhSlk2SGxzNzhHNVZuZzA2MWQ2N3k2d0t4MGtVMDc1UVhUdlZZbGotUFFKQ0xOV1VkSmZOeWNDQURpc2wwSDk5YXJENm5FaTlfV2pRLUo2ZEtJdVhHcTBTSGpFR00tUGxoVFUzWTZlcGpqTVAwVEXSAZ8BQVVfeXFMT3M1VmdQdUI1U0loTk0yTk5TUl9lTVI1SlR6MDFuSFZqT1lJQmM3ZFZFYUpZNkhsczc4RzVWbmcwNjFkNjd5NndLeDBrVTA3NVFYVHZWWWxqLVBRSkNMTldVZEpmTnljQ0FEaXNsMEg5OWFyRDZuRWk5X1dqUS1KNmRLSXVYR3EwU0hqRUdNLVBsaFRVM1k2ZXBqak1QMFRF?oc=5",
+   "source": "Korrespondent.net",
+   "country": "RU",
+   "published": "2026-11-28T21:00:00.000Z",
+   "fields": [],
+   "summary": "부다페스트 공항 여행가방에서 마리화나 70kg 발견"
   },
   {
    "id": "核を持つ北朝鮮に対処する準備はできているか米国の政策転換が突きつける日本の対北朝鮮外交の課題",
