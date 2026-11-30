@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -56,6 +56,25 @@
    "source": "openalex",
    "added": "2026-11-29",
    "titleKo": "남한의 대안학교에 다니는 탈북 학생들의 미디어 표현: 비판적 담론 분석에 대한 사회 행위자 네트워크 모델 접근"
+  },
+  {
+   "id": "doi:10.5281/zenodo.24624913",
+   "title": "Beyond the Myth of Unification: Reconceptualizing North Korea as an Independent State through Long-Term Korean History",
+   "authors": [
+    "Daisy LEE",
+    "Gemini (AI Assistant)"
+   ],
+   "date": "2026-11-28",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.24624913",
+   "source": "openalex",
+   "added": "2026-11-30",
+   "titleKo": "통일신화를 넘어: 한국의 오랜 역사를 통해 북한을 독립국가로 재인식하다"
   },
   {
    "id": "doi:10.1080/29974100.2026.2766076",
@@ -436,6 +455,22 @@
    "titleKo": "문화재 환수를 위한 남북한의 협력"
   },
   {
+   "id": "doi:10.29261/pakvetj/2026.232",
+   "title": "Metagenomic Analysis of Mosquito-Borne Viruses in the Chinese Border Region at the China-North Korea-Russia Tri-border Area",
+   "authors": [],
+   "date": "2026-11-06",
+   "venue": "Pakistan Veterinary Journal",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "health"
+   ],
+   "url": "https://doi.org/10.29261/pakvetj/2026.232",
+   "source": "openalex",
+   "added": "2026-11-30",
+   "titleKo": "중국-북-러 3국경 지역의 중국 접경 지역 모기 매개 바이러스의 메타게놈 분석"
+  },
+  {
    "id": "doi:10.1177/00207640261496223",
    "title": "Post-Resettlement Social Stigma and Post-Traumatic Stress Disorder Symptoms Among North Korean Refugees in South Korea: A Cross-Sectional Study",
    "authors": [
@@ -653,6 +688,27 @@
    "source": "openalex",
    "added": "2026-11-28",
    "titleKo": "북한 안보위험과 한국 증시 대응: 글로벌 불확실성과 시장상황 비교 분석"
+  },
+  {
+   "id": "doi:10.37547/tajpslc/volume08issue11-04",
+   "title": "The Development of North Korea’s Nuclear Capabilities and Its Impact on International Security",
+   "authors": [
+    "Nurbek Abdurahmonov"
+   ],
+   "date": "2026-11-01",
+   "venue": "The American Journal of Political Science Law and Criminology",
+   "countries": [
+    "UZ"
+   ],
+   "lang": "en",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "url": "https://doi.org/10.37547/tajpslc/volume08issue11-04",
+   "source": "openalex",
+   "added": "2026-11-30",
+   "titleKo": "북한의 핵능력 발전과 국제안보에 미치는 영향"
   },
   {
    "id": "doi:10.64725/kjft.2026.12.2.51",
