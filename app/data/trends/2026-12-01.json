@@ -2,6 +2,681 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "xiwelcomesnorthkoreaskiminbeijing",
+   "title": "Xi welcomes North Korea’s Kim in Beijing",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVJEenl6M3JLd2RndlhlSmxaUTNTVThiT3RDc0hINUNRNXFmSHNNMlhXM04xOUNraXM1M1lwdnVoQ3JnbHlSTllJd1V3Q0hvZ0RUR2t1QkcwejBWOUZVQTdscVNWRWpuTFQ3dUpkSlM1bHVYWVE0eDMwVmI0Y3lTaUlxYVgtTGN6SGI5TWd6LUxVaFhUOVlpRkdiZ9IBoAFBVV95cUxOa2kybmdlWmt0WlNla2FMblhLY1Rrb2tBbWJQRnpaZTBvZ3ZMZFJpSkszYlpwUk9vcTBMUWN4R3pKTjQ2b2s2Umc1T2dlRUhjVjlCanA5WnNhZlpqcVVDSHJENHVtUnZJQUNJOVFENTlmQkRYUWZhOXlPY1B2ZThSbVJBU09kWTFNU2szckVRdEIxQVh5cFo1ZUJlVWpSVTN0?oc=5",
+   "source": "Dhaka Tribune",
+   "country": "US",
+   "published": "2026-12-01T09:52:20.000Z",
+   "fields": [],
+   "summary": "시, 베이징에서 김 위원장 환영"
+  },
+  {
+   "id": "northkoreaskimmeetsxionchinastatevisit",
+   "title": "North Korea's Kim meets Xi on China state visit",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlM5b1VCQlZfcU1aTVg3NTctOHRkeXJSMmV5M1VMWThDaS1CRXVSVXVuekxob2o0LWR6RmZwYlBKaE9CLXdwQ3N4V2txUTFUSHJ4emFRVUlBUUt6b3ZIQl9MZ1o2Q3VoMW5FQnZUT2dmTW5nVlp5cHR3YnphaVlkZ2Q5Q25adWR2SF90eWNHOVRQV2M4blE?oc=5",
+   "source": "CNA",
+   "country": "US",
+   "published": "2026-12-01T09:52:19.000Z",
+   "fields": [],
+   "summary": "북한 김 위원장, 중국 국빈방문에서 시 주석 만나"
+  },
+  {
+   "id": "ларисадолинарассказалаонеожиданнойпросьбелидеракндр",
+   "title": "Лариса Долина рассказала о неожиданной просьбе лидера КНДР",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZk1qT3BRTzdkVFlETkN3aWR6TTNQWFJsNW5BMHpXMXlEdU9TQnBwQzAtREl6bTBTejhLejg1cEVlYllzazRlVDlwU2NHeGgwbVM2eE1Va1E5cmlMMlFVVndwS2hmUUR5V05YbG41SmZraVNRdW1HUFRtRW1GaE1oSExuS2Z5N0dXWDlERGpGYVhRUkkzeUdEcktQODhzOFlPRkw1Wjh4VkRYU2FERTVfZzVuSVZ6QQ?oc=5",
+   "source": "muz-tv.ru",
+   "country": "RU",
+   "published": "2026-12-01T09:50:42.000Z",
+   "fields": [],
+   "summary": "라리사 돌리나는 북한 지도자의 예상치 못한 요청에 대해 말했다."
+  },
+  {
+   "id": "китайикндрвосстанавливаютотношенияпосленесколькихлетограниченныхконтактовнавысше",
+   "title": "Китай и КНДР восстанавливают отношения после нескольких лет ограниченных контактов на высшем уровне",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yMWZEdUZ1c1d4c0lUX256TVpadGpha2RBNEVxTkhtLW5pbWJGanI1RE1DNXdxSzBJTk1EcklUa1UtQjF1dlhmakJCVGlUWE5aMjEwVEVWZkE4MFk2bkxhb2VYa2F5dkZyOHVmbVdhRmppMGdDUE9R?oc=5",
+   "source": "SFG Media",
+   "country": "RU",
+   "published": "2026-12-01T09:42:04.000Z",
+   "fields": [],
+   "summary": "중국과 북한이 수년간 제한적인 고위급 접촉 끝에 관계를 복원하고 있다."
+  },
+  {
+   "id": "northkoreaskimjonguninchinaforfirststatevisit",
+   "title": "North Korea’s Kim Jong Un in China for first state visit",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZWtCa21KT1FQN3NQTEprSnliXzRmMTdMS1BLSURvc3hobFhyX1BHemk1V1UtVjMzSC10YkxTdFNEVkVidDgyaE4waHBtcnROVmI4R2kwWUJmQmRVVWNJMWp0bzJpOEdRcWJ4T1RuOTMwU3RBRHFxZ25wXzFKNjlZZ0hDTk5Sb1NvVndBa3ZHXzRmNWZsUm5jTGZzLWh5dw?oc=5",
+   "source": "The Business Standard",
+   "country": "US",
+   "published": "2026-12-01T09:35:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은, 첫 국빈 방중"
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinbeijingonarmouredtrainforfirststatevisittochina",
+   "title": "North Korea’s Kim Jong Un arrives in Beijing on armoured train for first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMTN4VmRvczlUVVFLbkhNSGE0Z1g5TGJTckRaYzRobUpIT2xpWEM4a2JVcUVvU0dXRFVuQlJGdDhpX1o3ZTFvd3EyUnlMV2dJZkdLSDNWd1BSYWNFamlFc2UyQUJpcHkwNHVRc3RtTmxjSklrakt3UGxPSW9EQzJBcVZMS0tzcll2THhQOXgwWVFrTGdVbmk1TjdHNlNkR3h0Vm5Ed0hsd1hQUHhCb2pYeW1lejl1Tm12TExLRm94WExIaHNT?oc=5",
+   "source": "Connected to India",
+   "country": "GB",
+   "published": "2026-12-01T09:33:55.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은, 첫 중국 국빈 방문을 위해 장갑열차를 타고 베이징에 도착"
+  },
+  {
+   "id": "howdoeschinanavigatenorthkoreasrelationshipwithrussiamorningcall",
+   "title": "How does China navigate North Korea's relationship with Russia? | Morning Call",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckE1WEdQT253YTE1c0swenlZRUpSb3dSOEFyXzlzR2VDUXdvMm1YZkRiSmF5alcxLVJlSjZCNUV4QWNaU1B2NlNQaFBRaDVMY0wwY0xaU1RlS0R3YnAyRGpPQkN6emhrSjFBcVF5eFpqeDRPaFU5ejRjNXhMLWJDSk1sNk1Ra2hVUTBzWlZraUdkTWpSTUx1N0lxN09JUWJiaVlIbWNkMTByRzFDWjRr?oc=5",
+   "source": "Sky News",
+   "country": "GB",
+   "published": "2026-12-01T09:29:23.000Z",
+   "fields": [],
+   "summary": "중국은 북한과 러시아의 관계를 어떻게 탐색하는가? | 모닝콜"
+  },
+  {
+   "id": "kimjongunarrivesinbeijingforfirststatevisittochina",
+   "title": "Kim Jong Un arrives in Beijing for first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQW93RmdtaEVMUVRYcXZkdlZISElrTThzZDEyNVZNWVBuczRYdXR1cnhwM24xenhwb0UtSjBaOGRodlE3eGRIT2xhUU93NUlBekV3Wm1TcE5XdUNvRklzbE03RFFfNi1wVEFjVlpxVHN4MHJhYjl4Nmx6N1RkWHk1ak9jSGZnd2VkNVdTNGg1RQ?oc=5",
+   "source": "Sky News",
+   "country": "GB",
+   "published": "2026-12-01T09:29:19.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 첫 중국 국빈 방문 위해 베이징 도착"
+  },
+  {
+   "id": "kimjongunarrivesinbeijingonarmouredtrainforfirststatevisittochina",
+   "title": "Kim Jong-un arrives in Beijing on armoured train for first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQXzhDWFpQYmUxN3dydkFDQUpPRDQ5aTFyS3ZUV2pjU3ZDcVg4ZmJxcFUzcC1jczlmazdYQ0o3ck4wR2RkelJDZkJ3UFhpNm9oaDRCNGwtS2tyeFZMNkNjWkxoTmt5YUZOY1UtYmswUFdweEp0SGhsMllMLXpIeHVJdkJrbVY1LThFM1NxX1M4eVV5Q05OMUx4ME43dV9sajM4R2NjQnFmbWc2b3I0TUg0MFZCdGhjQjgzVVJlZ3NpMTRFMk0?oc=5",
+   "source": "The Guardian",
+   "country": "GB",
+   "published": "2026-12-01T09:28:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 첫 중국 국빈방문 위해 장갑열차 타고 베이징 도착"
+  },
+  {
+   "id": "кимченынприбылвпекинсгосударственнымвизитом",
+   "title": "Ким Чен Ын прибыл в Пекин с государственным визитом",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVXMtdTRSd3hzNm1CWVd3UHFiZjBxX0RLNkFmWDV3V2ZRWGllXzZhaERQdlpXWTR2OEdteE1RRzNHYk9BVllRcnI4T2Y2SzY2Nno1c1hwcGROZ21KdXpYQTlHcjZrUWU5Y3dmdG1VRW5hZmxYWlloNWxMVHdKRU50Zg?oc=5",
+   "source": "Эксперт",
+   "country": "RU",
+   "published": "2026-12-01T09:27:42.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 국빈방문차 베이징 도착"
+  },
+  {
+   "id": "whychinaandnorthkoreaarerebuildingtheirties",
+   "title": "Why China and North Korea Are Rebuilding Their Ties",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2lFTkgtVTRxQTZNMV9ENENfWGloSy1KX0phNWhNQy0yN3BMcUo2cnMySWF0aFJmckpBLVZwanA2ZU9HYmFjVTRaMXBRczVvNVlycl9pS2xQSC1RNGNjNnIwWTlDVEhtOVc5Tlk4akV0M3JfNHVHNFJmWkNDcjQ0UnVtX1BPR29DR0xOUHgtYVExb1Y2QXpjMXNIemU0NXZadHlMMHFhS0VscUdkQi02QTFGVHk5RmpVWEMwaGxn?oc=5",
+   "source": "Bloomberg.com",
+   "country": "GB",
+   "published": "2026-12-01T09:26:27.000Z",
+   "fields": [],
+   "summary": "중국과 북한이 관계를 재건하는 이유"
+  },
+  {
+   "id": "속보시진핑김정은환영식후정상회담돌입",
+   "title": "[속보] 시진핑, 김정은 환영식 후 정상회담 돌입",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MSUpsMmhjWXFtSkoyaVB2MEYtSHFtT3VSenhKSV9yZ2JPdFlnY25sVTdmT0lwMEM3OWNlRHBfTTk1RkFmbzhlRkVYTEdYWHBpU1lqbXJfYTd4V28?oc=5",
+   "source": "KBS 뉴스",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-12-01T09:23:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "[속보] 시진핑, 김정은 환영식 후 정상회담 돌입"
+  },
+  {
+   "id": "southkoreatoinstall3navigationstationstocounternorthkoreangpsjamming",
+   "title": "South Korea to install 3 navigation stations to counter North Korean GPS jamming",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdm50MGEwYjhOdWFiQkdqbW1ZSFlQRnMxZGVEempCSU5hY1ltY294NHlJaWUzbU1WLWVINjktVlBSVWpPSzBMUU8tQU9FNW5qUWZLRTZhd3MzOFFMWnNjbktyRUtKV215VVJLTzZBMlJIODJkdm1WU2VkSlIwTkNDVmtiZTJ3UjF6TF9lSmtHbzlqc0FVUWdiRmVjRTA0SERVQU5hbXFJcGtjQ2cwcThxRGVB?oc=5",
+   "source": "NK News",
+   "country": "GB",
+   "published": "2026-12-01T09:22:19.000Z",
+   "fields": [],
+   "summary": "한국, 북한 GPS 전파방해 대응 위해 내비게이션 스테이션 3개 설치"
+  },
+  {
+   "id": "hownorthkoreaseekstoassertitsstatusasanuclearpower",
+   "title": "How North Korea seeks to assert its status as a 'nuclear power'",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOamVkMkVuc05NTWJZeWc0ZGlYaHJEUml0RVlSQjBFWFktSlZfZzh2MnM4YWVQV3pELU5LSzc1VHZlRy1LY2ZZdl8xQkR1UlNRRE9FRU9LNnlxMFhIOExoZHc0NDhfRFR3ZUJNZjN2QmFtd1lnNHFvMGdSTmxLalJDN2hySHh6VHJ1UnFDTHZBX3dDR1h2bnVPNmhGN0o0WHQ5YkFvY181dmVVQUFBSjBsQ0JocngzVjltU29EUk13T1VJTkkwanowTXpma0JkMkk1?oc=5",
+   "source": "Le Monde.fr",
+   "country": "GB",
+   "published": "2026-12-01T09:21:49.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 '핵보유국' 지위를 주장하는 방법"
+  },
+  {
+   "id": "первыйгосударственныйвизиткимченынапослеприходаквластисицзиньпинустроилофициальн",
+   "title": "Первый государственный визит Ким Чен Ына после прихода к власти… Си Цзиньпин устроил официальный прием",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0bVhqWHBfMmg0WFpkTDlWNldzTWplRDV6bWRQb09ndG5RN0lMcUpqeS1COVl2b09neGcwSm9LRFFhVGJ1OE5fU2dnN2hra2tMTzl4TXNLd2tKcHNTbzdLeUxR?oc=5",
+   "source": "재경일보",
+   "country": "RU",
+   "published": "2026-12-01T09:15:56.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 집권 후 첫 국빈방문…시진핑 주최 공식 리셉션"
+  },
+  {
+   "id": "какпоявилисьслухиобухудшенииотношенийроссииикндр",
+   "title": "Как появились слухи об ухудшении отношений России и КНДР",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX2ZMY2FwU1hfVWJWWTdQRGVIZTRxWjZjeVlLdWkyeF84d05zV0t1VEZiRnVnS25Qa2JwckxrXzlleEVDaW9lQjg0T2hKMjJWbmwxWkxPWXVVaFRORmVxMy1Va1FoVE85SWVOdWRsYkNnVjlDWU9wRmxtUUctTjl6ekxvTHMzS0I3LTBaLXZzZVBmOWF3ZkZhSndSN0VIQkFfV1BR?oc=5",
+   "source": "ВФокусе Mail",
+   "country": "RU",
+   "published": "2026-12-01T09:15:44.000Z",
+   "fields": [],
+   "summary": "러시아와 북한의 관계 악화에 관한 소문이 어떻게 나타 났습니까?"
+  },
+  {
+   "id": "chinasxiwelcomesnorthkoreaskimjongunonstatevisit",
+   "title": "China’s Xi Welcomes North Korea’s Kim Jong Un on State Visit",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVTBJY3lGSlNfc2g3SGpDdms0dU9RZ0ZMVWpRM2tqeFRHVlJmWUs0UXdlVW9qSVQtUlZiX01EYnh1QlFVaUN1UktURnhnM01tdmxCVkhDcmIwWVg1Vjg5cWd3ZzBNNzBXZnJWUDMxRWRvekgwUVJsN1BMbVQ3c1A5dzkyUU5wUmdIS05hM3V6Vnd1Z1ZuZ1h1SjJjM0N0REtCeC04eFhiMEc3VGJWcFRHMDR3?oc=5",
+   "source": "Bloomberg.com",
+   "country": "GB",
+   "published": "2026-12-01T09:07:36.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "중국 시진핑, 북한 김정은 국빈 방문 환영"
+  },
+  {
+   "id": "northkoreaskimarrivesinbeijingbyarmouredtrainforstatevisit",
+   "title": "North Korea's Kim arrives in Beijing by armoured train for state visit",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSjVMTzE0bGVGUzN4Q25Zc3BTUXBqeUk1WV9GaFh2R3pyb2FXUmU4UTBwa0kzcVJGWm9lVWdyclV1SEJyTW84YVo0TmZpVVVDeHpibHZ5endRNWs2REJSNnk0MHFfQi1EWWd3cHRQRHpnXzZ6MlIteE9KMnl1REFXX0U5R1lOa1N4S1hkWHNVVlRlZVBCd2VURUZQbXhyRWdIcUpoek9ta2VDMXh0?oc=5",
+   "source": "Awani International",
+   "country": "GB",
+   "published": "2026-12-01T09:06:35.000Z",
+   "fields": [],
+   "summary": "북한 김 위원장, 국빈방문 위해 장갑열차로 베이징 도착"
+  },
+  {
+   "id": "northkoreanleaderkimjongunarrivesinbeijingforhisfirststatevisittochina",
+   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFk4aXR3bVFaNkVMdF9MZVlWUk9UZkRZcVJBSnI4MGEwVVo1T2xkMzNLVlUtaUVud2FqVkg1U2txNnVUbG5ESUJUWFlsNnFNYkZQY3VkQ3NFM2xiQnNLQmhMTmRHbjJpaUpjNUhzazZIejR0RktlSFI1Y2RpbGY5MmVENFVFTkRWdi1XdkxwRDVRd3o3a1JF?oc=5",
+   "source": "AP News",
+   "country": "GB",
+   "published": "2026-12-01T09:02:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 북한 국무위원장이 첫 중국 국빈방문을 위해 베이징에 도착했다."
+  },
+  {
+   "id": "кимченынищетпутьктрампучерезсичтоскрываетособыйвизитдиктаторавкитай",
+   "title": "Ким Чен Ын ищет путь к Трампу через Си: что скрывает особый визит диктатора в Китай",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSEVaeDdxbXN3Mnp2Q2lmNnJ5UVZ5TmVkNWlVd1otQXZWa0EwM1RkQ0NVUWdBa2k2U2ZyanZLd0tSLWllM2RKc0hsVkhxNnJ1T1ZvZ25HdXRBamlrTldPUnpub0dYR0ZzY1ZNbHNUenVnUEU5LU12cEJEaVJKSnlDSUdEUm1UZW9KbHprTUNINGZPTzdYU3BqQnJVV0VhbVZGMFBPTG5UYk1fR3RFY3ZXWElqblBva3UzSHFQdkszVnAwbFNo0gHKAUFVX3lxTE1qbWxGUlpRRlVkTUJJMjkzZngtZkFVNHV0NEs0aVhsWEtyejBKam1Tbzc3aEV2eklfc3p3UGFNM2RtdDV5MjBiZXh4eUxQZWh2QWkxQ1hpQjhtYzdKc0N3SWJva1ZYdG5rdWE0MXlIenJLSFlYY0pZWFJhNWVCWU1lbFBzZk9DU2tGMlQxNHZ0MVoyZVdlRnAtbTlmWXU1cWFVSURwV0RmbmtNNGhZdlNjdEZKYmVNMk5ibnlpQXVEaWhLRzZLbnY3V0E?oc=5",
+   "source": "ТСН",
+   "country": "RU",
+   "published": "2026-12-01T08:59:44.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 시 통해 트럼프 길 노린다: 독재자의 특별 중국 방문 뒤에 숨은 것"
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinchinaonhisfirststatevisit",
+   "title": "North Korea’s Kim Jong Un arrives in China on his first state visit",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXBlSU1FRmZRUl9VdkR5MTlXdGU2SHQtMVY5OVVtUzBkSmw2dEFCOUk3cWdvMU9uU3dWNXV4RU1pVjNRY04xc01mNXFNS2s1eDVoTWtHWGRfNVBTcXpEZ254eW5heWczYkZLNmk4cjV4RmtDWEM5b2twcDRPT2NfODVXT3djeGQxVmU3UkpNM2hqcDNrblNycXBKcmM2UEo0ZU1sdk41aw?oc=5",
+   "source": "NBC News",
+   "country": "GB",
+   "published": "2026-12-01T08:56:18.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은이 첫 국빈 방문으로 중국을 방문했다."
+  },
+  {
+   "id": "northkoreaskimarrivesinbeijingbyarmouredtrainforfirststatevisit",
+   "title": "North Korea’s Kim arrives in Beijing by armoured train for first state visit",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMXJGUlc0SUZ2UzZEZVF5dUVXak03RkZ5NEhjaVRSeEllVk9sY0dkeDhTdjI2bnB4am44MzVWd0k1Y2xfc0ozenhEQUVLa2tmeG1aR20zQzdCcVdKOE5xYnVkU2VtT3JwWnh6T0Z5R3FSZlQ4cGhldk1Rd3ZqQTgyVTljWTVfUFdNcWwzT3FOdUhNZURYR3NfM05yRUItNWZYMXNyYmpSN290My1vZW5Kak5vN3R5dw?oc=5",
+   "source": "Philenews",
+   "country": "GB",
+   "published": "2026-12-01T08:54:29.000Z",
+   "fields": [],
+   "summary": "북한 김 위원장, 첫 국빈방문 위해 장갑열차로 베이징 도착"
+  },
+  {
+   "id": "кимченынприбылвкитайнапереговорыссицзиньпином",
+   "title": "Ким Чен Ын прибыл в Китай на переговоры с Си Цзиньпином",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNW9uRnFvM0pNbHlZVi12QXFUSjVEV1JsNUlSY2hnMEhyTEgtZFZlR2VjcjVLM21tTUJwc282T050dEpSVkRmNm55ZFByZXM4bkdZRV9MakQzd3ZIcktPWHpGSlFiTkc2SFJmRFdiYUdXalhCOThmR3RFN3dRN2RUUHBsSUdoZEVHQmVPS2NXRDEwaVkxei1jdXF2aXZSdE4tTzVLOEtRSGtpRFB3RUNkdnp1UDcwWjNsWGhPNHE0R0tOdXBNNExfOGcxd3nSAboBQVVfeXFMTmpmcGVGUjBGa2ZPbWpIYzVMWnhHYjVWMVBVSHlYb3MtYUJNV2kxTjByeS1vcld4cU9DWEZvUFgyUERyckJZNUdjdkZ3eTcyZGxIM1NPZWtWYkdNTEhHajQyLXVRZmU3OUhOLTFUUXhEcmFBWkxXWmNHSGJzYWNvdFNPUjNlbFpLbGE0UlFGYVRFT0lOZjVOdEtMc1FPV2FlRzZxQm5vVHUzeDQwM1A2djVhODJ0TWl3aGNB?oc=5",
+   "source": "NV",
+   "country": "RU",
+   "published": "2026-12-01T08:54:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 시진핑과 회담 위해 중국 방문"
+  },
+  {
+   "id": "northkoreaisgettinginonthebraaiasnewbulgogirestaurantsboom",
+   "title": "North Korea is getting in on the braai as new ‘bulgogi’ restaurants boom",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXF6THJHOWVHdWZhWlZVcW9aMGtnRXUwOHhWY0dXRDVmRHdGTFBJNXpCblNMXzlrT2VhVFpZMC1US014RHpmQ3RxOXR4UzRZeVNZLVJvUkN0a2FUWWFzdDJxLXNEVkhRUXBsUXZJNHdiMGVSYVVSU3Raa2JYOGVCaWRfZGJZQ0ViSjVaWUNtbnZKT3dQcDdCV21DakhMQlZmbG1wSEZB?oc=5",
+   "source": "EWN",
+   "country": "GB",
+   "published": "2026-12-01T08:51:16.000Z",
+   "fields": [],
+   "summary": "북한, 새로운 '불고기' 식당 붐으로 브라이에 뛰어들다"
+  },
+  {
+   "id": "chinaspresidentwelcomesnorthkoreaskiminbeijing",
+   "title": "China's president welcomes North Korea's Kim in Beijing",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hOVdEQ3RXU2hUS2IxdFZiRjIxZy1kak9EZHBNdC1VRi11WnA0UnJZQTN0cmJ6QVN1LVpDcVdVbGQ5TUR2bGs5ZWJ1M1VweEpTSi1zS0FnaGJ3c25sRGtFeXo2YjU5ZEdvOHlEQkFwdFNLREw0?oc=5",
+   "source": "RTE.ie",
+   "country": "GB",
+   "published": "2026-12-01T08:51:11.000Z",
+   "fields": [],
+   "summary": "중국 국가주석, 베이징에서 북한 김 위원장 환영"
+  },
+  {
+   "id": "시진핑인민대회당서김정은국빈방중환영식개최",
+   "title": "시진핑, 인민대회당서 김정은 국빈 방중 환영식 개최",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uZHpzQzVSWDFVYS0teDFvNHdXa0hsdjVyWEV2dE1femxxZkhZbl9GdV9OSXVPUEdOU0xSQ1FQUVU2aGRoT0xqVlcyRzZMcXlmaVlheUI0LWpNRXlBd1HSAWNBVV95cUxNWTlWSGk5bEIxTTJqMkpNLURQcHY1bjZHV0Q5Tm5tVjRqcFo5NXdSUjdYenRGLXUxUXF1Rmowdkl4NjYzRGtXdW51YU40VmdTMjBibngyNjNMYW55UnBEWkFiVDg?oc=5",
+   "source": "채널A",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-12-01T08:43:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "시진핑, 인민대회당서 김정은 국빈 방중 환영식 개최"
+  },
+  {
+   "id": "whyiskimjonguninchinaandwhatsinitforxi",
+   "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalh3MDY5OU9Felk4bzQzX3JSZ0ZpV0FKblpqVjJoYnNsR0d6Q0xqdjhKRWMzY3FieTdjMWdkemxrYmdWUHBOZmZ0bzl3R3VNYmQxT0hLZ2Exc0t0a1NXLWhrNjhwTXhySHV6c25obHU1MTk4YlJzaHJMTXlQTzhwdzR1NzVKTjBTUUNWNkdRNjA?oc=5",
+   "source": "The New York Times",
+   "country": "GB",
+   "published": "2026-12-01T08:42:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은이 중국에 있는 이유는 무엇이며 시에게는 어떤 의미가 있을까?"
+  },
+  {
+   "id": "whykimjonguntravelsinaslowbulletprooftraininsteadofflying",
+   "title": "Why Kim Jong Un travels in a slow, bulletproof train instead of flying",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYXR0NTVld2ExenVOWGdUVkZwN2p4UlAxeU5kNkpkRmtVZ2xGNjFOb2VvU1dGeWtZNFYyNHF2TWlDTUhiVWFMNm9EOXFieGdiekVSU3FwMm96emxuaTkyVUVOTEhlM3dJOEpqS1JiVmVHUWQ2RGl2cUdKSFg5eUwtMGdXTEFjeVE5U0hTdW9Rc1lpOE9Eb2Fxek01OEdENFF6S2UxTnQxSzU5ckNGTU9zWG9lN1RsSnlEWkwyamw4TdIBxgFBVV95cUxNZkVFbldwU3FjM3pZVFdET1RFSURYckVrVVh6djV2dmd4eVA5UVJCVFhHT3BSeGtJUEtuYmU3WmJFTENVOFczUFZjNzJSaldSNVppWG5vNEkybmcxc2hsVnAzWEliU1dhejllczZTeDdUaHM0RGFRUlpBdHl4bkh1bkxYWDlISTkxcFhINUpNRWlWcFlUQ3BPNXd6aGV6akIydXlxTzJwLWN4cno3N3N0QjZHZDRaLWJPQ21Cd01xaFBXX2F5YUE?oc=5",
+   "source": "The Indian Express",
+   "country": "GB",
+   "published": "2026-12-01T08:41:26.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은이 비행기 대신 느린 방탄열차를 타고 여행하는 이유"
+  },
+  {
+   "id": "кимченынприбылвпекинпервыйгосударственныйвизитлидеракндрвкитайза44года",
+   "title": "Ким Чен Ын прибыл в Пекин: первый государственный визит лидера КНДР в Китай за 44 года",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUdpdEFLcXRyZnZoTjBTTFpzZ1RDRVVEbUVKSjZIbnctTG1aVzdEclZFMDh5Zmo5TTZ6WEpzZmhpUi1lcUtkdjA0dHVDbDUyRGRNczBEUzF4QjRlSEF2akl0TjBSOFNhU1phUEhkenN1b3kwZVVQQkR0anN0VmljcExkNXltWHVCTzNYQjNXSGJxdHZpYlJDS2NfZEc2YU02Z0JyUVFraw?oc=5",
+   "source": "Прямий",
+   "country": "RU",
+   "published": "2026-12-01T08:40:02.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 위원장이 44년 만에 처음으로 중국을 국빈 방문한 김정은 위원장의 베이징 도착입니다."
+  },
+  {
+   "id": "northkoreakimsdaughterskisinaluxurystöcklioutfitwhilethepopulationscrapesby",
+   "title": "North Korea: Kim’s daughter skis in a luxury Stöckli outfit, while the population scrapes by",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaGk3VGswWXdLRXJSNmdzX0E2cWtIZjRXbGEtUEl2R1J1RF9jbWNramo4ak9RNTNWem1VbWN6MXFZUUVVME1WYk9peld5UGtTbEh2RnF0LXBKOFZ2UzFzaGplX3lIREUweU5jdEVlWmZmYkRoSkxZbUFDajJiODY3TXFhZWVHUDRPRWpkU2tMM1R0QUtuajN4X0Z5cDRKaGpfQWFlbzVZeDY0SThycDN0bWltelYyVUczTlZlSlNhQjVzRUY0cWtJTFBraDIwLW5WelpFeQ?oc=5",
+   "source": "FashionNetwork - The World's Fashion Business News",
+   "country": "GB",
+   "published": "2026-12-01T08:39:49.000Z",
+   "fields": [],
+   "summary": "북한: 김의 딸이 고급 슈퇴클리 복장을 입고 스키를 타는 동안 주민들은 인산인해를 이룬다."
+  },
+  {
+   "id": "northkoreaskimbeginsstatevisittochina",
+   "title": "North Korea’s Kim begins state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWFlZU3lOT1RvMjB5dThMWmY0SnRJVWEtMUFENUsySnpNdUpvc2s1em5MSXBLWTNvZkxhbFRDZEJySUpIUUotNjlfa2xUUFhWVmpxUWNmN0QzendVRlRIVzM3c1lpUGlpdTdaVk9SczM4eFJrNTB5Vm5DcDVLemlsZ0xQcWM1b28?oc=5",
+   "source": "Minute Mirror",
+   "country": "GB",
+   "published": "2026-12-01T08:39:29.000Z",
+   "fields": [],
+   "summary": "북한 김 위원장, 중국 국빈방문 시작"
+  },
+  {
+   "id": "кимченынприбылвпекинсисторическимвизитомвпервыеза44года",
+   "title": "Ким Чен Ын прибыл в Пекин с историческим визитом впервые за 44 года",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa0p1SGxrOFcwWEtKTWk1NUk1QkIza2g0UlFsdmQwOHFZVUlCWVNUMXlTazZycXJtWmpkRG1hRFBCbzBOSlFqXzBSQUJtQy1xcm9wenJ1WVZKdmtqTEdmeUdmOFdNWkhSei1QNE9OLVpfdGx4MkxNekd2SjlfakgyUWtkVjBoSXdwV1JKYWhicmQ4cWJjZWpWcUxhbDlQTEN5aVE?oc=5",
+   "source": "Бакинский рабочий",
+   "country": "RU",
+   "published": "2026-12-01T08:36:42.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 위원장이 44년 만에 역사적인 베이징 방문을 했습니다."
+  },
+  {
+   "id": "northkoreaskimjongunarrivedinbeijingbyarmoredtrainforhisfirststatevisittochina",
+   "title": "North Korea's Kim Jong Un arrived in Beijing by armored train for his first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3bTMySVY2UDRzaHlUaFFvTE84TmlGQ19HelF3YzNqMjNEV3Vsay1fdEw5OFphN0FGTzk4cGczZkduNVF4UzZxTkRtZjRTcGsxRkw1Zkg3LTJSVW5wb0U4?oc=5",
+   "source": "The Jerusalem Post",
+   "country": "GB",
+   "published": "2026-12-01T08:36:15.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은이 첫 중국 국빈방문을 위해 장갑열차를 타고 베이징에 도착했다."
+  },
+  {
+   "id": "увиделапортретысосвоимизображениемдолинаопопулярностивкндр",
+   "title": "«Увидела портреты со своим изображением»: Долина о популярности в КНДР",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWnhyTFYxSGFxUENJbDJKN2RhNzZveTBtZ3FUdGhpb2FaMmkydkxtdVVPVVlVOUxKYU1tMjlhblFISTVJUnpLNXVoSnhCXzVySTlDdHktNDlycFVTOVBBdFB0SmRNaG9paWZ1X3AyOHB6QlNJUGVVc2xvWWJQcXFXemdtRVVjek1qTVV2VDlMYUZPQnd5dnhHOQ?oc=5",
+   "source": "NEWS.ru",
+   "country": "RU",
+   "published": "2026-12-01T08:33:00.000Z",
+   "fields": [],
+   "summary": "“내 이미지가 담긴 초상화를 보았다”: 조선민주주의인민공화국 내 인기곡"
+  },
+  {
+   "id": "japanesemedianorthkoreachinaofficialsummitexpectedtobeheldondec2",
+   "title": "Japanese Media: North Korea-China Official Summit Expected to Be Held on Dec. 2",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NUmlKT1VVSDhlTUh6aTNJU2J5TC1MMlVPeWw3NVlCd0ZJYS1fXzIyTDBvODhvckhIa3FBckxaOEg5RnB5NHdKckZhSDJQb0Y4NlVVbVBLdkFPZHpYNjU5U3BjeWdxc3ZMWnV5VU9B?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "GB",
+   "published": "2026-12-01T08:31:59.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "일본 언론: 북-중 공식 정상회담 12월 2일 개최 예정"
+  },
+  {
+   "id": "northkoreaskimarrivesinbeijingbyarmoredtrainforstatevisit",
+   "title": "North Korea’s Kim arrives in Beijing by armored train for state visit",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTGsxMlFwby1jNEVYRGd0WFdxanRWbzJaZXhJNjZIdEZsa3RISmRwTDBNaHYxRndpWmVfN0hrNFl4Yk5jcGk5Z3hVYTRoQzV5VDFZMnRrZUxhbThvc0FUb2hmSnlUYk42dGkyRGtObWlqcWY3SDJWVjNyR0JzMTdwT3laNC1QbnZrdkNyWGFORG9hTTZlTWVRZ1pn?oc=5",
+   "source": "The Japan Times",
+   "country": "GB",
+   "published": "2026-12-01T08:26:15.000Z",
+   "fields": [],
+   "summary": "북한 김 위원장, 국빈방문 위해 장갑열차로 베이징 도착"
+  },
+  {
+   "id": "лидеркндркимченынприбылвпекинсгосударственнымвизитомпоприглашениюпредседателякнр",
+   "title": "Лидер КНДР Ким Чен Ын прибыл в Пекин с государственным визитом по приглашению председателя КНР Си Цзиньпина",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNGNGVnY3YlFCOFZ5bWFBdC1GcUZpMEtKZFM0blk2VVdLMlBMNnlVV3RPVmtsMUhVMzhuMjdydEVISjQ4TFozX055T0Uza1ZEQkphN3o3YzBlbWxWdjBSUlZ0eUEtT2lOY215WEJhcFlDeG1ZcmJkLVJVYUpxM3I2akFWa29UOVZIejlkd2E5MkpfTGJGd0ExSnlNNU1CSDdNWElQaFZfblBDZ3dNT2NtcHRfM19JMmJxNHI2YXdXcEV4WTRIWFlkbmFLcFh4QWpkQXA1REdIbk4xdw?oc=5",
+   "source": "Портал РЕПОСТ",
+   "country": "RU",
+   "published": "2026-12-01T08:21:44.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 북한 국무위원장이 시진핑 중국 국가주석의 초청으로 베이징을 국빈 방문했다."
+  },
+  {
+   "id": "кимченынприбылвпекинспервымза44годагосвизитом",
+   "title": "Ким Чен Ын прибыл в Пекин с первым за 44 года госвизитом",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55TG9WaEY1dWxBR1gxdGFTM0lZaUwxSnlLV1ozWF9kbWxxUDFudFl6d0dRWmFyNWdEekRzTkRVd2RyT3NwZDg1OUtNRWFtdmxuMHlIRkxzUEdLbEI0QkhSOHl1Q2h0UTRYaUNkVU82SC1NWjBvc0FfY1ZYN0tIcjA?oc=5",
+   "source": "RTVI",
+   "country": "RU",
+   "published": "2026-12-01T08:17:09.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 44년 만에 첫 국빈방문 베이징 도착"
+  },
+  {
+   "id": "кимченыннабронепоездеприехалвкитайспервымгосвизитом",
+   "title": "Ким Чен Ын на бронепоезде приехал в Китай с первым госвизитом",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56S2xRZDNCY1E0TnQ1LVp1MEh6bl92T2JlUG53OGo0SHRnS3hEOURHVHh2RGlkd29vWEZWZHlQOUhUUURkc2ZSdXdHWmE3dmVw?oc=5",
+   "source": "CentralAsia.media",
+   "country": "RU",
+   "published": "2026-12-01T08:16:29.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 첫 국빈 방문을 위해 장갑열차를 타고 중국에 도착"
+  },
+  {
+   "id": "этотчерныйседанподарилпутиннанемкимченынприехалнаавиабазу",
+   "title": "Этот черный седан подарил Путин: на нем Ким Чен Ын приехал на авиабазу",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTk50Wi05NHpHRWVhZS0yczRFV3U0TGxQb1ZRX1A1OHFfcDJSdTNnVWhWZGlTczMxSXNraHl3d2ZjdDlxZWNobk50SDUteHhOQUVlcFR2YnpWTnAxMDVTaFAwV2pxSE9CSVZfZVU3ZkRsSVRjR1I0TmxTaTBSR1Z1U0lhTQ?oc=5",
+   "source": "Авто Mail",
+   "country": "RU",
+   "published": "2026-12-01T08:15:35.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "푸틴이 준 검은색 세단: 김정은이 몰고 공군기지까지"
+  },
+  {
+   "id": "kimjongunarrivesinchinainheavilyarmouredtrainforhistoricfirststatevisit",
+   "title": "Kim Jong Un arrives in China in heavily-armoured train for historic first state visit",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ192ekVXM2dqU3RBamN2dnUxYU5uMy1pQjZIdXQtaE1mQ0ducjVrcTNRSUxxaDl4d1hLaEJINlJ4WXpGXzhLRU5rYklxR2NZQjg1NUtMRzBTaXBNMWFEOXZTUkR0WDdLTTFEYktvZlZJV3RHMWlSVXJoMjFkSWxmTG9QbmJmQUJ5dlhHRFlGLW5SX21GcTBtcFQtSUx6bVBVRFdJ?oc=5",
+   "source": "The Independent",
+   "country": "GB",
+   "published": "2026-12-01T08:10:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 역사적인 첫 국빈방문 위해 중무장열차 타고 중국 도착"
+  },
+  {
+   "id": "theslowtrainfromnorthkoreahowkimjonguntravelstochina",
+   "title": "The slow train from North Korea: How Kim Jong Un travels to China",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWFHdFpuR21wTWFxcXFHUGxOd0s2OC1LTHVSVU92LTFlQjdaS3JIUlVsdVpQUDJIekxaUl9UUGdKXzBEUzhZWk1hYmp3d01KVnNLcG1NbkszMHJBRVh0aDZtek9vZnBPSHhvTTNMcVMxbm5kYXJzbDduekpRcXJidEtfeU9EUGN2UGsyOFJZb0ROR3dhMV83TFFhbUtENjJzTVE?oc=5",
+   "source": "Reuters",
+   "country": "GB",
+   "published": "2026-12-01T08:06:32.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한에서 온 느린 열차: 김정은이 중국으로 가는 방법"
+  },
+  {
+   "id": "kimjongunarrivesinchinafornorthkorealeadersfirststatevisitin44years",
+   "title": "Kim Jong Un arrives in China for North Korea leader's first state visit in 44 years",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTks4RkNBMHRkSjhTeHRpbEVZQ3lDeEVvamNkZ1R6R3lTeHM0VmoxV3phenJueDNSYjFHb1VISHRESnRzYTlRUUlpcGMzWGtZbWFRUEFRdk9PdXN2cXlkcTQ4THlyVVJKX19xc0dMYmVGN3R3VGZBQ2lvMmNyU25yWklnbWU1aHRNN0VTanZWbGZDUG85ajNV?oc=5",
+   "source": "RBC-Ukraine",
+   "country": "GB",
+   "published": "2026-12-01T08:04:35.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 44년 만에 첫 국빈 방중 위해 중국 도착"
+  },
+  {
+   "id": "northkoreakimjonguninnorushtomeettrumpashedeepenstieswithbeijing",
+   "title": "North Korea: Kim Jong-un in no rush to meet Trump as he deepens ties with Beijing",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00aFJRREN6ZGc4Skg5SmNwbjM5MENnclRPRUlCLWoyV2hnVUVLMDZ5ZV9ORElFaWhkUUx0cEpDZk9TeHprLVJKWllnU0V5SFhmNFpj?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "country": "GB",
+   "published": "2026-12-01T08:03:57.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한: 김정은이 베이징과의 관계를 심화하면서 트럼프를 만나기 위해 서두르지 않을 것입니다"
+  },
+  {
+   "id": "northkoreanleaderschinavisitmayraisestakesforfuturenegotiationswithwashington",
+   "title": "North Korean leader’s China visit may raise stakes for future negotiations with Washington",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRTBiaHJaWXMzU3M1NGlsQXRoX09KaXo2bXVLYlVRVjRhZFRIXzhzR2k2VzFtaW1rYUtDWTJ1MG95VHR1d2liU1B0TGFxSi0tS3B0TDdhOUhCMzhsMmZHQmZhdjA5OVZpWWJSbjJOWUtITHpfR1VPVUFlUkIyc3hfcVU2aVljNnNrRktsZTJrX1JEM1dYUUtMWVBnS3NweUQxR3c?oc=5",
+   "source": "Stars and Stripes",
+   "country": "GB",
+   "published": "2026-12-01T07:57:38.000Z",
+   "fields": [],
+   "summary": "북한 지도자의 중국 방문은 미국과의 향후 협상에 대한 이해관계를 높일 수 있다"
+  },
+  {
+   "id": "chinesestatemediasaysnorthkoreanleaderkimjongunarrivedinbeijingforhisfirststatev",
+   "title": "Chinese state media says North Korean leader Kim Jong Un arrived in Beijing for his first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWJXeGNmRW9mbkVSTVdYcTJyNnNNTTdfSHJxVUtaMzNQbEhaWFlCcDNCVVN4RElFY252eWVkc3VKRGppRDlIMFlQS3ZEaEE2dHFJS09OSGNOTHR6VGZWZkhySDA5bVhBZkE2Z0NTeHNpZ18zYks4VmpMNllVc0FCeGZBSEZ4c0N1eDR6TW5pMHR1akZ5a2fSAZsBQVVfeXFMUG54cHdaVWh3Y3RmMkFOSVNwZlNVTk9mZkpUVXFVNTUzUGR0a3NtUGpxVEUwMGFleE5iMFRBMnpua3VLN2lSNmQtMzYxRmdZY2pCOFUwd091QWhhbThNN29mQTlZSjZ5RzMzUkpuTWl4UDdIdXdCczBJaEhjYWFUOG5sWWVVMzQ3aTRLYmZZQy10ZDRObWVKQVVlZFU?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "country": "GB",
+   "published": "2026-12-01T07:53:21.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "중국 관영매체는 김정은 북한 국무위원장이 첫 중국 국빈방문을 위해 베이징에 도착했다고 보도했습니다."
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinchinaforhistoricstatevisit",
+   "title": "North Korea's Kim Jong Un arrives in China for historic state visit",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRlRZRnE4a1Z4QnpLbUlreFRfSFlLeG5qLWxZZnl4X1plRFBwQk1vckRObVQ2Nm9OWFJRTVFYSWRQSHQ5RVc1U3ppYndnV3d1a0hfeDNZUVVwRURIbHBqY0tienR0VGY4RENEbzVnUmpMR050QVRST0ltYmZvanM3VXN2U21wZVJ3VHZuTGcyVE9MMjdCNkl0cnBKQjJObmhweFFNTA?oc=5",
+   "source": "Sky News",
+   "country": "GB",
+   "published": "2026-12-01T07:38:38.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은, 역사적인 국빈 방문을 위해 중국에 도착"
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinbeijingforhisfirststatevisittochina",
+   "title": "North Korea’s Kim Jong Un arrives in Beijing for his first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTZ5Vl9iTUNpMVJYaVpuVVUzbVZadDFRWmlUN2dzVnVDN0pSNE5pZXNoVTZ1cDNsa1NDQ3UtTWRzRkdBQWhuazFsaVhQQXhuUEdlZTNwczdQMWR6MU5fMDlSV21lN2tob1BGbWN2dng4d3FvVzQ1V2phb2o5ZEtNYWhoSl95YUhyUEZILU9TQ29PeG5DVDltUHRxLUx5dXhrNkwwaGdoY05yMDdsUmlCOTVWVVFzY000eThCZE1NQlk1QjA?oc=5",
+   "source": "BreakingNews.ie",
+   "country": "GB",
+   "published": "2026-12-01T07:29:51.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은이 첫 중국 국빈방문을 위해 베이징에 도착했다."
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinbeijingexpectedtoattendsummitwithpresidentxi",
+   "title": "\"North Korea's Kim Jong Un Arrives in Beijing... Expected to Attend Summit with President Xi\"",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQ1N6elRzNnhLMjhROHZ6djVBYmc3UnJGeXRMT0ZuOGt5M04xdW9KbDB2X0hiaXNHbFI3SGszOU51QzdraW5PMDFUYkJUbWFsQ0lOYUNoMUNGRV9hdFNkUUZTR0I?oc=5",
+   "source": "아시아경제",
+   "country": "GB",
+   "published": "2026-12-01T07:23:50.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "\"북 김정은, 베이징 도착…시진핑과 정상회담 참석할 듯\""
+  },
+  {
+   "id": "breakingnorthkoreaskimjongunarrivesinbeijing",
+   "title": "[Breaking] \"North Korea's Kim Jong Un Arrives in Beijing\"",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoSjRHc0VzYlVHLUt0Z3RwUXpwUDlDOV9uck41WDYwLWJ3UVZMaEZ4M1hWajdKZHVURkMyVS1MaVBjNGtYc0pYaS0zSUttWFBZX3h4clViTUpIeTQ1TkNxM2NRQi0?oc=5",
+   "source": "아시아경제",
+   "country": "GB",
+   "published": "2026-12-01T07:00:58.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "[속보] \"북 김정은, 베이징 도착\""
+  },
+  {
+   "id": "사사건건김정은국빈방중북중정상회담의제는",
+   "title": "[사사건건] 김정은 국빈 방중…북중 정상회담 의제는?",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qV1BWLTJjN09KY3gwQkFMOEpfX21mVVptb2xFdGpfWjR4WTJGLXJvaWdsM0pZWDhZRzh6RjZBaGRLcEtwTVY3bU85ZlQtYVBVNHhGdzQ5MXpZZ0JCelNxUnBDRFVzZw?oc=5",
+   "source": "KBS 뉴스",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-12-01T07:00:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "[사사건건] 김정은 국빈 방중…북중 정상회담 의제는?"
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinchinawhereheisexpectedtomeetwithxijinping",
+   "title": "North Korea's Kim Jong Un arrives in China, where he is expected to meet with Xi Jinping",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81TUVtdG9GQjAyNjg5Ml9SQjhLSHNJVnFTalpJS240blpQNmlYaEx0SGRuTUJPTHlqZ0wxRFBvZ1BESngzcjJkSWJOZFItWTVNeWttYVJuc0ZUZ21zTTZDZkFaVWF2b3YtTWlBaFJLd2F2cl9KVi04dEktYXk1LUnSAX9BVV95cUxObWJMamVUZjdSWWRYOEc1QkhnVUVkakwtLUFObS1qV3NXMzBtQk44SWdKWEFaZUtZWm5EeTVwckJZVDk2WjNvdFV2REJmSnZMRTQtTkx5b2xCWjhpLUNmRWdqaGZaeUYyZXJxM1piQnJjZ3pxNEU5T1BCeWZlaUVB?oc=5",
+   "source": "DW.com",
+   "country": "GB",
+   "published": "2026-12-01T06:54:13.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은, 중국 도착해 시진핑과 회담 예정"
+  },
+  {
+   "id": "weeksafterghostingtrumpnorthkoreaskimgetstheredcarpettreatmentinchinahereswhytha",
+   "title": "Weeks after ghosting Trump, North Korea’s Kim gets the red carpet treatment in China. Here’s why that matters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmFSRWsyb253YWJTSWxYcDdyUE40R3F4czUxOFJGNnJnU0ZSWnkySXhRMWhjQ1BYMmp2YTNvUjZ6OHJtT2MzSkpwSTZ5YjhHanBScElZMmJzXzcwZ0k1d2JOYUVHSWMyXzdXNXkyWW85eXBsaDhkUVQ1ay12SlYtajRGeVVBT2lVQlMzUEM0eXBtUnc0VWZiMkxLMFNNU0lRcnBGM0tublM4cDdza3dBTkdGaU1sQ3N3ZFoxWkZXaw?oc=5",
+   "source": "CNN",
+   "country": "GB",
+   "published": "2026-12-01T06:45:20.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프를 유령으로 만든 지 몇 주 후, 북한의 김 위원장은 중국에서 레드카펫 대접을 받습니다. 이것이 중요한 이유는 다음과 같습니다"
+  },
+  {
+   "id": "northkoreaunveilsaichatbotbutputsideologicalcontrolbeforeinnovation",
+   "title": "North Korea unveils AI chatbot, but puts ideological control before innovation",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42SmtuUGhBOE10d3FVVUxtNVJKODFoajlQa1BvZzlKaEtlbDB1MnRNLV9HcndsVGdtRVBJRDROWmxEWmxTWlBfanFSMGJJMmtBNERYVElpQzlBckgxTGhKVGs5UnJEVGFxa2FXSXhfSE5naHBibXh0SA?oc=5",
+   "source": "Radio Free Asia",
+   "country": "GB",
+   "published": "2026-12-01T06:33:39.000Z",
+   "fields": [],
+   "summary": "북한, 인공지능 챗봇 공개했지만 혁신보다 사상통제 우선"
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinchinaforhistoricfirststatevisit",
+   "title": "North Korea's Kim Jong Un arrives in China for historic first state visit",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSFdLNW9YX1VrdDVReHhVVGpHV0pTZVktNThheHpiOGRLSElLUFhNam1pMDAzcVRqQ08xcUwxQ2xkdE90QXp6ZzVMN2pnazJYUFlqazZ0NnZnb0R6WDNxZU51N1ItUXJ5VHNFMm9VVTF6UzVRMkZKdng3WngwVmlzSnZSQ0hSYjVPTzRHbW1HS3JMb3FJOVNiYmJ4RWVIelRvSExFVV8zOG5tNUlSQXppZTFBbE83LWkyVU9tR3VxcGxsdUdVMFE?oc=5",
+   "source": "Irish Independent",
+   "country": "GB",
+   "published": "2026-12-01T06:30:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은, 역사적인 첫 국빈 방문을 위해 중국에 도착"
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinbeijingforstatevisitwithxi",
+   "title": "North Korea's Kim Jong Un arrives in Beijing for state visit with Xi",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR01RV2kxM0N3NmsySUc1SFhzbWxjTlIxRHlOUW1nNjZJQzY0V0JiUGN4TDdSZGQzWHBoaXBESnhheGJkbWxydm1PZ0NuUkRmdWt4VXVOWkNkdUppaE9PSHZRMlJCT1VuMmZXU0xBOEwtcm1zckJwb1VsR3FDTGFJaUg2S290eHdfa3dwbnNzU2VyT19YUjkycHZLREhZdGVYbEhKeG83cFAzampLRzFLZkpzU1JWVnpGajdhVXlSdldRNDBGdUN2M2VYTDNmRWJJYUFWYndYcFlkcnJDNDgxRHRLeWFxaG1PUXFKTg?oc=5",
+   "source": "Winnipeg Sun",
+   "country": "GB",
+   "published": "2026-12-01T06:27:33.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은, 시 주석과 국빈 방문 위해 베이징 도착"
+  },
+  {
+   "id": "whyiskimjongunvisitingchinaasnorthkoreaseeksgreaterdiplomaticleverage",
+   "title": "Why Is Kim Jong Un Visiting China as North Korea Seeks Greater Diplomatic Leverage?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkVMU1B3QlR5OW03QXYtQ0hRRHA4dXhTVmpPUUhhb1hRa1VYMW5QN245R3NkQVVIV2RaXzJ6N3NoUzFMODhzZ3FvOWNwaXRCNHl2SmtSOWtjQVllTXJZd1lNU0RtNVRsYTdCenUweFJ0MXVYdVlwNGUwcGxwdlp3WkJyWWlsd25nMHNzN2M0c04wcUtGOXAyaGVOV3ozYlpBSzBxYlE4YmQxZFVpemc0cDJ3RmY1R1dkNzZLMWNn?oc=5",
+   "source": "Modern Diplomacy",
+   "country": "GB",
+   "published": "2026-12-01T06:23:55.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한이 외교적 영향력 확대를 추구하는 가운데 김정은이 중국을 방문하는 이유는 무엇입니까?"
+  },
+  {
+   "id": "northkoreaskimjongunleavesforfirststatevisittochina",
+   "title": "North Korea's Kim Jong Un leaves for first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZDFTaHR6NkgxYzR1Z0JleEFLMjVvSlBJclg0R1lsTlViV0pKSHRIeVozdnZSNVNXT003UDJNWW52QU1mZHhSbVhVY0FqMkFraWRQa0QwbFAyUExNbDRhVk9FNkRaUTBZcTBBTkxiaEVjX3dqeUg2NkVUVlRQaWdsNW03Z2FqbnBUOWVpVnZzMEhfWm94T1I3VjlyX0QwNEZWbmNB?oc=5",
+   "source": "Yeni Safak English",
+   "country": "GB",
+   "published": "2026-12-01T06:20:08.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은이 첫 중국 국빈방문을 위해 출국했다."
+  },
+  {
+   "id": "trainbelievedtocarrynorthkoreaskimjongunarrivesinbeijing",
+   "title": "Train Believed to Carry North Korea's Kim Jong-un Arrives in Beijing",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XNXR4QnJjNFU1eEh2REZVUWVuOFV6VFg3NndpQTNady16RzZCWDlZNWhod2h3RUoyWm5nQjZ1bTVZWjA0T25oWTVhVGlKbzFmLUprOU5LdnVzZENaMWJ2UjhaeEJ3RWhRSFROV1d3?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "GB",
+   "published": "2026-12-01T06:18:11.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은 위원장을 태운 것으로 추정되는 열차가 베이징에 도착했습니다."
+  },
+  {
    "id": "美国专家金正恩掌握更强筹码美施压效果将减弱",
    "title": "美国专家：金正恩，掌握更强筹码…美施压效果将减弱",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY2VxZkhqbVNKNjdkaUJRSWoyX2paU1JmX2h6NS1jeV85TndZN0JvQzJLUFE5bVVpbnc1cTJKS1RwSy1RWDJQUjNTeEtJdWc4RER3REl1bTBod2lMQVVzbkRXdVp3WGRBaEEtM2dGNGRUMzBKX0c1Tk1JMC0wbTdRdmhmdnVjSXdKd2c?oc=5",
@@ -48,6 +723,18 @@
     "politics"
    ],
    "summary": "이번에는 딸쥬에 씨가 아닌 이설주 부인을 전면으로… ‘김정은 장갑열차’ 사진에 담긴 의도"
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinbeijingforfirststatevisittochina",
+   "title": "North Korea's Kim Jong Un arrives in Beijing for first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0ttWnRRWnZuTTlrc3VuMUVTWTdZejFqS3plQl9iT2t0Y3RfR1ZXNUxJd2w5b1FzT1JoN21iTkpIQ1hnNkxlOUl2Z0dPdGdFZURKQUdBX3JtS2NmaWJTMHM1OERzNUo3RWdHWmJudGJWVjNYSnVKdUZaMjRWNmlOQUpVRmFTUWJWTzByeU9pbTA0QjNqX2xLV0JFZWpSdk16NklaMVBtRS0wOGRoc0J2Tzl0dktmQ2_SAbMBQVVfeXFMTXAzMzd6dmxlcUlYNV9JcklkUjJWZl9GdXh2cHBOOHdreHBvUlcta1hCa0REVndGcUdyRU93eTlwR2llXzNoWTBnUEptbWVOX1JWbXVfS0ZpNU9MLUpHajR3RWVYRkV6ajlUdEFwb0JOdFpKaU1WRUhpbmxGU0NPYlVZZVZoMF9SRmhtOXFrcEI5aE83WnNVNjZBbTVsYi1TMFRmOUxVa01oZ2hCYzd1X0c4cXc?oc=5",
+   "source": "The News International",
+   "country": "GB",
+   "published": "2026-12-01T06:07:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은, 첫 중국 국빈방문 위해 베이징 도착"
   },
   {
    "id": "кимченынотправилсясвизитомвкитай",
@@ -320,6 +1007,16 @@
    "summary": "겨울옷과 여름옷이 여기 있어요"
   },
   {
+   "id": "northkoreagrappleswithinflationcurrencyturmoilamidstateledwagehikes",
+   "title": "North Korea grapples with inflation, currency turmoil amid state-led wage hikes",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOW9BQ2loWlZpZDJpOGM2UHVsNlpIMmpzdXk4ZmJDUkNRYlhoZm80V0NvN1NWZ2hOenYtR1hNSjg3NFV4ZllLeEt4bFgzUkh2akRUd2g5cVJPd0Jjd2hZcnVubjd4SFgzODNXQ3Jtb1Z0RmlqVm5BVzdUa1ZDZk1WTTVVUWV3Q215ZnJnQjVWdGloQ2w3WWliQWZSMHY5ZlMtazJkRGpPaHFtdXVIQnJyeTJqZktIV3hwOUVhRlNhU1FsckJackU2VkRWbkdmWXhFZTlOZEM2THB0QdIB3wFBVV95cUxQUjZnX3VLWnQzT29WUVRnYkRDR3RIVHdzakNkN3l0cE0ycW5YWXFzOUVZLVNvek9Wd2xac1ExRHM3OGkwdUxSVGo0MXV0YWZlTDg3bDIwQW13cnRFMUZPbk5wanlXOUFVR0syckZ4Tng0VXJCc2V1MFA3S2lJb2I0UVNWUUtrU2NnSnh6NFJaY3RmYmkzYlRRLS1ydzg1cmtlUG4wTHR0bVB1elMwR0xBcm1oM3RlR2lVMkZWSjNSZ0k4R3BoYWt0OXd2UzBGYmljMUVzWFIweWhOWDA0S2FN?oc=5",
+   "source": "The Korea Times",
+   "country": "GB",
+   "published": "2026-12-01T05:39:07.000Z",
+   "fields": [],
+   "summary": "북한은 국가 주도의 임금 인상 속에서 인플레이션과 환율 혼란으로 어려움을 겪고 있다."
+  },
+  {
    "id": "순교자의소리북한복음사역26년담은책출간선교",
    "title": "순교자의소리, 북한 복음 사역 26년 담은 책 출간 : 선교",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2V044eURBN3FZWDBmYXFpcHk3T3JfYjUzZjNpdm5EMHBSQXBRMmtsV1F6bWN4Q2xnSFBMeGxhbGM4dVFOMUpVbkJydF80V0hla1NLZDh1RQ?oc=5",
@@ -420,6 +1117,19 @@
    "published": "2026-12-01T05:23:13.000Z",
    "fields": [],
    "summary": "전쟁·사이버 범죄 자금에 휩싸인 북한 바베큐 식당 인기 - 국제 - Real-time International"
+  },
+  {
+   "id": "김정은밀착수행단은누구북중전략대화나설듯",
+   "title": "김정은 밀착 수행단은 누구?...북중 전략대화 나설 듯",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kUnJkNmJVLVRkSVFTNl8xMEtNMV95dmZkZTRLSXhVdHJDajE2bUM2VEZBMTRsZVBndmd5V254cXRpNjFDelVaeHp5cTVoLVo3ZkI2bV8xUnNsN3h6eXc?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-12-01T05:23:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 밀착 수행단은 누구?...북중 전략대화 나설 듯"
   },
   {
    "id": "北京の北朝鮮大使館周辺は厳戒態勢",
@@ -694,6 +1404,19 @@
    "summary": "김정은 딸, 북한 식량 위기 속에서 스위스 스키 럭셔리 과시"
   },
   {
+   "id": "김정은오늘오후베이징도착할듯국빈방문어떻게",
+   "title": "김정은, 오늘 오후 베이징 도착할 듯…‘국빈 방문’ 어떻게",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TVWd0dldBSW1BN0tBUDRvM0llRGU4amFqYm9IVTdjLXY4SWRVVDVfaUhQOFVlNVdINnZhM3ZCZThIVkRXN29GNElWREdCSi1lbHdDb2o1SldyUzg?oc=5",
+   "source": "KBS 뉴스",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-12-01T04:59:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 오늘 오후 베이징 도착할 듯…‘국빈 방문’ 어떻게"
+  },
+  {
    "id": "트럼프의러브콜이올린몸값김정은은핵지위굳히고시진핑은판흔든다",
    "title": "트럼프의 러브콜이 올린 몸값…김정은은 ‘핵 지위’ 굳히고, 시진핑은 판 흔든다",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MbDhQUHdPWDFlTlFkR0U4b1gzcFNfSzRtelBYWGRlNFhsU2VIREdMSkFRQW84LXhhSTFDdndZbHJKYW56SFVpTl96d21za3dWWXJWUVBn?oc=5",
@@ -778,6 +1501,18 @@
    "published": "2026-12-01T04:49:33.000Z",
    "fields": [],
    "summary": "북한 중국 타임라인"
+  },
+  {
+   "id": "northkoreaskimjongunarrivesinchinaforfirststatevisitwithxijinping",
+   "title": "North Korea's Kim Jong Un arrives in China for first state visit with Xi Jinping",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWVRJMDNQVUM2dXFzSVVkZ180OWFCb1FKdVJQelFic1p2MW00VzVsazVCeURTOGtOWTBMWmVYUVhrWVY5S1IxVkljNmFjQmJTc0NTNDlhZUhtTlduWFhtaXVQNzl2M1lHX05GNXRtNElBX0V4cFZZdU5CWXVqbnoyUGlGYm9PcHU0OHBFY0QxdURiRkEyV0NLYU5VTndNd2w1MVVzN2RoZjczcVVkMU9tbXJtTVhoRGJmOW03LThwUmowbVJTRmpoUGhB?oc=5",
+   "source": "France 24",
+   "country": "GB",
+   "published": "2026-12-01T04:49:15.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김정은, 시진핑과 첫 국빈 방문 위해 중국 방문"
   },
   {
    "id": "인공기는없고경비는삼엄국빈김정은맞는베이징",
@@ -2198,6 +2933,16 @@
    "summary": "북한 김정은, 첫 국빈방문 위해 야간열차 타고 중국 방문"
   },
   {
+   "id": "kimarrivesinbeijingforfirststatevisitbynorthkoreanleaderin44years",
+   "title": "Kim arrives in Beijing for first state visit by North Korean leader in 44 years",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcDdsUlZFbTBJaEpJaHJodUk1ajltQ3BZTzNoaTdZcnpYd25zbFp5U2p4ZmZqSi0tTnBGTDk5MDdwMU5FcHhMUHQ0RERaaVBENXU2cGJqTTZTYkVtc0x2YmI5WlpFa0cxNXo1cFNKYTJLNFEwR21LVzVHeEFiVVgwcUhTRHJLMFl3c2h1czJRWEZPZlJwX3VVOUZaR1pRbnlXcUo2YXZqWURXb3I4YkM1c0xPNWlReWFlc0ptQzlxaFA1blBxeURR0gHHAUFVX3lxTE1fXzJsYW51aXJiVHlTdlhUU3hZY1F0VmhHRi1xMnhyTC0ybTFVdm1NaW54ZTJFUnRJQWRXamdwWVRQczcxTnYtNlp2bFVjbXNxSkZwamFmLTNZdTU4VVZpOWlmRldGRV96aFZlOTVza1Z3eE9rTXo3cEY1dnR4MVhYaEpVak9FZTVzYW5Eb3dFakNBR0dRSUdfWVEyOXQxcTRwaU9SbU9oeHNteE4tNkhDczZZZWdZakowM0l4VDFJSjlRUVhkQTQ?oc=5",
+   "source": "South China Morning Post",
+   "country": "GB",
+   "published": "2026-12-01T02:09:16.000Z",
+   "fields": [],
+   "summary": "김 위원장, 44년 만에 첫 국빈방문 위해 베이징 도착"
+  },
+  {
    "id": "북중미삼각거래시작되나김정은방중의속내이슈톺",
    "title": "북중미 삼각 거래 시작되나...김정은 방중의 속내 [이슈톺]",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LblhHdk5RejhXUW11YkNvNTFDWjRyaEhqVzMtbDBFd01fUjFsS3AzLW1nTkhDa3Rnb2tfTWwyTF9VYVNIMnZHcWJ5cDUyZXhoaTBMbHZrbkE3cDhoUEE?oc=5",
@@ -2682,6 +3427,18 @@
    "summary": "정부 관계부처는 김정은이 시찰한 우라늄 농축시설을 '영변 신기지'로 판단했다."
   },
   {
+   "id": "northkoreanleaderkimjongunmeetsxiashebeginshisfirststatevisittochina",
+   "title": "North Korean leader Kim Jong Un meets Xi as he begins his first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd25JYnlacTB4M0M0a2NiT1J4THU3em91LW9uVzJUQzZwZmRQTVFpdGl2bnVuZXlZRlRrLWM4SWNDM3RwLVpCLThwSkpHUTlPS1c3THc0WVZOb0ltdDVFUVdrMWxNV0tHQjF6dWlfSWRGQVlyVS00NXVZOFc5TE9iSUxIOVd6RWp1WURXakN6VzFQVEgzcGF4N1doODNzbTFkUzd0Tnc5clZfa0VrUWh6MHdmcFZuZWRLNnVKQTNtazd2TlBp?oc=5",
+   "source": "WPLG Local 10",
+   "country": "GB",
+   "published": "2026-11-30T23:51:12.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 북한 국무위원장이 첫 중국 국빈방문에 나서 시을 만났다."
+  },
+  {
    "id": "northkoreashowcasesexpandingnuclearcapabilities",
    "title": "North Korea showcases expanding nuclear capabilities",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3UnRjb2V3Yy1YNWZKeE5rWHBCMC1hb0hSX2c2SEROUzV5dXpfS015djRHdGl1N1lkSVpOVThiQ3FEdWRUS1ZleGQwNWJWYXFoMmV2TWJfWnc5dFFUM2l3WjJzOUF2QQ?oc=5",
@@ -2877,6 +3634,19 @@
     "politics"
    ],
    "summary": "김정은 씨 전용 열차로 중국 입장 = 오후에 베이징 도착인가?"
+  },
+  {
+   "id": "북김정은전용열차로어제평양출발오후베이징도착할듯",
+   "title": "북 \"김정은 전용열차로 어제 평양 출발\"...오후 베이징 도착할 듯",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxd2Y1ZVlfX2ZvQkxHblRTU0Y1dlFDYzZZZE9Cc21WTW5hMkU5TzZsTVRVTDBneDZyWTYtVUVSdWMzSE11eWZ6bXJJNE5wN21mSzh5c0t1eHNuSFRGbXhLYjVyaEUyVjR2eURya0YzeUU5NkY1TGc?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-11-30T23:10:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북 \"김정은 전용열차로 어제 평양 출발\"...오후 베이징 도착할 듯"
   },
   {
    "id": "金正恩乘专列启程访华李雪主崔善姬等陪同",
@@ -3335,6 +4105,18 @@
     "economy"
    ],
    "summary": "북한은 사이버 공격으로 수십억 달러를 벌어들인다: CNN이 해커 군대의 비밀을 폭로했다"
+  },
+  {
+   "id": "willnorthkoreasexpulsionofswissdiplomaticmissionimpactengagement",
+   "title": "Will North Korea's expulsion of Swiss diplomatic mission impact engagement?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSHRnaTllMjdldTM3ckQtUmtfT2h0M0RTV1Rwbjh5WG43aUNoWGdJSE5peGs1MWJnVEtpcXJrbWh6bFlrU1lBaVlySzd4LXVXdmluSDlyOWR2M0NQejJ6V0xTVWw2SWtFaElpNXgyZV9tYjZDQ19WbG1uLTJ1VU1wQ05XNExDUnPSAYcBQVVfeXFMTmhpVUttN05HbWFzYXJ0UmxtQ29jX19mc1NMMF9zbjNQemE1M2ltSlRnOGQzQ0ZGTDlQWFdwN3MwNG1ONWZNbEI4NUFjeU9IRkVmNloyMzJ0YXUwbXRSZmRpZGJDT3FpZWEzaE9UMF9FSVEwMjdKVjdZcF9RX1A3REdXNXd6Umdz?oc=5",
+   "source": "DW.com",
+   "country": "GB",
+   "published": "2026-11-30T17:10:45.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한의 스위스 외교 사절단 추방이 참여에 영향을 미칠까요?"
   },
   {
    "id": "кимченынкакожидаетсяотправитсявкитайсгосударственнымвизитомanadolu",
