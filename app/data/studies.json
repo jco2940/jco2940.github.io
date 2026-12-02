@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,24 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.19170/eebs.2026.50.4.61",
+   "title": "A Comparative Study of “Wooden Language” under Communist Regimes: The Cases of Romanian and North Korean",
+   "authors": [
+    "Tae Hyun Oum"
+   ],
+   "date": "2026-11-30",
+   "venue": "East European and Balkan Institute",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.19170/eebs.2026.50.4.61",
+   "source": "openalex",
+   "added": "2026-12-02",
+   "titleKo": "공산주의 정권 하의 '목어' 비교 연구: 루마니아어와 북한어의 사례를 중심으로"
   },
   {
    "id": "doi:10.18588/202611.00a791",
