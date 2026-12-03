@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -18,6 +18,42 @@
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
   },
   {
+   "id": "doi:10.25501/soas.1252906",
+   "title": "Between Proletarian Internationalism and Nationalism: China–North Korea Relations during the Cold War Era",
+   "authors": [
+    "Sungjun Yu"
+   ],
+   "date": "2026-12-01",
+   "venue": "SOAS Research Online (SOAS University of London)",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.25501/soas.1252906",
+   "source": "openalex",
+   "added": "2026-12-03",
+   "titleKo": "프롤레타리아 국제주의와 민족주의 사이: 냉전 시대의 북중 관계"
+  },
+  {
+   "id": "doi:10.5038/1944.0472.19.4.2929",
+   "title": "Tactical Nuclear Weapons in Comparative Perspective: NATO During the Cold War, Pakistan, North Korea, and Russia in Ukraine",
+   "authors": [
+    "Kyle X Pidgeon"
+   ],
+   "date": "2026-12-01",
+   "venue": "Digital Commons - University of South Florida (University of South Florida)",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.5038/1944.0472.19.4.2929",
+   "source": "openalex",
+   "added": "2026-12-03",
+   "titleKo": "비교 관점에서 본 전술핵무기: 냉전 시기 NATO, 파키스탄, 북한, 우크라이나의 러시아"
+  },
+  {
    "id": "doi:10.19170/eebs.2026.50.4.61",
    "title": "A Comparative Study of “Wooden Language” under Communist Regimes: The Cases of Romanian and North Korean",
    "authors": [
@@ -34,6 +70,27 @@
    "source": "openalex",
    "added": "2026-12-02",
    "titleKo": "공산주의 정권 하의 '목어' 비교 연구: 루마니아어와 북한어의 사례를 중심으로"
+  },
+  {
+   "id": "doi:10.21487/jrm.2026.11.11.3.35",
+   "title": "Belief Foundations of North Korea Policy and Unification Attitudes: Militant Internationalism and Cooperative Internationalism",
+   "authors": [
+    "Kwangil Yoon"
+   ],
+   "date": "2026-11-30",
+   "venue": "Journal of Research Methodology",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "url": "https://doi.org/10.21487/jrm.2026.11.11.3.35",
+   "source": "openalex",
+   "added": "2026-12-03",
+   "titleKo": "북한 정책의 신념 기반과 통일 태도: 전투적 국제주의와 협력적 국제주의"
   },
   {
    "id": "doi:10.18588/202611.00a791",
@@ -74,6 +131,26 @@
    "source": "openalex",
    "added": "2026-11-29",
    "titleKo": "남한의 대안학교에 다니는 탈북 학생들의 미디어 표현: 비판적 담론 분석에 대한 사회 행위자 네트워크 모델 접근"
+  },
+  {
+   "id": "doi:10.34243/jcas.13.4.243",
+   "title": "Structural Reconfiguration of the China–North Korea Food Industry after COVID-19 - An Analysis Based on the Production–Consumption Nexus -",
+   "authors": [
+    "Xu Jin",
+    "SiYuan Wang"
+   ],
+   "date": "2026-11-30",
+   "venue": "Journal of China Area Studies",
+   "countries": [],
+   "lang": "ko",
+   "topics": [
+    "economy",
+    "health"
+   ],
+   "url": "https://doi.org/10.34243/jcas.13.4.243",
+   "source": "openalex",
+   "added": "2026-12-03",
+   "titleKo": "코로나19 이후 중국-북한 식품산업의 구조적 재구성 - 생산-소비 관계를 중심으로 분석 -"
   },
   {
    "id": "doi:10.5281/zenodo.24624913",
