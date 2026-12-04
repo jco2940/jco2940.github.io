@@ -2,6 +2,779 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "社説中朝首脳会談非核化の動きを止めるな",
+   "title": "【社説】中朝首脳会談 非核化の動きを止めるな",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00UGJDZ3NQNDlVZk1oTWluLWdJQW9fNC00ekxNQ21Kc1h2bVNBdW9EOW0xdmhjbVFuMDgtdG90aDMtWnNXd3ZIb1V4OGd4YUZtX2Q4MHdXTVBmeXliODViSHBXT1RzR21xbEtpYUx3?oc=5",
+   "source": "au Webポータル",
+   "country": "JP",
+   "published": "2026-12-04T22:34:48.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "【사설】 중조 정상 회담 비핵화의 움직임을 멈추지 마라."
+  },
+  {
+   "id": "국정원北김주애의오빠있어도후계자될상황아냐존재여부확인중",
+   "title": "국정원 \"北 김주애의 오빠 있어도 후계자 될 상황 아냐...존재 여부 확인중\"",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RTDUxU1VVRHZZcHJhX2RaQkl1SVEtcVpna0VVZkFhR0E1a1pzUEYzOWVPTG14a0p4WW95X2JqcktXNWpSRHhMR1Y4bGlSYkFraERkR1lERE9hdkhsUy14bjZjS0NXOGpoei1V?oc=5",
+   "source": "SPN 서울평양뉴스",
+   "country": "KR",
+   "published": "2026-12-04T22:14:30.000Z",
+   "fields": [],
+   "summary": "국정원 \"北 김주애의 오빠 있어도 후계자 될 상황 아냐...존재 여부 확인중\""
+  },
+  {
+   "id": "핵무기과시하는北우리대응책은지하로대피뿐",
+   "title": "핵무기 과시하는 北, 우리 대응책은 “지하로 대피”뿐",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwcjRXSGI0aHdvc3plR3ZydnkyVGFXanJZc0luTkFvTW9TWENRdl90Y3FoQjJEYmtnTURCVEtUa2xseklkbWNoTzVxejRVbDFoR2E0YnNSME9Wb1E5ZEFVX3dEakN5aG4tLWln?oc=5",
+   "source": "주간조선",
+   "country": "KR",
+   "published": "2026-12-04T22:00:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "핵무기 과시하는 北, 우리 대응책은 “지하로 대피”뿐"
+  },
+  {
+   "id": "김정은첫국빈방중김주애빠진진짜이유는rfa자유아시아방송",
+   "title": "김정은 첫 국빈방중… 김주애 빠진 진짜 이유는? – RFA 자유아시아방송",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPLW1HNmNzOGNUZEw2bTZ2Mkd3Wl9RZURTaWVaQ2h4YmhRSHloUXJ2UW5qRk8tdFJuRmNBc3h2dEh3TDdxbkFZM25MdF9UYUVQYXVWYm5IZ2RTdjlmQ0dUOEpTNUdfV1VTNlJzblpwOXBUTjF5ck5WenlOWEE4OUsyeWVhd1B2OTQ?oc=5",
+   "source": "Radio Free Asia",
+   "country": "KR",
+   "published": "2026-12-04T21:57:02.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 첫 국빈방중… 김주애 빠진 진짜 이유는? – RFA 자유아시아방송"
+  },
+  {
+   "id": "북한날씨황해함경평안에비나눈서해등해상경보",
+   "title": "[북한날씨] 황해·함경·평안에 비나 눈…서해 등 '해상경보'",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWHkwNG9ycHZZaGREMGR5ZGVEVHdLNG1PUVh1NEprM250VVIyQUdldXVWY2ZvcWJFXzREVGhoWjg3bmZQaDdBMVNmclVpTl9QVnRUMzRFb2lxVTDSAWBBVV95cUxOS2s1UlRyZVh0Qk5JejdKeVByRTNkZ1ZBdF93LXQyWEVtNWxmWi1Sbzhtc3lHM2hWLVdJZktOaGNlbEhUemNkdng3dmxTVlg4UDJwa0UyWXFvWjRvWmZVUkY?oc=5",
+   "source": "연합뉴스",
+   "country": "KR",
+   "published": "2026-12-04T21:55:49.000Z",
+   "fields": [],
+   "summary": "[북한날씨] 황해·함경·평안에 비나 눈…서해 등 '해상경보'"
+  },
+  {
+   "id": "北朝鮮の原子力潜水艦建造最終段階に入った可能性危機感強める韓国導入急ぐ",
+   "title": "北朝鮮の原子力潜水艦建造「最終段階」に入った可能性…危機感強める韓国、導入急ぐ",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLWlONlduQjktN1M0ZjlSYzFhdlVXbVMyc2RxcFFsalg4WXAxMkg2d09OOENwN2NaTWJqNmljT1cyVE5DWkFLN2IydnNwZnRHLVF1NjZTV2tKMDFrSDZ5YXRSMVlBV1kxdE1JNTBfd29pem14VUU0ckxEcDlxaTVDYWhTZW10aUFzSFU2NS1uS3ZNUdIBjgFBVV95cUxPWVduME52MGNabXZpYU5YRUVDaHRQS0sxNFV5N2JiSHZ0cmdHZXpPVkx0VVRLSFRmMGNDTnh3VmNQMW5zQnZDRzRHSlc5OHFidmNsT20wemprWVNnbE5kMFdjemlSQUFSN1dqM3hLQUY2RHFEc2NaSnFmOUJxQzlwTThYaEV4a3l1Z0E1MTlR?oc=5",
+   "source": "ｄメニューニュース",
+   "country": "JP",
+   "published": "2026-12-04T21:55:48.000Z",
+   "fields": [],
+   "summary": "북한의 원자력 잠수함 건조 '마지막 단계'에 들어갔을 가능성… 위기감 강화 한국, 도입 서둘러"
+  },
+  {
+   "id": "김정은방중때고려항공비정기노선평양톈진운항",
+   "title": "\"김정은 방중 때 고려항공 비정기 노선 평양-톈진 운항\"",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Pd3F2azdEdHZweEN6bU9DUjFwY29qamlWdDFOUlhuVnZwSnFlbV9wTDlhZUdHQjlXX1MtSW92VDFwNV9XaGFWM01nY0UxYzRUenRSY0d1YllvSUR2TWdyMTljZ0dGSDU1c1ZWVmJsbkp4eHBo?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "country": "KR",
+   "published": "2026-12-04T21:54:17.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "\"김정은 방중 때 고려항공 비정기 노선 평양-톈진 운항\""
+  },
+  {
+   "id": "北순천화학영양액비료공장공정개조로생산능력15배확대",
+   "title": "北\"순천화학 영양액비료공장, 공정 개조로 생산능력 1.5배 확대\"",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NaWRVaGlHejB1eURUUWVIQmdEX3hKV2tQTlp3Z2lwVGlSUWMyRjExOFFiZ2RXRTVvWWpONmpaZS05ZTh2b2JUNmtPb2w0Nk5VUFhKeTZHcFhmLUhmR0tzR1Ria1Z3SkRuSkUw?oc=5",
+   "source": "SPN 서울평양뉴스",
+   "country": "KR",
+   "published": "2026-12-04T21:52:24.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "北\"순천화학 영양액비료공장, 공정 개조로 생산능력 1.5배 확대\""
+  },
+  {
+   "id": "визиткимченынавкитайподтверждениестратегическихсвязей",
+   "title": "Визит Ким Чен Ына в Китай: подтверждение стратегических связей",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRTJ1b1FxRlo0QzN5bEhaTzVwYUNDaWM0Q3BZRjBtSGZyamtycmJGUlNyNXd1MERRcHF0WDVqNVByXzk3cVR5bUhxbllydDVnTG1hdzNsaVNpQUVvVVBlbXlRS3dzMGp6UDIwOEIyeDFmTTdhRUhQQzZ3YjVTMUVnWDkwcUIybzAxc29wVHVCUmItQzRYaEtqSzVDd19LUmdjSmJXNVhnRUFwZEJBaWdsY1NlWGRIdTA?oc=5",
+   "source": "Ритм Евразии",
+   "country": "RU",
+   "published": "2026-12-04T21:48:45.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 방중: 전략적 관계 재확인"
+  },
+  {
+   "id": "옥승철파주시의원북한이탈주민2세사회적응및창업등실질적자립지원확대해야",
+   "title": "옥승철 파주시의원, “북한이탈주민 2세 사회적응 및 창업 등 실질적 자립 지원 확대해야 ”",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KX003bl9BVmNfNzBOXzEwN0U3WVU1RV9jekJrUzBoc2Y2V2s1cG1iOTJKZDhvVVVDekdJU2NEWm5sX08wTy0zOFh1WWhNNzBMcnFwQ3JoVXZnY09aNXN0ZkRiTmt2Wllka3JNdHpaVEU4QWwyLWxFRlJqd0w?oc=5",
+   "source": "글로벌에픽",
+   "country": "KR",
+   "published": "2026-12-04T21:34:34.000Z",
+   "fields": [
+    "society"
+   ],
+   "summary": "옥승철 파주시의원, “북한이탈주민 2세 사회적응 및 창업 등 실질적 자립 지원 확대해야 ”"
+  },
+  {
+   "id": "screenscrackbatteryexplodesatnorthkoreanphonedemo",
+   "title": "Screens crack, battery explodes at North Korean phone demo",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWmFOSU1kTFQ1UUgybUFaUG9taGxYUkJJQ2otME1aM3NJakdMQXlnX3RfZ29QeHVQekNTNWtENktQNkNhU0NwMXplZ21adHg5X2pxdWI1NnhpRmRiT0JjU2dwaXcyYVhSNVJjS2hfc2kxVW9BYjl0b1YybXdCRkY4Mld6VXdmdGJyLU93?oc=5",
+   "source": "데일리NK",
+   "country": "US",
+   "published": "2026-12-04T21:32:34.000Z",
+   "fields": [],
+   "summary": "북한 휴대폰 시연 화면 깨짐, 배터리 폭발"
+  },
+  {
+   "id": "朝中の異例の急接近試される李在明政権のペースメーカー外交政治社会",
+   "title": "朝中の「異例の急接近」…試される李在明政権の「ペースメーカー外交」 : 政治•社会",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsSGUtNXhVN2Q0b0N4RkhYLWhmcmRvMU1NUDdvWVBON1ZJempycUpCSkpqSzJGUU9xSEtwck4wQnZHOUFpUzhEUm9qaGx4eUF0bEJlT0plaGlKcFdKamc?oc=5",
+   "source": "ハンギョレ新聞",
+   "country": "JP",
+   "published": "2026-12-04T21:31:00.000Z",
+   "fields": [
+    "politics",
+    "society"
+   ],
+   "summary": "아침중의 「이례의 급접근」… 시험되는 이재명 정권의 「페이스 메이커 외교」"
+  },
+  {
+   "id": "opinionnorthkoreaskimgotsomethingbetterthanaidinchinaaplaybook",
+   "title": "Opinion | North Korea’s Kim got something better than aid in China: a playbook",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkZkTTZLVHdrb0N3TkpjS294U21tTkZuaVV5Ymh0bk9JSXZidzZscGdIVEx2MENXblZXWVV2S2pYMzRxUHZWb3lvbk9XbkgtMWMxX01JZF9TWTVIS1ljLWt1a2JrSlEzRVowWlhmc2NpZVd4cVN0SW9nNEhtajBQRG1GOTN3ZVFZTWFfS0x3bEgyT3lIOVozRHZBazU2UWZhUjBuUFJldl9haUVNcnEtU3o3M1o?oc=5",
+   "source": "South China Morning Post",
+   "country": "US",
+   "published": "2026-12-04T21:30:08.000Z",
+   "fields": [],
+   "summary": "의견 | 북한의 김 위원장은 중국에서 원조보다 더 좋은 것을 얻었습니다: 플레이북"
+  },
+  {
+   "id": "오늘의북한날씨북부대부분10cm미만눈남부비",
+   "title": "[오늘의 북한 날씨] 북부 대부분 10cm 미만 눈, 남부 비",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DUzN5TXc0OEtRdUVLOTJ6bXM2NFJrWWo3M0xTelR5WTBBdlhDUWRWa05wcEVuWTh0cTBBLVVyR0hKMmo0X3ZrQlQ2Si1VeVlpb2ZHOTBwU2F6R1E3UlFLaE9OWHYydkpVenJF?oc=5",
+   "source": "SPN 서울평양뉴스",
+   "country": "KR",
+   "published": "2026-12-04T21:25:19.000Z",
+   "fields": [],
+   "summary": "[오늘의 북한 날씨] 북부 대부분 10cm 미만 눈, 남부 비"
+  },
+  {
+   "id": "世界最後の現役mig23北朝鮮で再び捕捉旧式戦闘機の酷使つづく金賢エキスパート",
+   "title": "「世界最後の現役MiG-23」北朝鮮で再び捕捉…旧式戦闘機の酷使つづく（金賢） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVR3cXFuSGMwdU5JenFVLTNfbGd4VVJwTHZiUEFsM054SG0xZndmZC01anVjbnVGMVFBbElaUmphdTc3Nzd5MW5nWXlMV2k5S3VFYS12U2VveG43WWpTMkpSNUxqa2l6TzBabGF1OTRNUTNQMVpTWHBPdWdrbTFFWTBWMEpscF9z?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-04T21:21:12.000Z",
+   "fields": [],
+   "summary": "‘세계 마지막 현역 MiG-23’ 북한에서 다시 포착… 구식 전투기의 혹사 계속(김현)"
+  },
+  {
+   "id": "牛乳工場から中央党校まで北朝鮮金正恩総書記が中国から持ち帰ろうとしたもの西岡省二エキスパート",
+   "title": "牛乳工場から中央党校まで―北朝鮮・金正恩総書記が中国から持ち帰ろうとしたもの（西岡省二） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNWNPb2VFQlFPeWtVRG1iUFRFYWE3ZE1QLWQ3Y3NsMTFQZmVSbWM2bEhlcFh3SDRvVU1Pek4yNWt2VUlHck5yR255T0l3MV9uckx5LXNxdW1EUFIxZlh6MzA1d193MG5IMm1zcTc4TGxScTZNNVprSXFidHdaUzVlMkxvNjRDQTlw?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-04T21:18:36.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "우유공장에서 중앙당교까지―북한·김정은 총서기가 중국에서 가져오려고 한 것(니시오카성지) - 전문가"
+  },
+  {
+   "id": "southkoreanmilitarysaysnorthkoreasnuclearsubmarineexteriorisinfinalstageofconstr",
+   "title": "South Korean Military Says North Korea's Nuclear Submarine Exterior Is in Final Stage of Construction",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWXhxV1ExcGhON2FnRXJ4SW83c3ZOWXp1dEZQOUs4UVIzQTRrb1ZyeER4MU1TWm02dEMxMEhGZ3ZOVDV4OUllS25RNElRY3VCNUFuQVFoQ0pMMm9jOFBIN002Y0JlLTFfaGZZZGpUMHF3VjhZdUpZVUxRWlR2RkVQZFVKM0hIcVY2?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-04T21:17:10.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국군, 북한 핵잠수함 외관이 최종 건설 단계에 있다고 밝혔습니다."
+  },
+  {
+   "id": "provokingnorthkoreaformartiallawpretenseformerpresidentyoonsukyeolsentencedto23y",
+   "title": "\"Provoking North Korea for Martial Law Pretense\"... Former President Yoon Suk Yeol Sentenced to 23 Years in Prison in Second Trial for 'North Korean Drone' Case",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iQjJRWGc1NDlwUFQtTUJKTndha2FPeXF0cjA4NmlYOENwU0treTh5cWlDZ21HTk5Id3FXaVZjUHJic3AzejB3dWIzb1pJQi13bE1lajItZTNiSGRycDZ1QW5vU3M2dFdCemFuTXVR0gFmQVVfeXFMTnQzSXRnc2d5MXhheWpWS0ZpaUJsOE9sbnhJaFNQaFBOb2dWbHM4bGVpOVlvRldvQURXWHJTVl9ieXpBZmQ4U01nVVU5UmM0MHI4QzJ1MDY0YVpfZGRfTkNzMWtESlZR?oc=5",
+   "source": "SBS 뉴스",
+   "country": "US",
+   "published": "2026-12-04T21:14:51.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "\"대북 계엄령 도발\"…윤석열 전 대통령, '북 드론' 사건 2심에서 징역 23년 선고"
+  },
+  {
+   "id": "계엄용도발유도북한무인기2심징역23년",
+   "title": "\"계엄용 도발 유도\"…'북한 무인기' 2심 징역 23년",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHJlUU9QeVFyOElGOUdXZGxqWjR6NDdMb2JHdDlveGltZTRDT19nSW1JZktuVzl1Mm1hbjZ5c3NfOENIZFV1QUh5aG4wclQ2RzZSd3NuaU1xQTloalB0Q2JIZThvNEZIcWVaMXpuQjVsVUdqNVhiMFpsUVlXdk1icWJoTk9NZ9IBZkFVX3lxTE5oV0JKVk1kQTZ0dW84ZnVJRl95M1NsTU5MendOMkFOY21LU3lWdjBnZW1obGxhdjB0SnM2Um1iV3VOTHlHYm5TNFNSQ01CVDZaUURVNEJ2cm5BdG9EbjJpMmV0T2hfQQ?oc=5",
+   "source": "SBS 뉴스",
+   "country": "KR",
+   "published": "2026-12-04T21:13:27.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "\"계엄용 도발 유도\"…'북한 무인기' 2심 징역 23년"
+  },
+  {
+   "id": "北朝鮮から近く５億円超を回収か拷問死の米大学生遺族",
+   "title": "北朝鮮から近く５億円超を回収か…「拷問死」の米大学生遺族",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vamh3LUc2VExhbENoTVZqWVNTUWEwQTJVeXh2ell3M2hSNFhLd041R1hndVN4RUR0TjdyTlVEVEJ1SWpYTmViV0wwLW9Oa1RvcU5vTGljbk9TZEplcDlVb0kzSjVFSzhpeXdIZTdNenFEWWF0aVZF0gF8QVVfeXFMTzlkUFBpN3dvejhwckdsaUl5SjloVFJxNUVENjRGaENXVEh1Njh5UUNDV0NwSUF6QlBXQnhrSXMwUnZ2MzFFNDdYX0pMU0JRQnNSYWl3ZnA3c1FjaC00eWowSm5WRTIxWmtVNTBWbVhuSVlaZjJubWExdlRHbQ?oc=5",
+   "source": "ｄメニューニュース",
+   "country": "JP",
+   "published": "2026-12-04T21:08:31.000Z",
+   "fields": [
+    "education"
+   ],
+   "summary": "북한에서 가까이 5억엔 이상을 회수할까… ‘고문사’ 미 대학생 유족"
+  },
+  {
+   "id": "뉴스동서남북김정은의화려한중국국빈방문북한은무엇을보여주고무엇을감췄나",
+   "title": "[뉴스 동서남북] 김정은의 `화려한’ 중국 국빈방문…북한은 무엇을 보여주고 무엇을 감췄나?",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zbjFyWWFGY3piRURvQnlTeUJ1MWhjMkZoMUJrYTQ2eGJILXdBTlZDUjFNVzVYaF9GNHJoLVFnQjdBcm13UzlDUUNuOEVMeDRk0gFTQVVfeXFMUDNFTlBraE9xakE0QWs4QVBFcEZ6dmVKTGdkaFRRSlc1WlVfYlU2TVlPcjZZWk15aXNUSEdHSXJneDNBWWpZczBSYmpzY2hORzZacE0?oc=5",
+   "source": "VOA 한국어 홈페이지",
+   "country": "KR",
+   "published": "2026-12-04T21:04:28.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "[뉴스 동서남북] 김정은의 `화려한’ 중국 국빈방문…북한은 무엇을 보여주고 무엇을 감췄나?"
+  },
+  {
+   "id": "북미회담없이도버틸길찾는김정은中과새생존공식수립",
+   "title": "북미 회담 없이도 버틸 길 찾는 김정은…中과 '새 생존 공식' 수립",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YY1czaGFQT1dIOFU2ZEc3bWJNLVpEU2ZqbVBxOWlxa0RiWE1zWEpmVkFLclZ5Rnp4OHhnTmdKWDh0UTM2RWhCdVdzTlRVNTd6WFE1dndMZDNkMl9zeTVB?oc=5",
+   "source": "뉴스1",
+   "country": "KR",
+   "published": "2026-12-04T21:00:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북미 회담 없이도 버틸 길 찾는 김정은…中과 '새 생존 공식' 수립"
+  },
+  {
+   "id": "callingnorthkoreannukesdefensivedidpresidentleeenterkimjongun",
+   "title": "Calling North Korean Nukes Defensive, Did President Lee Enter Kim Jong-un?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1pFNXRpZmhMRnZQcHlpai1WVXN5OC1HREdiNVlNMHVaeGpSaFpwVW4zUzI5ZzVZcV84SGxkUEtsN0hGbzVEazRtUzRKdDhFSlZTZzEzd09meXBfWm1vUHNYSjdKUDBPZHVWdkNnTkZoSUc4RDRrOTZCZUN6NFM4bTdnOTNtZm8?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-04T20:51:05.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북핵 수비적론, 이 대통령은 김정은 위원장에 들어갔나?"
+  },
+  {
+   "id": "ambassadorkangsaysusexpectspositivemomentumfromsecuritylinereshuffle",
+   "title": "Ambassador Kang Says U.S. Expects Positive Momentum From Security Line Reshuffle",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1JLTlBDejljUjE0d3c4Q0RucThaU3UtM3pXNFFBbVNFVWg3R29ObWc1RlFTZUp6dl9zTzA0dVJDRmRNeGQ1SGpLSDdqaXpWZ3NIUG1zNVVKOWFabU9XTFpqblNEZDNhVEowZjNtd2lUSTJWU2tLRlZHcUdZZkRZRm9Ub2ViM3Nu?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-04T20:42:58.000Z",
+   "fields": [],
+   "summary": "강 대사 \"미국, 보안라인 개편으로 긍정적인 모멘텀 기대\""
+  },
+  {
+   "id": "satelliteimagesrevealnorthkoreaspushtobuildmountaintourismhub",
+   "title": "Satellite images reveal North Korea’s push to build mountain tourism hub",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU01Xa0NFaTdxWHRMdjl2bXg1bU9sN1lpczdKT0pscU9YWGduS3Q1UGJuTWJJMk1lY3BpbE9yYnhfdEt4NzNaZUJjTWUzZTN5ZWJGSm5tV1FVblU1VlBWaS12ZkNYUkJKc3VDa0ZiczI2cmptM0d5OVhNaU1GbFV0Z0dQbkktOE5WLUozaw?oc=5",
+   "source": "Radio Free Asia",
+   "country": "US",
+   "published": "2026-12-04T20:33:01.000Z",
+   "fields": [
+    "security",
+    "economy"
+   ],
+   "summary": "위성 이미지를 통해 북한의 산악 관광 허브 건설 추진이 드러났습니다."
+  },
+  {
+   "id": "northkoreasfirstnuclearsubmarineinfinalstageofconstructionsouthkoreanintel",
+   "title": "North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOalVGWUJDZGdQSW9wdTFnV0pIbGJ1TFVJVE1FUllOTG94NEhxYVdXNUlHVHJCbTVLTWg2NnNhY3BTb0sxd1czS014dE5Hd3RwVTEweUZESEtyb3NXR2NrTGJnOTBQMXBnRXh1QkNUbjNrSkdtXzNMT3o1dFJYREVNTFJLWC14SjlrVzhnbGpCMHZMSlM3bnlKLWpZX1JTd3luYzRDSlZFNjlDenZibEJj?oc=5",
+   "source": "TWZ",
+   "country": "US",
+   "published": "2026-12-04T20:29:12.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "최종 건조 단계에 있는 북한 최초의 핵잠수함: 한국 인텔"
+  },
+  {
+   "id": "chinasxijinpingtohoststatevisitofnorthkoreaskimjongun",
+   "title": "China's Xi Jinping to host state visit of North Korea's Kim Jong Un",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM2c4YU9xV0dOLUhaYnZOMV84d2NSMDhkN2gyTmpGbHFZRHJlMU1GaFNkTlRZdGhFUjFNN2pGUjlLbUZTSS1YWVlNVWNZYlFNNlZGMVc4QU1seG8yUmszMmJ5VlF3cmRYelpWbXUyY0dOYkM4X0xBMUo0Y2JVcGQ1bUJRajJGd2ZpXzI3TE5KUHh0X2kwcWlFNHAyYmM5OXNf?oc=5",
+   "source": "Morning Star | The People’s Daily",
+   "country": "US",
+   "published": "2026-12-04T20:18:17.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "중국 시진핑, 북한 김정은 국빈방문 예정"
+  },
+  {
+   "id": "캐나다북한it인력위장취업의혹써리주택압수수색",
+   "title": "캐나다 | 북한 IT 인력 위장취업 의혹… 써리 주택 압수수색",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XZGQtSjlHNlc4OHVUQ01jMlE2bUpQYmxUcjlwZ0xNeFBEdkFJY0VYZk9RQW5pQkV6UkgxbDlGa3BVdkFLdkw5a2tmOThsQmtQVkNPWEEyRlNWRWZfQWJEWGlTMDI5VXQzZGl0NlpJRkVpVVo1X1V3?oc=5",
+   "source": "밴쿠버 중앙일보",
+   "country": "KR",
+   "published": "2026-12-04T20:02:56.000Z",
+   "fields": [],
+   "summary": "캐나다 | 북한 IT 인력 위장취업 의혹… 써리 주택 압수수색"
+  },
+  {
+   "id": "金正恩国賓待遇の衝撃北朝鮮核容認へ動き出した米中外交の舞台裏",
+   "title": "金正恩国賓待遇の衝撃 北朝鮮核容認へ動き出した米中外交の舞台裏",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uRGpMWU1wR2h0Y0o1YXNQOWN6OFhCUGFNMzhWNHlrc2R6WUxxX1pqZUVzOWtHSFJiM3RsUEtpOWJ2Q3lsWWxuS3l2RlEwZ3ZmbUpFaEVJR0NJaGNmVlg3MDMwNTd3TjFUZ2ZPQ1FGTjREaUE?oc=5",
+   "source": "ニコニコニュース",
+   "country": "JP",
+   "published": "2026-12-04T20:00:26.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은 국빈대우의 충격 북한 핵용인으로 움직이기 시작한 미중외교 무대"
+  },
+  {
+   "id": "中朝首脳会談非核化の責務忘れるな",
+   "title": "【中朝首脳会談】非核化の責務忘れるな",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NLXNTWWZpQUJaRjhDYnBRUV9iNDlvWnF4ZHNOMUdXV1I1QVNNSFZRMTdUVElpcUgyS1BrT0s1ZUNkREFlQ2hORHJBWk1sdlBLeHFpSlhwNUYtVDNvR0hR?oc=5",
+   "source": "高知新聞",
+   "country": "JP",
+   "published": "2026-12-04T20:00:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "[중조 정상회담] 비핵화의 책임 잊지 마라."
+  },
+  {
+   "id": "한러관계뉴노멀에대비해야4강의시선",
+   "title": "한·러관계, '뉴 노멀'에 대비해야 [4강의 시선]",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wY1h5S1pNU2lJdnZBbXMwQVgtVFlRS2lZVEVzTTJIN2RCc0FDWHZ5RWhKNUgxQlFidXVoTVg4TXRPVnhnNjJlcURDU3ZvbWcyR2tldGZCSjlGcTZoeHpVa19zQUR1LWFBZGtnZGtmQnoxOEXSAXNBVV95cUxNcGNYeUtaTVNpSXZ2QW1zMEFYLVRZUUtpWVRFc00ySDdkQnNBQ1h2eUVoSjVIMUJRYnV1aE1YOE10T1Z4ZzYyZXFEQ1N2b21nMkdrZXRmQko5RnE2aHh6VWtfc0FEdS1hQWRrZ2RrZkJ6MThF?oc=5",
+   "source": "한국일보",
+   "country": "KR",
+   "published": "2026-12-04T19:30:00.000Z",
+   "fields": [],
+   "summary": "한·러관계, '뉴 노멀'에 대비해야 [4강의 시선]"
+  },
+  {
+   "id": "kimjongunschinavisittieslearningfromchinatonorthkoreaspriorities",
+   "title": "Kim Jong Un's China Visit Ties Learning From China to North Korea's Priorities",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aS1ZEdlJWcXphVmlsQjBrVHBjd0Q2TkV1XzlFV3hkWGkxQ0Z4TTBXbmY5RjBJRXdBaElpUnRBQk1pcFprQnQzQjA2RDhBdVRxcUh3anVSMTM?oc=5",
+   "source": "파이낸셜뉴스",
+   "country": "US",
+   "published": "2026-12-04T19:29:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은의 중국 방문은 중국으로부터 북한의 우선순위를 배운다"
+  },
+  {
+   "id": "hyesanminesendsabsenteeworkerstorecruittheirpeers",
+   "title": "Hyesan mine sends absentee workers to recruit their peers",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSm8tZlRJdTlyTWNEdFpuT1Z1cExsS3pQT3BMZnpKS3BnU0VPU2lwQlhFMjVUdlM0Zk85TFVGTkVVSU9hOFdFOVJiSFJRV09pb3NKWXRKSFUyVWdfb05rUGdnc2VHdzN2OG9COHBXSU5ScEdCZWF6b2d0cEdsTDROeWIwVlBXWGRO?oc=5",
+   "source": "데일리NK",
+   "country": "US",
+   "published": "2026-12-04T19:23:56.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "혜산광산, 동료 채용 위해 부재자 파견"
+  },
+  {
+   "id": "中国释放朝鲜族牧师金明日特朗普直接向习近平提出问题",
+   "title": "中国释放朝鲜族牧师金明日…特朗普直接向习近平提出问题",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZFlSMnE5WVBwQ2dDbnR3YzRvX2licnJkemJfRkRYMnpqOEVFdGNtRHk3eGJ2UGlpbkZsNkZPbWd1TmlSSlNuVzk3cVdnM3NmVmdGV3lpcEhmdEdncnh1VDFUZ3JoN3VHTEhkSUxlNzBQS0R4Z3dDTmFoR2xLR25ieEpsSDFib1Vta01KNHJB?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-04T19:15:37.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "中, 김명 목사 석방…트럼프, 시진핑에 직접 질의"
+  },
+  {
+   "id": "howtomakesenseofkimjongunschinavisit",
+   "title": "How to Make Sense of Kim Jong-un’s China Visit",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTER4d04wSzNqeWlXLTUteDVob3F6dDhPY0sya2hJR0pRaHd0cDE1OFhuVlpMZ0o3RnFkVDN4X0tEZ3p5dlU4UFUzUmcwVlNaeEdQYWlVSkMyMEFSOHc0MHZydVJwMlFCSko1NXhlOFhUMkRSaC1RbExNQmRWdndJXzJhZktKU2RIM01kSmt5WFM?oc=5",
+   "source": "The National Interest",
+   "country": "US",
+   "published": "2026-12-04T18:53:16.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은의 방중을 어떻게 이해하는가?"
+  },
+  {
+   "id": "путинмогпомочькимченынупостроитьпервуюатомнуюподводнуюлодкуreuters",
+   "title": "Путин мог помочь Ким Чен Ыну построить первую атомную подводную лодку, — Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVkyeG1jS2NuMUtaMXlEeXoxQmRyTDhnNGY0dWhOM3JoNlZycmN4V1VwY09kaGdUWUpWM0V1UjFkVnp5ZXdxYk9iSURYY0NHb3JtaXl2Nzhad0kzcVRDamJGU0Q5aEhGNTJLUFlUaFBkb3l4TkZnVF9fSEtLWWl4eVd3M3JTRUQyajhTV3ViQzlXR0w3YldOVkFOVEJlRUkzNllDLWdja05TVWc0OGhzcQ?oc=5",
+   "source": "UA.NEWS",
+   "country": "RU",
+   "published": "2026-12-04T18:27:05.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "푸틴은 김정은이 최초의 핵잠수함을 건조하도록 도울 수 있다 - 로이터"
+  },
+  {
+   "id": "новыйвызовдлябезопасностиврегионекндрвыходитнафинишнуюпрямуюскорпусоматомнойподв",
+   "title": "Новый вызов для безопасности в регионе - КНДР выходит на финишную прямую с корпусом атомной подводной лодки",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdzZXSWVtX3V6X1o1NUstMUpha0hIMmN4SkFXTHdITjM5QkZXQ3lxZGhDMkppRmlsblA1QThoLVJwMzUzbXhFemFqeDNIc2RQVlBFUHhMTGFsZGlIQVBGNlZvTGlrTS1WcDZiZ3dhUlA1RS1Kb1hXN3B2bHQxOTZpc2E3ajRiOWIyYXhWRXduN211eGZrVmdFVW9Ya19KNDRaSV9SOHFrVlFja0xMMnFUQXVJb3RIUmhCTnlyaEtaSTNxWV9Jd0dNekFTVE14U0FZ?oc=5",
+   "source": "informator.ua",
+   "country": "RU",
+   "published": "2026-12-04T17:58:58.000Z",
+   "fields": [],
+   "summary": "지역 안보를 위한 새로운 도전 - 북한, 핵잠수함 선체로 결승점 도달"
+  },
+  {
+   "id": "북한여성의날에세상이여조선여성을부러워하라",
+   "title": "북한, 여성의 날에 \"세상이여 조선 여성을 부러워하라!\"",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veFNoSjRPQWdUWWZMSFktWHdza1A5R05nU2p5b3dndkhZbHNvYU1QVUtJZkNFbWgzMDNPTzR3eG1OTk1mYWp4NGVzWnlMOXJBeXlvNQ?oc=5",
+   "source": "JTBC",
+   "country": "KR",
+   "published": "2026-12-04T17:43:17.000Z",
+   "fields": [
+    "women"
+   ],
+   "summary": "북한, 여성의 날에 \"세상이여 조선 여성을 부러워하라!\""
+  },
+  {
+   "id": "кндрприближаетсякзавершениюстроительстваатомнойподлодки",
+   "title": "КНДР приближается к завершению строительства атомной подлодки",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qR0g2SW11S0RmSk43UkF5V0hUcXhHeV9ZWDZ6eVdSOFpTSFFMeFVqSWNsYldORWg5Ny1oSzl6VERacTJkeDZMZ05iZE9rV1R5Yy1FX2RRVFlyN3NZVDJOLXoteElTamw3NUFTRnliWQ?oc=5",
+   "source": "tribune.com.ua",
+   "country": "RU",
+   "published": "2026-12-04T17:42:34.000Z",
+   "fields": [],
+   "summary": "북한, 핵잠수함 완성을 앞두고 있다"
+  },
+  {
+   "id": "kimreturnstonorthkoreaafterchinatrip",
+   "title": "Kim returns to North Korea after China trip",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzlwWFYxYnRGaWFPY3EwaUlpejhKSzdsM3ptekdiQTFkdzZYVXN0cHkzaUtyU1FnQjQ2N2xaZktzUVV3dnh1Nk41Z3dReEJRQ1RtSGFObTFBRFpESjhJSDVHemZZS0xYc2hOSnUxOEs4TVRJWU0xVjV1OXowVWtleGdMMTFmNGwyc1VGUVYwTnpvV0w5V1Z0RkF4aFpyeGdLNUF0NHlXNA?oc=5",
+   "source": "NZ Herald",
+   "country": "US",
+   "published": "2026-12-04T17:39:47.000Z",
+   "fields": [],
+   "summary": "김 위원장은 중국 방문을 마치고 북한으로 돌아왔습니다."
+  },
+  {
+   "id": "northkoreannuclearsubmarinenearscompletion",
+   "title": "North Korean Nuclear Submarine Nears Completion",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPekI0ZWV3WF9RNUpNOHNOUmpuVE5tajAxQzJwUGtsMnhqam1iNmdoTXNvUTNDeUZvd3MtZG41ZjRIZ3h4XzJKQkNndjdGdGtPMEdLZ29XazFvaFBGNkxoLV85Y1NWa0hKWlVXUDBlcnNYS2I5LVpMTFotaVNkUTRlVUpCbjhMZlh5RzB5QXdkMA?oc=5",
+   "source": "The Maritime Executive",
+   "country": "US",
+   "published": "2026-12-04T17:26:31.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한 핵잠수함이 완성을 눈앞에 두고 있다"
+  },
+  {
+   "id": "첫국빈방중마친김정은귀국청와대중국침묵가볍게안봐",
+   "title": "첫 국빈 방중 마친 김정은 귀국…청와대 \"중국 침묵 가볍게 안 봐\"",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYaUZpdUJVU0hCY0FkOC16TFdsbzJPR2dWTXVtNU9oaklwNS1iam9GQzJ4WWg1eVZLQkxNWnJ4UUpiSTVpQnFRbEhzNTB5eHF1QXc?oc=5",
+   "source": "JTBC",
+   "country": "KR",
+   "published": "2026-12-04T17:20:16.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "첫 국빈 방중 마친 김정은 귀국…청와대 \"중국 침묵 가볍게 안 봐\""
+  },
+  {
+   "id": "южнокорейскаяразведкакндрблизкакзавершениюстроительствапервойатомнойподлодки",
+   "title": "Южнокорейская разведка: КНДР близка к завершению строительства первой атомной подлодки",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLXh6OFBrLVpzQmFieWJFREVTMUJmN3RMU3pheVhINkVhaFIyXzVTVjRudFNiRWlZMVBFMnlaZUp1Wk9sU1EzY1NFbndQR2szN0lDdUsxajZiOVBIMmlhM2ZEMDBTOVR3eGgwNlg5RnpVOUtveExkbmRsS3pTdzJ3NEMtLWhVbG5lQURzM0RDdmJVSWN1Z1FoSVFUeFdhMy01cUdPeFIzbWh1LXNoWHRqc3p3RzdPUkZOVFgzTWhqaXdIeVk?oc=5",
+   "source": "Kursiv Media Узбекистан",
+   "country": "RU",
+   "published": "2026-12-04T17:19:03.000Z",
+   "fields": [],
+   "summary": "한국 정보부: 북한이 첫 번째 핵잠수함 건조를 거의 완료하고 있다"
+  },
+  {
+   "id": "satelliteimagerymapsvoiceofkoreasfourtransmitterhubs",
+   "title": "Satellite imagery maps Voice of Korea’s four transmitter hubs",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdzh3cHVLLVJHb1lDWVlKYm5aekVrNDhVQ05IOUw2NF9WTzJpc2o3M2NaZ0lTeXhjelliOERseFpuQ2Z6eWU0M1VaMndtM3dCRjRuRzZ2ajNkM2phLVJZYmpldkptOFhLdkltNWJWZ3lmMThHekMtT0FhZVpyOFNYeVBuYll6Qno1RU9rSEdkT0FpTDh5VzgxUWR1NlZEVldxeW9uUw?oc=5",
+   "source": "데일리NK",
+   "country": "US",
+   "published": "2026-12-04T17:12:20.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "위성 이미지는 한국의 소리(Voice of Korea)의 4개 송신기 허브를 지도로 보여줍니다."
+  },
+  {
+   "id": "подходкимченынакроссииикитаюобъяснили",
+   "title": "Подход Ким Чен Ына к России и Китаю объяснили",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0TlNmZVJDNndCQ3l4LWR2dVRnSHBZZF9OQ3RIQmxkRTlHVEY2endSYmxyV2NFdlJ3Zzd3eWV4Q1hQODZfOUVnck1YOHpXQWFwZGfSAVdBVV95cUxPaHBFbUp0aGNQRUdSSnd2Sm9IeXRfSXpOOU5GTkFUd3NhU1hDajMxVGJTVGN4TmxZTW1DaDdMcFhrSEVnQVhUSlFLcFBvX0dIaURsb1FHWjg?oc=5",
+   "source": "Lenta News",
+   "country": "RU",
+   "published": "2026-12-04T17:03:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은의 러시아와 중국에 대한 접근 방식 설명"
+  },
+  {
+   "id": "natosindopacificpartnersareastrategicassetincounteringcrink",
+   "title": "NATO’s Indo-Pacific partners are a strategic asset in countering ‘CRINK’",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1ZIZ3NJQVdnQ21HeEFJdUx5SlBOcnM2d1pHbVRjc01OeGhTTEhKTm40NHhFbGpUc2NjYkljYVRwSU53bXB4cjNTUWVTYjBIcGNLTkdQUzZJaEVoNXlGNGotQ05QTGp6cG41aHdHbmh4SGdPd193Vml0SHZCaFZ3RFRDbDJHaHBVX1M4Z00zTklHWWVFYlFLNVZadlFtYk5FNDF0R0pvVk51RTdvbzZxS3BoOA?oc=5",
+   "source": "Atlantic Council",
+   "country": "US",
+   "published": "2026-12-04T17:02:31.000Z",
+   "fields": [],
+   "summary": "NATO의 인도-태평양 파트너는 'CRINK'에 대응하는 전략적 자산입니다."
+  },
+  {
+   "id": "defiantблокчейнsuiфорсировалвнедрениеустойчивыхкквантовомувзломуключей",
+   "title": "Defiant: блокчейн Sui форсировал внедрение устойчивых к квантовому взлому ключей",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY3Y1VlVVd0RnTFJSMHozY21rSHlvUFNQaEY0bjdodU83UWc5U3B1Z2ZyQm8zME95V2d0cEZwTV8wRVBtVVBvYlROT1ZCb1pjdVhuVldvOWJWWURKeTZ6WmdNbWNVWkFwdUhVU0g3ZVlCTXNCSldDWXdDbzZLWngzalcxVFJqeTVTMTBydkVMSjN4MVFZOXZPa005al9iZ3lUM004X1ZRWHNEQnZsamI0V2dXdjQtYmxnaFQ2YWR0TTVCdWc?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-04T17:02:13.000Z",
+   "fields": [],
+   "summary": "Defiant: Sui 블록체인, 양자 해킹 방지 키 도입 가속화"
+  },
+  {
+   "id": "лидеркндрвернулсядомойпослевизитавкитайосн",
+   "title": "Лидер КНДР вернулся домой после визита в Китай – ОСН",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTW9MUWQ1NkN4d0UycTBqU21JTDJINUlGN0sxSGVfZjBjUURseEdBNUg1RXM3aE5SdDZmcHI0RHcxblNRMFA3bzlJZG05dHFEQ0czM2pJZXpYLXJOdWUzeXN1b1VvdW95SVEyR3hmY2dVdW11ZWJfVWh6VjhONjhCT29uck53S0tNU0E?oc=5",
+   "source": "Общественная служба новостей",
+   "country": "RU",
+   "published": "2026-12-04T17:01:11.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 지도자, 중국 방문 후 귀국 – OSN"
+  },
+  {
+   "id": "kemijongunwhysometoriesarecomparingtheirleadertonorthkoreasbrutaldictator",
+   "title": "'Kemi Jong Un': Why Some Tories Are Comparing Their Leader To North Korea's Brutal Dictator",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOXRaSk9WdUZLaTcyck9uQUFXRGF1WWhKTmlydThYUGdyQWo2dnhCSjlWcmlveGZjQVFIWS1EWnZfNHlhRGZ5d3g1OVhPaENmd3hCX3RhNHE4ZG42a1dsT3Q5U3pWYWppcGxwUW10aU1RS0pFZVk0ZkdJQ0V6WDgxVjlWUmZSMTB4aWpHSTNHV1F3V0k0Qk1BeW56UVRhdHlYUUE?oc=5",
+   "source": "HuffPost UK",
+   "country": "US",
+   "published": "2026-12-04T17:00:17.000Z",
+   "fields": [],
+   "summary": "'케미 김정은': 일부 토리당이 지도자를 북한의 잔혹한 독재자와 비교하는 이유"
+  },
+  {
+   "id": "국정원김주애오빠있더라도후계자될상황아냐",
+   "title": "국정원 “김주애 오빠 있더라도 후계자 될 상황 아냐”",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44WEM2MDdpVnFkUzBrdGZqSkpPbThNOE9vbWc2bEpIMDR2TGRuTkhwaGZWeGE2MXBUNTU4WWhGS21OMTdMVWMtUVprcTBla1V6YUhuT0Rn?oc=5",
+   "source": "중앙일보",
+   "country": "KR",
+   "published": "2026-12-04T16:52:06.000Z",
+   "fields": [],
+   "summary": "국정원 “김주애 오빠 있더라도 후계자 될 상황 아냐”"
+  },
+  {
+   "id": "угрозакоторуютрудноотследитькндрзавершаетнаружныеработынадпервойатомнойподводной",
+   "title": "Угроза, которую трудно отследить: КНДР завершает наружные работы над первой атомной подводной лодкой",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeHc3ejV2c2hkQUtqbGk5MDZWd1VfUzBXLXZXZEkzZ2FQU3ZhWWp0OUNNbkpER2xMY09LZ0ZFQThpM2NBdzVSQ0VVVU9BU0RPdFFzLUkzRklqdXJpWWQ4UDYxNElPNEZOcTBlaWU2RUptSXVrWVNBWExqcjhzM2RLTUw3OEpKZm94UlliZW45eGRDTTlLZUhPbUtTS0tpSUMxVWxkZlB0RDAtOThZaUZSNjlKQVI2X25zdW5iUTFnTnhKLURnNzZXVnpR0gHPAUFVX3lxTE9iZ0pIU1gzS1FmYmE2a3RxelFhRzlTdUNXeFoxQTRRVXh5Z1dRd1p4OFZ1T0FLTHBaSlhrR2Y3aEQ0ZkpJY21VVEFyT09XX2h5RkM5TDk2RnlhdVJmamx1SmtubFVXXzMxSGlta0k5dTBiWUFLS0lhb0c4SnRxb0k4dl9FY3JfRmxkX2h2UURaWkxpOXJiaXhydlhuR2QzUWd6X095WlpQVWpGR1FNRE8tTGpSVVVOekNKQzhZa19tV1RyNk5MbzZKb1htSDRJNA?oc=5",
+   "source": "ФОКУС",
+   "country": "RU",
+   "published": "2026-12-04T16:51:59.000Z",
+   "fields": [],
+   "summary": "추적하기 어려운 위협: 북한, 최초의 핵잠수함 외부 작업 완료"
+  },
+  {
+   "id": "trumpagainhintsatpossibilityofmeetingnkoreanleader",
+   "title": "Trump again hints at possibility of meeting N. Korean leader",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ3JEdWJvZ2U0YmdBaV81bWJxZ3ZJREZsU3JkN1NPZTd5dXVrR1pMZnpKTXBEdlhYR3VIdnl3Zkh3bjVTQ19leXZLMTFNb2M3T2VlTE5BdWVGS2htUTZJaWdybi10bV9BVm5tdFFSQXRPaG5tZmpXYi1ReUpQWTBsdlROQTVWOEZodFlKbHdicmVBVG5OM2pST0VzOUs5WW01cUhRN1czZWp0NknSAasBQVVfeXFMTkNyRHVib2dlNGJnQWlfNW1icWd2SURGbFNyZDdTT2U3eXV1a0daTGZ6Sk1wRHZYWEd1SHZ5d2ZId241U0NfZXl2SzExTW9jN09lZUxOQXVlRktobVE2SWlncm4tdG1fQVZubXRRUkF0T2hubWZqV2ItUXlKUFkwbHZUTkE1VjhGaHRZSmx3YnJlQVRuTjNqUk9FczlLOVltNXFIUTdXM2VqdDZJ?oc=5",
+   "source": "The Korea Times",
+   "country": "US",
+   "published": "2026-12-04T16:39:04.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프, 북 정상 만날 가능성 재차 시사"
+  },
+  {
+   "id": "военнаяразведкаюжнойкореидоложилапарламентучтостроительствопервойсеверокорейской",
+   "title": "Военная разведка Южной Кореи доложила парламенту, что строительство первой северокорейской атомной подводной лодки вышло на завершающую стадию",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOT2JkRnUxNUtMbHJ2c0o2YVJ5R25HVFpJUjdFdE54clBLZEtMYkItRS1CMEpMdmE3V2w5Z0NjVHo5Z1FobkFVOVVZNzRBSjJMSVpmR3d4bmZ0V3hjd2k1eHJVaG93cEhsWEJqcXlPTVl6cnRKRFJxZmRrUkRvOU8tdzcxbmNDRFVfZi1hYno1a3ZyUGRNbWdRR1pzbVNIWTc0SlA4MlNPd3FCQ2I3S25RcVRqVkxiQWUyR3NyZnlWSGpqNlZxYXhySkdiVEhSMzRhaWdqeHBnREotMzZPVUR4TzBOQzdLOF81eFA4Qjh1d1lDTFg2Vl9DX0ozTDUtSmcyQmFCSkt5enQyYUpvc1AwTm9VdDJKVUMz?oc=5",
+   "source": "Свободный взгляд",
+   "country": "RU",
+   "published": "2026-12-04T16:21:49.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "우리 군 정보부는 북한의 첫 번째 핵잠수함 건조가 최종 단계에 이르렀다고 국회에 보고했다."
+  },
+  {
+   "id": "윤석열평양무인기항소심징역23년북한도발유도하려한것",
+   "title": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것”",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZG9GZVFfaWpaT3RlM2wxaFFWZHNLREtxTTdtVEpDVk1JTkhKS0hScDN6b2xNSUF2Q0ZfUkhXX2RhZ1FsaHhGTFV1NjJEbGZXbHhrOTJ0NGtlT1p5cHYxNmw5bXM4OEJBVXAtY1ViT1VGUQ?oc=5",
+   "source": "한겨레",
+   "country": "KR",
+   "published": "2026-12-04T16:21:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것”"
+  },
+  {
+   "id": "김정은방중수행단탔나고려항공비정기노선톈진평양운항포착",
+   "title": "김정은 방중 수행단 탔나…고려항공 비정기 노선 ‘톈진-평양’ 운항 포착",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NOEt5dmNQN3ZBMElZTHBvQzNpYThBY3pzYVFTZWc0dTgyNy13UzNsbVFhc3JJNlRxc2k1V0YxZ2w5eDBXSFhCVURSa0lmcmJi0gFTQVVfeXFMUGZGdEdocG03ajJKRVdhWmxOSG9zQ2N0WVM2NWZkZnVOS1VuRFdwZjZGQmNzcm40MFU1TVRTVWRfTm80Z3J0aWJfYlFBZ3hINUhIbE0?oc=5",
+   "source": "VOA 한국어 홈페이지",
+   "country": "KR",
+   "published": "2026-12-04T16:16:54.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 방중 수행단 탔나…고려항공 비정기 노선 ‘톈진-평양’ 운항 포착"
+  },
+  {
+   "id": "中国评论月刊网络版",
+   "title": "中国评论月刊网络版",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMZTgtRjBLdmhYTEtjWG9RYlhDdUJiSnZTMU1mdWhQaGRJU1FEZkxFTm14cl9lVEhvMG5TN0xINm8yQUp4TUY5RUdOLVQzb1Vja3dReU5PTFRZQ3l5dldDOWNJY2dKVjhoZWtkcU5WQVg3cWhRemlpbXFvY3VOTjQ?oc=5",
+   "source": "中國評論新聞",
+   "country": "CN",
+   "published": "2026-12-04T16:05:42.000Z",
+   "fields": [],
+   "summary": "중국 리뷰 월간 온라인 에디션"
+  },
+  {
+   "id": "社评金正恩国事访华中朝关系新阶段",
+   "title": "社评：金正恩国事访华 中朝关系新阶段",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90a04xak1vVms5LUwtMEJfaTM4TURrYUdYSHRtQXI2RUZpaUFJYVFwMjBQS25oMzRndGN0a0NULWpXUjNzVVpZYVFpTi16d0ZsSkFzbkRRR0M?oc=5",
+   "source": "中国评论",
+   "country": "CN",
+   "published": "2026-12-04T16:05:05.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "사설: 김정은의 중국 국빈방문은 북중 관계의 새로운 국면이다"
+  },
+  {
+   "id": "trumpinterruptedonnorthkoreachinasummitpromptlydeclareswellbemeeting",
+   "title": "Trump Interrupted on 'North Korea-China Summit', Promptly Declares 'We'll Be Meeting'",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fWnp0VDJTZDFlSzZEUEZCaWNQSlVHeUE0UUJoYTIxRlJvRHhtc2xWcmtOZEtteVhDbEdaVEMwWTJiMmNwa1B4RTh6S2NoY25NOXN2SE95R2dXcVd2TFQxUzdBMW5ralVhZjYyMVdB?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "US",
+   "published": "2026-12-04T16:02:51.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프, '북중 정상회담' 중단, 즉각 '만날 것' 선언"
+  },
+  {
+   "id": "southkoreaseeksunescoheritagelistingfortaekwondoalongsidenorth",
+   "title": "South Korea seeks UNESCO heritage listing for taekwondo alongside North",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xWEJTb3RBaTZnOGhCRGtvSnpBMlBtaGl2Tm1Rc3pHZlB3c25fT3N4RklkRzRfajhsbXZJWnJsampROUJscUJ3dnJ3dmEwVVktbjFacHNqSTdFNEI4MlAxb1kwRGpBbTNtWEFLQlREZUcwNW9Sb0tPSQ?oc=5",
+   "source": "Taipei Times",
+   "country": "US",
+   "published": "2026-12-04T16:00:00.000Z",
+   "fields": [],
+   "summary": "한국, 북한과 함께 태권도 유네스코 문화유산 등재 추진"
+  },
+  {
+   "id": "seoulsuckerpunchedbynorthkoreashijackingoftaekwondo",
+   "title": "Seoul sucker punched by North Korea’s hijacking of taekwondo",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmJYZnlpVFlBWU14WmlINmkybHRHSW9YYkltZ0VCVnhTaXRVSzlaUUpEU0oteWR3SjdVSFRQTFpDX3pZc3FVX0lTS3pCdHdKVV9UYUVIcWdzODl3ZmIzamtsY2NRaEtmbWVZT1A5MnZvZVJCQng0RThjUWJEdXZhM09RLXg1TDY4bkJkMmZfeG5YR0hnZlZGaUdB?oc=5",
+   "source": "The Times",
+   "country": "US",
+   "published": "2026-12-04T15:55:00.000Z",
+   "fields": [],
+   "summary": "북한의 태권도 강탈에 주먹을 맞은 서울 바보"
+  },
+  {
+   "id": "fkthisisscarynorthkoreasfirstnuclearpoweredsubmarineisinthefinalstageofexteriorc",
+   "title": "🚨🇰🇵 F**k this is scary! North Korea’s first nuclear-powered submarine is in the FINAL stage of exterior construction. Seoul intelligence says the 8,700-ton guided-missile monster could be ready by mid-2027. Harder to detect and longer underwater endurance.",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOV0xSS3ZEMDRLVmNUSTE3djFRUkhFaTEwNVBEb3RPaEUtdzNod1ZvNGo0Z3JFZjA4Xy1OWGtmbWo4UjByNGdkSXdNbnMxX3RrNkt1NTFGY3ExUFViNnFqdzFyeHQ5UjgzdFZDUA?oc=5",
+   "source": "X",
+   "country": "US",
+   "published": "2026-12-04T15:55:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "🚨🇵 씨발 이거 무섭다! 북한의 첫 번째 핵잠수함은 외관 건설이 최종 단계에 있습니다. 서울 정보당국은 8,700톤급 유도 미사일 괴물이 2027년 중반까지 준비될 수 있다고 밝혔습니다. 탐지가 더 어렵고 수중 내구성이 더 길어집니다."
+  },
+  {
+   "id": "美国专家金正恩掌握更强筹码美施压效果将减弱",
+   "title": "美国专家：金正恩，掌握更强筹码…美施压效果将减弱",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSzBMQ3pOU3BuUVB3Ti1HbFFsLXJWQUhVX0RkSDlJMC1Wa19Lem1GNmpfS2JlbWdET1dZR09wUkRCWkM2Q3dRMWQtTVFuaEVpa1lXYi1TSFRyOEk2eXM4S0psb204eUYzRXpCbEtDcUJ3Qmt5aEpVY3EtWkY5c0JUSkd6Qng4ZWlvWGFLMnE1cTVfUQ?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-04T15:41:02.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "美전문가 \"김정은 지렛대 더 강해…미국 압박 효과 약화될 것\""
+  },
+  {
+   "id": "朝鲜领导人宣布扩大对外关系此前未与特朗普在亚洲会面",
+   "title": "朝鲜领导人宣布扩大对外关系：此前未与特朗普在亚洲会面",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56WV95OFhNY3dNMjlnZWpqQk5wVHpqUnk3YWRhbmZXdU1HRHI3MmRYUnE2NU9LWmxrdDRmUmxmRnRZQ0VrSUxwYjh6NkZmcUo2clpoQW9RRQ?oc=5",
+   "source": "TNN Thailand",
+   "country": "CN",
+   "published": "2026-12-04T15:38:40.000Z",
+   "fields": [],
+   "summary": "북한 지도자, 대외 관계 확대 발표 : 이전에 아시아에서 트럼프를 만난 적이 없다"
+  },
+  {
+   "id": "軍北원자력잠수함외형은건조마무리",
+   "title": "軍 \"北 원자력잠수함 외형은 건조 마무리\"",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObEIzLUtHTnpVVHp2dGxNU0Nia1ZKOW56a1JHMk9fekNvbWVoWVgzdGt3dllVS0N0VE52SXY5QW1RNG9CaDMxOUszeE5UaEE4SGVYYTdoRHdnQ0xoNTJ6Q1ZmRmcxR05zREh0SndQQ2pKN01UMXdOQlFwOUxSMWZTRkp2Wnp1ckdJLTYtaXpZbDZpUQ?oc=5",
+   "source": "조선일보",
+   "country": "KR",
+   "published": "2026-12-04T15:37:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "軍 \"北 원자력잠수함 외형은 건조 마무리\""
+  },
+  {
+   "id": "韓国軍北朝鮮原潜外形上は建造仕上げ段階",
+   "title": "韓国軍「北朝鮮原潜、外形上は建造仕上げ段階」",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlpSX0dNZ3VISmRUX1VETklxZHdsLTYwMEt1MHhKZ1dTR09PY1JqMzh3Q3cxWWhfWThuLUxjX0JMNkF5dVVNNllobWx2YnVmTzFKNjRPRmxPM0htWTdWZlhCeDRDT2NLNllSUTY3WmIxNWpTbTZhaV9EeDRaTC1PV2tua1JLSHU5Nl9tWUJB?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-12-04T15:37:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국군 \"북한 원잠, 외형상은 건조 마무리 단계\""
+  },
+  {
+   "id": "экспрезидентуюжнойкореисократилисрокзаключениязазапускдроновнадкндр",
+   "title": "Экс-президенту Южной Кореи сократили срок заключения за запуск дронов над КНДР",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaElXWWFLcWNkUmlyN0kyXzBVSG1fRUZ1WkplSmpuMHNYRlE3VUlRQ210VjJja05jOEM2UEY5WkpqcklYaGJDcENMbkkydDBaMmRubUIyb18weWZ4LWlTMEZaRDRremwzMm1EdEpqRTVEOXVhY1JwX25uWi1LOU4yaThlY2R1QjYzUnJSVGdjTTk5Zkw3emFpU3RSc2x2dUpBMTFoQkRkbVNfc3J0bjBTb0hWNjVSbV92QmY1OXRoZHlkUXBFQWVr0gHMAUFVX3lxTE9WRTVFVjJXVzNILXlvM2xaZGplcmRidURVQmZnYUFGdEpBWEJrU3doZFl5bGZ2cFAzWjV4SFFLSFVUWktyc0V0ZDYwUVBndUZiSjdvbFBOekFvZ0c4N0RKREo3THpMZVc0RTZ1VVplMmI1S0RlVTBXS1psYWtGakg2TmVHYmZJNmlidXpmR1oyenFBSzRiQlZ3a084UnZFblpzUlhnMENYZ1JPdXdnb0syVDBBemtXX2d0bnQ3WTZEaU5yZGRoSjlROHRBNg?oc=5",
+   "source": "Слово и Дело",
+   "country": "RU",
+   "published": "2026-12-04T15:34:02.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한 상공에 드론 비행한 전직 대통령 형량 감형"
+  },
+  {
+   "id": "севернаякореяпочтидостроиласвоюпервуюатомнуюсубмаринусеул",
+   "title": "Северная Корея почти достроила свою первую атомную субмарину, - Сеул",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeW84d1NJZlE3NlhKYTBqdUEtV0pQSUFoVXhyREE4aVVXWHdMNlBzQ3lEYkhmNy1lVERqcXBoNk5QS0NRV3lyN3k1dTQzTFNSdVBSeVNYR2tGdEsycDVsRXBvWEkwLThBb3YzR211d01VTV91TlZEbzdDOUZkS194YnFVeHd4TlJYSlBMcDkyUF9GaFJNS1dZVXFQcXptN3BEaEHSAaIBQVVfeXFMUHlvOHdTSWZRNzZYSmEwanVBLVdKUElBaFV4ckRBOGlVV1h3TDZQc0N5RGJIZjctZVREanFwaDZOUEtDUVd5cjd5NXU0M0xTUnVQUnlTWEdrRnRLMnA1bEVwb1hJMC04QW92M0dtdXdNVU1fdU5WRG83QzlGZEtfeGJxVXh3eE5SWEpQTHA5MlBfRmhSTUtXWVVxUHF6bTdwRGhB?oc=5",
+   "source": "РБК-Україна",
+   "country": "RU",
+   "published": "2026-12-04T15:30:58.000Z",
+   "fields": [],
+   "summary": "북한, 첫 핵잠수함 건조 거의 완료 - 서울"
+  },
+  {
+   "id": "northkoreanearscompletionoffirstnuclearpoweredsubmarineseoul",
+   "title": "North Korea nears completion of first nuclear-powered submarine — Seoul",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaHhYOUpWRmlCZ3EwYjd6d2c3aGFlWF9jdlZqQ0N2Q3RoZWVaUjAyTkJqckowdTZUbFBuMmh4WG5RcGpFc3c3Nm1oN0p2RzRGRnBKWWtkZzEzelNIMFV6SmVYeWNVMFdSYVlBeFdyTnFPVFBjcjc5QW5FTEVzdkNfVFo0SG1aZ3l4RHY3ekNCZjJXMHowcU1nT1VJM2l4RzNoSTZSaGJBS0QwYldVUXJ5SGpiNGZwOEZLTUlKVnpPTkxkb05nbXkwbGhDaWdtZXo5elk2LW5SVdIB0wFBVV95cUxQSWJGaThnSi01ejNDWVdTNndYZ3A4MWhHcURkRy13d3JESkRkMWxCMXFQelZTSHFvRktSTmp5cFRSLWtqcUM0RW5qM3dZTHZDRVE2SHRaUndVNzRMenlGUXBUemQ2QnFqUTFpXzRYYmpDdmhkaHVQTGRiNk5CckgxVUhKNEw1Yk94ank1ZVdMM2RJbEdlREtIcFR3Y281LTRQdkVfLTVOWWZwUzdiZ01jaTBMcWJ5bVBHSjNKbnV2NjFjZHZzVnFMdi1WeTQ5ZWJ0dktR?oc=5",
+   "source": "The New Voice of Ukraine",
+   "country": "US",
+   "published": "2026-12-04T15:24:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 최초의 핵추진 잠수함 완성 임박 - 서울"
+  },
+  {
    "id": "尹锡悦涉叛国向朝鲜投放无人机案二审改判23年",
    "title": "尹锡悦涉叛国向朝鲜投放无人机案二审：改判23年！",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MN0RqT2hObmdSaWVvMWtiZFo4ejI0TFFpQm8xMDBtd1VwWTNZOC1XXzFvaVlGMndQeVd0WjVJRmJvdnNNLUw1VQ?oc=5",
@@ -32,6 +805,18 @@
    "summary": "북한이 첫 번째 핵잠수함 건조를 앞두고 있다."
   },
   {
+   "id": "국정원김주애오빠있더라도김정은후계자될수없는상황",
+   "title": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 없는 상황\"",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YMGJub1AzdnAtWjFDNnRnN0h5WEhmTjZIYXNmZG1paWtDWThRdm5yRkNqTjgzYkJCaFJQd1BRS3c4YkRvbkFBX1lSVGJyTE9pdTJLcWNIMTRscnJtbE1EeVZNeEVYODBKcVNv?oc=5",
+   "source": "주간조선",
+   "country": "KR",
+   "published": "2026-12-04T15:06:52.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "국정원 \"김주애 오빠 있더라도 김정은 후계자 될 수 없는 상황\""
+  },
+  {
    "id": "presidentleesdefensivenuclearweaponsremarkdefieslogic",
    "title": "President Lee's 'Defensive Nuclear Weapons' Remark Defies Logic",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1pFNXRpZmhMRnZQcHlpai1WVXN5OC1HREdiNVlNMHVaeGpSaFpwVW4zUzI5ZzVZcV84SGxkUEtsN0hGbzVEazRtUzRKdDhFSlZTZzEzd09meXBfWm1vUHNYSjdKUDBPZHVWdkNnTkZoSUc4RDRrOTZCZUN6NFM4bTdnOTNtZm8?oc=5",
@@ -52,6 +837,18 @@
    "published": "2026-12-04T15:02:20.000Z",
    "fields": [],
    "summary": "콜드스냅팩 함흥탁구장"
+  },
+  {
+   "id": "pompandsymbolismmarkkimjongunsfirststatevisittochina",
+   "title": "Pomp and symbolism mark Kim Jong Un’s first state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa3RaMnN1OEVRNDhaMlJ3OGR0LTdwN3VleWFWbk1uR05IWkxEdEotYUs0eFFLRXF4NG9LQ1BXUHd1c24zWHV2VEl3M3VPWUNtcWU5T2pVLXA4QWdzLU5KNzNDT09MR2FDQ0xGdFFrQV91bWVkUnV2NjZScDNJd1JRZ3ZseHFhSnFzLW42OUI1VHk2bmZia3E4bGZUMkwxQXdJaGV3di1zZGw5VVQ3YkpWQw?oc=5",
+   "source": "Reuters",
+   "country": "US",
+   "published": "2026-12-04T15:01:36.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "화려함과 상징성은 김정은의 첫 중국 국빈방문을 의미한다"
   }
  ]
 }
