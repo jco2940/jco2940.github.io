@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -843,6 +843,25 @@
    "source": "openalex",
    "added": "2026-11-12",
    "titleKo": "탈북민의 상실경험과 지연된 애도에 관한 현상학적 연구"
+  },
+  {
+   "id": "doi:10.20457/sha.98.13",
+   "title": "Changes in Historical Interpretations and Propaganda concerning the Anti-Japanese Armed Struggle during North Korea’s State-Building Period",
+   "authors": [
+    "Mira Moon"
+   ],
+   "date": "2026-10-31",
+   "venue": "사림(성대사림)",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "education",
+    "politics"
+   ],
+   "url": "https://doi.org/10.20457/sha.98.13",
+   "source": "openalex",
+   "added": "2026-12-04",
+   "titleKo": "북한 건국기 항일무장투쟁에 대한 역사적 해석과 선전의 변화"
   },
   {
    "id": "doi:10.36527/kcsss.24.4.16",
