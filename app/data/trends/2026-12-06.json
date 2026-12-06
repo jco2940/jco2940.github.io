@@ -2,6 +2,684 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "평양시새시대교육혁명따른교육여건개선성과",
+   "title": "평양시, '새시대 교육혁명' 따른 교육여건 개선 성과",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fS3V6bERVQmhqM241RU5jaThOWnpyRTd4S09NcE9jOVR5eDI4MWFCTzhaMW45eHRrUXphMXdNN1VkOVBlUDVyTDd2YjJNNVFhdnNwSmhnRDE3bFFLMFBDdkZaTXctRnpNZGlFWW1R?oc=5",
+   "source": "통일뉴스",
+   "country": "KR",
+   "published": "2026-12-06T08:05:40.000Z",
+   "fields": [
+    "education"
+   ],
+   "summary": "평양시, '새시대 교육혁명' 따른 교육여건 개선 성과"
+  },
+  {
+   "id": "footageshowsnorthkoreasmostadvancedfighterunitswithlatestupgradesatnewlyrefurbis",
+   "title": "Footage Shows North Korea’s Most Advanced Fighter Units With Latest Upgrades at Newly Refurbished Airbase",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbjhyUndxUTY2QnktRkRZaGRtdF9GLW14SjJsMUtEYTU0ZjNOamZxUXR6MlY0OHc4TjNfSzduUTNqc3hnZVdmQmtMRHhZTFdsSkhXVlBkdkx3X0NscDdtYllFSVdnWS02ZFFYQ3dHSlpENUo0V2RwdEJlLUhOUTNESS1B?oc=5",
+   "source": "Military Watch Magazine",
+   "country": "US",
+   "published": "2026-12-06T08:04:59.000Z",
+   "fields": [],
+   "summary": "새롭게 단장한 공군기지에서 최신 업그레이드를 갖춘 북한의 가장 진보된 전투기 부대를 보여주는 영상"
+  },
+  {
+   "id": "中国u15女足41朝鲜u15女足夺东亚u15女足锦标赛冠军",
+   "title": "中国U15女足4-1朝鲜U15女足，夺东亚U15女足锦标赛冠军！",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52MjE1WmhSTXA3cGV0U3N5emtOUHM1WWdla0hWYmlpQUExSWUzZF9SbkN2MkY4d2pISWNWLW8zSUsyMENBMmNBbEdvTWl3Q0gxeTFGbDFn?oc=5",
+   "source": "懂球帝",
+   "country": "CN",
+   "published": "2026-12-06T07:59:00.000Z",
+   "fields": [
+    "security",
+    "society",
+    "women"
+   ],
+   "summary": "중국 U15 여자축구대표팀이 북한 U15 여자축구대표팀을 4-1로 꺾고 동아시아 U15 여자축구선수권대회에서 우승을 차지했습니다!"
+  },
+  {
+   "id": "朝鲜劳动新闻以社会主义为核心的朝中友谊万古长青",
+   "title": "朝鲜《劳动新闻》：以社会主义为核心的朝中友谊万古长青",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTVGEtdi1UN3p5Um1BMXE2a1NIdkY5ekE3VFhVbnNXNDMxZHNUQkJZNVFxT3BvTF8xcU5EdXJfYmNUeGtvalB2YWdoLWRqYVphMW1VNUFwQXYwb1pMUlE?oc=5",
+   "source": "京报网",
+   "country": "CN",
+   "published": "2026-12-06T07:58:29.000Z",
+   "fields": [
+    "security",
+    "society"
+   ],
+   "summary": "북한 노동신문 “사회주의를 핵심으로 하는 북·중 친선은 영원할 것”"
+  },
+  {
+   "id": "충북하나센터북한이탈주민120가구에김장김치나눔",
+   "title": "충북하나센터, 북한이탈주민 120가구에 김장김치 나눔",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1TXpvZ2otOFhtSllvR19CSDBVOHJROTRnMFczQzRLbFZVWTlQa2JtSEhScl9naUN0SmRXX0p1T0NwY3RmSzV4eXQzTUlBaW5LRzVXaTBKZ3gtanNpNDZsUWt5eVIwNXZlb2tqUDQ1dGw?oc=5",
+   "source": "충청일보",
+   "country": "KR",
+   "published": "2026-12-06T07:52:12.000Z",
+   "fields": [
+    "society"
+   ],
+   "summary": "충북하나센터, 북한이탈주민 120가구에 김장김치 나눔"
+  },
+  {
+   "id": "northkoreasayschinasummitconcludesmostsignificantyearinbilateralties",
+   "title": "North Korea says China summit concludes most significant year in bilateral ties",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMEFDSk81UmdBdU9rVU05UDl2RzA4V3VickZnRU9rUzh4VHMtYm5SQW11aGFBTXZsYVBRRS1TQkFzWlZtcmZUaEtJWm5HbkJoenUtbkZ3aEFXM0d5RnFHRlBEaTFUVWUxTElxLS0xRnNNbHBoT3RyMERrVC1GY1BNZ1Nmb1Y4THlJbnRWSW1qNl9YM1RnN0FCSkRsNWc4QXZLN1d2UDNTLW40TXpxUTd4SHVoTEZiNFZsb2hMZlVyWG8xQQ?oc=5",
+   "source": "Reuters",
+   "country": "US",
+   "published": "2026-12-06T07:37:28.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한, 중국 정상회담이 양국 관계에 있어서 가장 중요한 해를 마무리했다고 밝혔습니다."
+  },
+  {
+   "id": "northkoreanleaderkimjongunmakesfirststatevisittochinaafter15yearsinpower",
+   "title": "North Korean leader Kim Jong Un makes first state visit to China after 15 years in power",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTjBmbWRjN1lhOEFjX1REUG1yelFWRkhwZFVaaEVtUk5oNlFDOVVMVXhVUDdJakNabld6Q2xrbVNMMTRKa09VS0RGS2xTdnlINmo0YVJqa1pDWTJQb1hNRnRxejJJT3E5SlRzNE5Pc0xvbF9SYW1TTUF5SEJHc2ZlazM1SnJycUFEcUg3a1I4U3lkc0NWT3FjT2tZMGNRRE90U0M2cmZsYzJYSEl6WW9Wc3JKRlZNRWIxSHdWbEEwbXN0Nzg0bUtYM3NmeklRcGQ4Z3ZKb2lDdnNaQ0xvSzdjTDNZcnVyVnJaU19OLXVVUGI3aG1OdnU2Mm1CcHN6S2M1Mjl1ZTlJckI?oc=5",
+   "source": "The Lufkin Daily News",
+   "country": "US",
+   "published": "2026-12-06T07:35:34.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 북한 국무위원장이 집권 15년 만에 처음으로 중국을 국빈방문했다."
+  },
+  {
+   "id": "northkoreanleaderkimjongunsvisittochinainbeijing",
+   "title": "North Korean leader Kim Jong Un's visit to China in Beijing",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ3M1Y2J2bGNqczJhQi1GRk40RzVYWXRqQ0NHTnU4Zm9UeUF2dUNDSFV5TzZNSE5YV3NJM1dVT2ozUnBrTFIxajBBdkk4Z1B0dkROMTNjXzFRX2N3MWhkeWVlN2k5cTdUMzBPMzlwbnBzZFhrTVRsbTZoWUlsYlJDR1dGblpFMHF4SERsT01LMVZCTVFqWDVwWkhGZElOM2lGNExuYV92eTJKRm5iUU9ndnFkWV9NdnJESVkwb2s1Q3I1RWt1UzhfNDJqVG9KWjJMQUhoY0gzSXVLOG9iUE81eTFDV1FGcF8tWnhIYQ?oc=5",
+   "source": "The Lufkin Daily News",
+   "country": "US",
+   "published": "2026-12-06T07:35:34.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 북한 국무위원장이 베이징을 방문해 중국을 방문했다."
+  },
+  {
+   "id": "ロシアには全方位北朝鮮には健全な習近平が金正恩に約束しなかったもの",
+   "title": "ロシアには「全方位」、北朝鮮には「健全な」…習近平が金正恩に約束しなかったもの",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZemNzaFltUDIzci1CbVI1a1kzcWRqUHBOUm0xUFhGeEZyelZBTVFKazB4X29qSTY3akx1MlB4RGR0LTg1VllaN2VGVmxDc1ViTVB1cGhZVEtQZlI3OTJz?oc=5",
+   "source": "ライブドアニュース",
+   "country": "JP",
+   "published": "2026-12-06T07:18:58.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "러시아에는 '전방위', 북한에는 '건전한'… 시진핑이 김정은에게 약속하지 않은 것"
+  },
+  {
+   "id": "点射破门朝鲜女足u15铲倒中国u15女足被判点球",
+   "title": "点射破门！朝鲜女足U15铲倒中国U15女足被判点球！",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JbVUxU1lQNHktdVYzbU5vMjlEV1ZLTm04enB3Z3AydVNUaXcyd2lLaTFkU3B5Y29BSzc0aFdhLWJGVThvbFY3UGp6VE1kLUc1SjhLZ0dsc2ZtdHBraEVaeUlfVGxNUQ?oc=5",
+   "source": "直播吧",
+   "country": "CN",
+   "published": "2026-12-06T07:16:37.000Z",
+   "fields": [
+    "society",
+    "women"
+   ],
+   "summary": "득점을 위한 포인트샷! 북한 여자축구 U15팀이 중국 U15 여자축구팀을 꺾고 페널티킥을 선고받았습니다!"
+  },
+  {
+   "id": "半场战报中国u15女足21朝鲜u15女足陈柔丽杜晓予破门",
+   "title": "半场战报：中国U15女足2-1朝鲜U15女足，陈柔丽、杜晓予破门",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lb01vVVRlSEQ2dVNob0pQbWRBZzZ3cFZlNjVzR01MV3VyS2NoU0Q3TjJHbXdkZ1FHcXJKUVgtdUxGRUJGbU1SV3ZhMEo4NWZocDk0dkt0WQ?oc=5",
+   "source": "懂球帝",
+   "country": "CN",
+   "published": "2026-12-06T07:09:00.000Z",
+   "fields": [
+    "society",
+    "women"
+   ],
+   "summary": "하프타임 리포트: 중국 U15 여자축구대표팀 2-1 북한 U15 여자축구대표팀, Chen Rouli와 Du Xiaoyu 득점"
+  },
+  {
+   "id": "몸값높인김정은북미대화나설까",
+   "title": "몸값 높인 김정은, 북미대화 나설까",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSm96Uzd5aW9yRS1Sck03VmlEamIwa0VhQm5TX3p1cVFrelQ3WElCNy1Vc1R0TzRiY3M3d2VzRXJIaEJLLVNkU2FCTGt5TTBOZkZqcXV0QVVkWlgyank2Tjk4SFgyTkZHUDRudjM5RDJfMWw2eGNyU3pHVEFKaHFrdGFXa3N5c1JubFhZ?oc=5",
+   "source": "국제신문",
+   "country": "KR",
+   "published": "2026-12-06T07:07:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "몸값 높인 김정은, 북미대화 나설까"
+  },
+  {
+   "id": "韓国尹錫悦前大統領北朝鮮への無人機作戦で二審は懲役23年非常戒厳の口実づくりと認定",
+   "title": "韓国・尹錫悦前大統領、北朝鮮への無人機作戦で二審は懲役23年…「非常戒厳の口実づくり」と認定",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MeHJOSkV5UnZBcDJxM2tNRmgzQWVRLUlKNnhTXzVyNXJ6Wk9PbU9UZHpXQmtwQnlNa2o5MmVaRWhCM1JTTjVxM0lOSHd4ejNyRGfSAVRBVV95cUxPbl9NT0c5LWpPZHF1ZzNfSWM3aGJOeFFSemxFbEdJb3ZKbS1SMWpyMXBiUzM5SVp4M3phbm95RVhOcmpBeGtjZjBZRk54TkhrSGRJaDk?oc=5",
+   "source": "AFPBB News",
+   "country": "JP",
+   "published": "2026-12-06T07:05:39.000Z",
+   "fields": [],
+   "summary": "한국·윤석열 전 대통령, 북한에 대한 무인기 작전에서 2심은 징역 23년… “비상계엄의 구실 만들기”라고 인정"
+  },
+  {
+   "id": "ジュエしか後継者がいない金正恩夫妻歌手だった李雪主夫人の経歴から判明辺真一エキスパート",
+   "title": "ジュエしか後継者がいない金正恩夫妻 歌手だった李雪主夫人の経歴から判明！（辺真一） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc2FhajF4cDlHMVFNalpremFYUmNWdGRRdzlPNHlDOHU1bTRMd2ladFFzRG0zNzRBYm5GRXlDR2p6ZjNnSUFfcGpIOFVXeUdXUEs2LXFUYXo2VVBuQ25Fb1ZrcmlzT3FkN2ZUZmV5ZWU3cGd5UkNQdTItWEZ3RzVCcTFDcHZTTl80?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-06T07:01:17.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "쥬에 밖에 후계자가 없는 김정은 부부 가수였던 이설주 부인의 경력으로부터 판명! (변 마이치) - 전문가"
+  },
+  {
+   "id": "12月06日东亚女锦u15小组赛朝鲜女足u15vs中国u15女足进球",
+   "title": "12月06日 东亚女锦U15小组赛 朝鲜女足U15vs中国U15女足 进球",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KOTZMaXpwMmtfRVctTThGdG5LcXI5SmREZHhfcVZoamgyaGZTeVAzSUtXU054dFV3bENqNFdXcWlIZGxPRzEzUWhrR0VLUkp5N1hYOVI1V1RQVWRLdGYtV2FIQUZ5dVBEM2hR?oc=5",
+   "source": "直播吧",
+   "country": "CN",
+   "published": "2026-12-06T06:59:28.000Z",
+   "fields": [
+    "society",
+    "women"
+   ],
+   "summary": "12월 6일 동아시아 여자축구선수권 U15 조별리그 경기 북한 여자축구대표팀 U15 vs 중국 U15 여자축구대표팀 골"
+  },
+  {
+   "id": "태권도종주국은진정남북한한뿌리인가북태권도의유네스코문화유산등재를두고",
+   "title": "태권도 종주국은 진정 남·북한 한 뿌리인가- 북 태권도의 ‘유네스코 문화유산’ 등재를 두고",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yYjdReEtBUlFyVjFvQXpGTjNxeTB3aWFrZ1pvRlRUT0ZGd19oM0tUejZpd3UyOWxlVjdZOGk2UF9LUWhBZVlIbEFFVkJlMHNJTmt4NVdJRHI4TnRqZlRET2ljcUQ0THFz?oc=5",
+   "source": "강원도민일보",
+   "country": "KR",
+   "published": "2026-12-06T06:45:24.000Z",
+   "fields": [
+    "society"
+   ],
+   "summary": "태권도 종주국은 진정 남·북한 한 뿌리인가- 북 태권도의 ‘유네스코 문화유산’ 등재를 두고"
+  },
+  {
+   "id": "kimjongunmeetsxijinpingatchinasgreathallofthepeopleduringstatevisit",
+   "title": "Kim Jong Un meets Xi Jinping at China’s Great Hall of the People during state visit",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfdVZ4TzZRcmlrVlUyTkYzRTc0T1JiNHp2OUFMVzdndXpRdjE0dGVyZkQtUUd5M1J1SDMxUWo5N29FcVVEbS0xWUlWTkFlSl9ERTU2M1E5MVo0QVdjRVE?oc=5",
+   "source": "The Straits Times",
+   "country": "GB",
+   "published": "2026-12-06T06:38:13.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 국빈방문 중 인민대회당에서 시진핑 주석과 접견"
+  },
+  {
+   "id": "путинпоканепланируетзавершатьвойнувцруназваливозможныйпереломныймомент",
+   "title": "Путин пока не планирует завершать войну: в ЦРУ назвали возможный переломный момент",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREJtc1p3VTlPMFhYT0FBRmVVZjZXbnAxSWwtanVnd2h2bXNkY0VIVnNJZEhHOXczekpsb0N6UkQ4ZjVGTmlYYmQxcncxM24tbWloYmJ4bFM2akNXY2I1TGxfeVhmWXpNVDBUT0JHUlZuMTYyc1FyWUF6TFpEbDVzTHA3VzZuX1FmY241NTlvTGQ5TC1jV1FZZTFsVDRBVmdxWGpJaTFjODVqTHIyRHBwWllpVlZpd1I4X3RFX0tzMEzSAcYBQVVfeXFMTjB6UVh1RTc2UHpXRjhVQm8zRFRFXzBBT0pIaFZBd0dGUnQ1aHR4aWJqN2gzMEJHYVhlWDZrRDVmNE82SFFHRm9IdnZMZVFkMDQwYlI4dG5udVJ1aHJramVGa3o4UW5wRWJSZmNQeWFFNk9DWVAwaUJBMGhSTEtqRkJZWWpLdzg4Ykl0ZDJpX1hpamhGemtfMFV2QkNZWmhackVjMmFVb3pWVHV3bWVNajRYNmZ4MnZYUkRid2dicmQ0OWNOdDJn?oc=5",
+   "source": "Главред",
+   "country": "RU",
+   "published": "2026-12-06T06:34:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "푸틴은 아직 전쟁을 끝낼 계획이 없다: CIA는 가능한 전환점을 불렀다"
+  },
+  {
+   "id": "manhitchhikingtonorthkoreaasitsoundedfunny",
+   "title": "Man hitchhiking to North Korea as it 'sounded funny'",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXhzQTJiSkprYzk1dENWLVJMazBJYW5fbHc0dEZuNVVtNmJSZzA3N0tmaHZFUzBESGtmSVJ3OXB1SjRCam5JSXRGZkthM3RlSUdJdXdoSG85WFdqdm55OWo4VFd3SEtoM1Zvb3Y3OGtLbHdjMjdQZnBWdkMxT1c3ZlU3b01sZk9hTmV2bUcxMEQ3c19leXlrOWxJVVVibW5kbTFv?oc=5",
+   "source": "Yahoo",
+   "country": "GB",
+   "published": "2026-12-06T06:31:00.000Z",
+   "fields": [],
+   "summary": "'재밌게 들린다'며 히치하이킹하여 북한으로 간 남자"
+  },
+  {
+   "id": "dutchmanhitchhikingfromnorthamptontonorthkoreaforalaugh",
+   "title": "Dutch man hitchhiking from Northampton to North Korea for a laugh",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2NFJ1aTc1bkNZdzZyVk15SnpoVFFlZV9OaExWU2UzZUFPanFZTmpLMklfX2NuZkRZcU84MlNvajUxZmxaRldJOUI4ZmVHdjRXSFVscWw2aVlVckU?oc=5",
+   "source": "BBC",
+   "country": "US",
+   "published": "2026-12-06T06:30:56.000Z",
+   "fields": [],
+   "summary": "웃음을 위해 노샘프턴에서 북한까지 히치하이킹한 네덜란드 남자"
+  },
+  {
+   "id": "北朝鮮のテコンドー文化遺産登録発祥地韓国では失望",
+   "title": "北朝鮮のテコンドー、文化遺産登録 発祥地・韓国では「失望」",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ybkt0UDc4Y1BvZk1iUk1FNmZLbW5Vd051YnM3RTdVQ1I0eERheEhWS29MWld2bzFwcUdmR0hLWFhOUlpIN3pKXzA1VXNMQ0hueDUwRHJ2d3QxWUM2dUVaTDhRY2NzUjdQQUsybE40cnlXaXJTUnE4NA?oc=5",
+   "source": "世界日報DIGITAL",
+   "country": "JP",
+   "published": "2026-12-06T06:29:33.000Z",
+   "fields": [
+    "society"
+   ],
+   "summary": "북한의 태권도, 문화유산등록 발상지·한국에서는 '실망'"
+  },
+  {
+   "id": "trumpagainhintsatpossibilityofmeetingnkoreanleader",
+   "title": "Trump again hints at possibility of meeting N. Korean leader",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwUnJfTFBoTmVNdEM4OE1fMWluZENHM1Y5RWFZVFVGSE1mYlhNNEtwT3diQkFVbW1qaUc1dUlGQWN3aFhycm1qZmdxYmpYTzZGc3ZnQktMOA?oc=5",
+   "source": "The Korea Herald",
+   "country": "US",
+   "published": "2026-12-06T06:27:32.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프, 북 정상 만날 가능성 재차 시사"
+  },
+  {
+   "id": "ларисадолиназаговорилаопереездевкндртёплыйпхеньянизлобавсети",
+   "title": "Лариса Долина заговорила о переезде в КНДР: тёплый Пхеньян и злоба в сети",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0RuOUMxcHltNzJHd3cwc1ExT3U4cVV5ekN5bFVFVG8yaUNtVEt4eUVQTUNGXzJJeUhDQklNSHBINEpxNWxYVDJENFc1N3JQbHZaUjl3cFhySURxcUdSUURTVEpta1o2aDQycU1WdW5oRTNKdE5xbURIVF8wOE51bGdmNFBQMk9WWFRMaVN4TENrdGRKQ3d1QjZxbFFkVlJlSmRn?oc=5",
+   "source": "TVCenter.ru",
+   "country": "RU",
+   "published": "2026-12-06T06:17:14.000Z",
+   "fields": [],
+   "summary": "라리사 돌리나(Larisa Dolina)는 북한으로의 이주에 관해 말했습니다: 따뜻한 평양과 온라인 분노"
+  },
+  {
+   "id": "北노동신문1면사설김정은방중북중관계새로운수준도약",
+   "title": "北 노동신문 1면 사설 \"김정은 방중, 북중관계 새로운 수준 도약\"",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYVmdhUzVtb1o2Q0ZYMFVucWxkXzlBU0dUcnFlbGw4RFVfcElFOXQ1TE5fekh2Q0dXTUlIWFlfZnBla3FnNDdqWWFtaXJhN3ZYbnVndXdycGlXMHFQWEZia3R3?oc=5",
+   "source": "매일신문",
+   "country": "KR",
+   "published": "2026-12-06T06:15:22.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "北 노동신문 1면 사설 \"김정은 방중, 북중관계 새로운 수준 도약\""
+  },
+  {
+   "id": "экдайджесткитайзанеделюпродлениебезвизадляроссиянвизиткимченынаограничениеэкспор",
+   "title": "ЭКДайджест. Китай за неделю: продление безвиза для россиян, визит Ким Чен Ына, ограничение экспорта роботов",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tSkpDeGUyVklaVjdrVTduX1BKaW5DM1l2bTFJR0hSYm41Ym53cjRVTHlIcXNPYi1GSmFyYzA1cUhPNjNTRkhXZHhzanludEE?oc=5",
+   "source": "ЭКД",
+   "country": "RU",
+   "published": "2026-12-06T06:14:05.000Z",
+   "fields": [
+    "politics",
+    "society"
+   ],
+   "summary": "EKDigest. 일주일 만에 중국: 러시아인 무사증 연장, 김정은 방문, 로봇 수출 제한"
+  },
+  {
+   "id": "기고44년만의국빈나들이김정은방중의실체와동북아세력균형의재편",
+   "title": "[기고] 44년 만의 국빈 나들이: 김정은 방중의 실체와 동북아 세력균형의 재편",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fcE03bV9ZbjVrblVVd2swb1lFOU01UVluNTNGb3Z3OTN4eW5sMlZkYlVjQnZrNTZVRzNubS02djR1aE1GZzF3dlpGYjVLSVdmdTVjWmZPOVp6cldWTFdwZnZoWmlLNVo5SlowTnFR?oc=5",
+   "source": "전국매일신문",
+   "country": "KR",
+   "published": "2026-12-06T06:12:28.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "[기고] 44년 만의 국빈 나들이: 김정은 방중의 실체와 동북아 세력균형의 재편"
+  },
+  {
+   "id": "初の国賓訪中金正恩総書記に透ける米朝会談への思惑核保有国承認求める北朝鮮にトランプ氏は譲歩するか中国発表から消えた非核化サンデーモーニング",
+   "title": "初の国賓訪中…金正恩総書記に透ける米朝会談への思惑 「核保有国」承認求める北朝鮮にトランプ氏は譲歩するか 中国発表から消えた「非核化」【サンデーモーニング】",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3RU9FdGFDdFJQdFNjc25aYUN0aV83SFJCSlVPQVhxWFZkWVR1cEMtS3p0Vi0xcV9JaXZ3alhuVXBlOWR2MmRwWWd2ZUYzZ213QTE2ZDJ1elVyaW1xT0ZKdl9SRUFnMERwTjhObVdLTVlKaFE?oc=5",
+   "source": "Excite エキサイト",
+   "country": "JP",
+   "published": "2026-12-06T06:07:14.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "첫 국빈방 중… 김정은 총서기에 뛰어든 미조회담에 대한 생각 ‘핵보유국’ 승인 요구하는 북한에 트럼프 씨는 양보할까 중국 발표에서 사라진 ‘비핵화’ 【선데이 모닝】"
+  },
+  {
+   "id": "初の国賓訪中金正恩総書記に透ける米朝会談への思惑核保有国承認求める北朝鮮にトランプ氏は譲歩するか中国発表から消えた非核化サンデーモーニングtbsnewsdigp",
+   "title": "初の国賓訪中…金正恩総書記に透ける米朝会談への思惑 「核保有国」承認求める北朝鮮にトランプ氏は譲歩するか 中国発表から消えた「非核化」【サンデーモーニング】（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BdnhjVzhYQ3plenJXbDF3WVFCbVhRX2lnQURHdnRjMnA3czVqVV9OVjhsR1pOWnZSWGlEb0NrZjFpcmRaN3lkTEZnelpFTGs1UE8xMTBIV1Fmd1I5YTZLMXNxMS1JaVNuLWdRWWVvUnh5VVc4S2Nna21BWEF4T0U?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-06T06:00:34.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "첫 국빈방 중…"
+  },
+  {
+   "id": "북한연구기관들논판양어기술지도서갱신",
+   "title": "북한 연구기관들, 논판양어기술지도서 갱신",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyeWJ3OFdYUjVLYU55aUdzUnpQRlB1MXJ0cW9rRkhoOVJsNTM1dnhyaGhmblFoMlN6LTR1RmFDdnV5bEkzUy1qWEUzTkhXanhacjZ4ZFhqamEzR3hCRjVtbXFickV3MHRnR1JKWFpB0gFuQVVfeXFMUDJ5Ync4V1hSNUthTnlpR3NSelBGUHUxcnRxb2tGSGg5Umw1MzV2eHJoaGZuUWgyU3otNHVGYUN2dXlsSTNTLWpYRTNOSFdqeFpyNnhkWGpqYTNHeEJGNW1tcWJyRXcwdGdHUkpYWkE?oc=5",
+   "source": "NK경제",
+   "country": "KR",
+   "published": "2026-12-06T05:56:24.000Z",
+   "fields": [],
+   "summary": "북한 연구기관들, 논판양어기술지도서 갱신"
+  },
+  {
+   "id": "김정은방중결산북중관계새로운전략적단계데일리북한",
+   "title": "김정은 방중 결산…\"북중 관계 새로운 전략적 단계\" [데일리 북한]",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EMHVobUtmTTZxSlR3WXRzNm42RTFneExVNjF0OXhveld4a1R6SjdxcmpZQ0xMQ2dvRXM2blludjhBMTV5Um93QVVocjFzcXhEcm1hX0cyQXI1MzljU1cw?oc=5",
+   "source": "뉴스1",
+   "country": "KR",
+   "published": "2026-12-06T05:55:48.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 방중 결산…\"북중 관계 새로운 전략적 단계\" [데일리 북한]"
+  },
+  {
+   "id": "binanceпотратитнапостквантовыетехнологиинеменее10млн",
+   "title": "Binance потратит на постквантовые технологии не менее $10 млн",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3JnMVdELXc3UlJaYUNCM3lrQXd1dVJiMklWR2hJc2o5cGxBX2Rld09Ma05JVG1BNGRfTnE3TzJSZHFIbGpoT2p1Wl9ucGlMWVhYQW82akpXZGV0YnNucU5keDZMN3VOOXZmbjMzTHVHYkIzS1hiUWJNbWZrWHVSWm9obWpXV3YtdXVLU3ZsNm8tbzhBaEpuS1UtLTBHNmVQMnFrcg?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-06T05:53:08.000Z",
+   "fields": [],
+   "summary": "바이낸스는 포스트퀀텀 기술에 최소 1천만 달러를 지출할 예정입니다."
+  },
+  {
+   "id": "朝鲜突然从俄罗斯撤军是打仗胜利了还是另有原因",
+   "title": "朝鲜突然从俄罗斯撤军是打仗胜利了还是另有原因",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IdFo5S0c4OUVxV3ZwV0lmM080LUV1M0NjSXgxdUxGeGpGVTRMbk5MX1hDV0tFcDE0SmxXdVBPa3NtNlN2dDhSS3lzcm1CNmo4UGpYNw?oc=5",
+   "source": "手机网易网",
+   "country": "CN",
+   "published": "2026-12-06T05:41:18.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 갑자기 러시아에서 군대를 철수했다. 전쟁의 승리였나요, 아니면 다른 이유가 있었나요?"
+  },
+  {
+   "id": "巴黎奥运会韩国队被叫成朝鲜气炸了",
+   "title": "巴黎奥运会韩国队被叫成朝鲜气炸了",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DbmVjal9UUWcxa1UxZVZzNVRyaWhQOERKS3VEb09KbHBiWnhWR1FLa0FOVUlNSW9PSlgtV2VoZ2FjSGw2Y0dBajE1UEhyQjVhQVlVeg?oc=5",
+   "source": "手机网易网",
+   "country": "CN",
+   "published": "2026-12-06T05:31:08.000Z",
+   "fields": [],
+   "summary": "파리올림픽 한국대표팀은 북한이라는 호칭에 분노했다."
+  },
+  {
+   "id": "wehaveagreatrelationshiptrumpannouncesameetingwithkimjongun",
+   "title": "\"We have a great relationship\": Trump announces a meeting with Kim Jong Un",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeFhYTWpPRGlORndRbFpyaVJyejBta0tJM1BQWFlTV0Z6NWlOMnQ4YnlyVzgyZ0xINmlWN3RHMk12ZUYwNm85MDViNHc4Z2V6SWFEdVI5aGFoMHJ0aUhJVFVzckdMdFdqQWllREl4ZDZSLUFZeGJqNUxSRVh6MlB1aF9pYXp0dW1TU3B5eGRaQUdKTFBGZjF0S3Z30gGYAUFVX3lxTE56MmFDSFU0OEF5OFotTXlJTHRLRUktOHFiRjlZV1pvMjN0OU5jZjZVTkw0N0hQdDlYNmxDX2dIb0FxTzN1VmdjZFJzNk51SHRvTGExWWJ1SXVyMTJHaTZwS0p6RjZKUUFEQnh6RkxEMzR0c3EwZG55MC1pQ0NEVDRsX0VPV1RNRjlITHpYdFRuVmZIaDhBNVZV?oc=5",
+   "source": "Українські Національні Новини (УНН)",
+   "country": "US",
+   "published": "2026-12-06T05:24:26.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "“우리는 훌륭한 관계를 갖고 있다” 트럼프, 김정은과의 회담 발표"
+  },
+  {
+   "id": "унаспрекрасныеотношениятрампанонсировалвстречускимченыном",
+   "title": "\"У нас прекрасные отношения\": Трамп анонсировал встречу с Ким Чен Ыном",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1hsd2VhWlJhMW9YaGF0VUpINWhJcW05OWJwUUktTDZUR1haSUIwOEZRdmpSdHhqbUNMN2xYVFlOR1h2Z0tGRUxvc3U5eVFMZ1lDWUN6bDRwRllIaHktUm03Z253cFRSZ3RUZWZDUHlpUmtpUHFESVVSUU1EYVRTTXdBcnFEWEZfeTVGOVdYWXc4Y1g1YnhYa1Fn0gGYAUFVX3lxTE53cFMxVmxSdm82Y2xlTGFyUjkxMG9ybzJkdmZWbmliTXNYcUJLSlY5Y0UwdmZQLVgzSllMMl9oSGVUZWxwZ1JEeXdERzFqdTl1RGJqd3RXUWMzeHFwOGdnTHBPcVoyVGVSV0hORVdlNWVPMmRVSkJCa3IyamtjMUNBWDdBMllrQk9YNldITG1nR04tX1NVUEth?oc=5",
+   "source": "Українські Національні Новини (УНН)",
+   "country": "RU",
+   "published": "2026-12-06T05:24:26.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "“우리는 훌륭한 관계를 갖고 있다”: 트럼프, 김정은과의 회담 발표"
+  },
+  {
+   "id": "понтонныймостчерезамурмеждуамурзетомрфеаоилобэемкнрзастрялвснегу",
+   "title": "Понтонный мост через Амур между Амурзетом (РФ, ЕАО) и Лобэем (КНР) «застрял» в снегу",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU2Y3bEdLRkZ4Q3BObEFoaU5KVXhqSXIwNjhGNzF4dk5LcHZTUjl5akc4QmRGbmNyMGZkZVNxNHBwdkdDNUt3dVBmY01pSEVwb2xJQnNLRFhvUnRmclJpMXJ6NGtOUmQybnA3TlBaUExvSktTSWRtNDBxajFSQlAyZU5KWkpYOVA0eENsN2FZdWk4bmpKaDhDTTB6eng1NGZVYkE1aXpQM2JVWTBNLW5oTERNMFhqODZib2hzay1n?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-06T05:03:08.000Z",
+   "fields": [],
+   "summary": "아무르제트(RF, 유대인 자치 지역)와 로베이(PRC) 사이의 아무르 강을 가로지르는 부교가 눈 속에 '갇혀' 있습니다."
+  },
+  {
+   "id": "韓国尹錫悦前大統領北朝鮮への無人機作戦で二審は懲役23年非常戒厳の口実づくりと認定koreawave",
+   "title": "韓国・尹錫悦前大統領、北朝鮮への無人機作戦で二審は懲役23年…「非常戒厳の口実づくり」と認定（KOREA WAVE）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91dWVFOXIwZUVqazRsLU5tX0xIVmdxZWtMWG5ZSHU0MC13NUo5eGFtVTM1ZktIdlgzUGJXdmRZOHpWZG0wUHpzamozemRuT00yZUNwS0UycnptNXhiZVpJUU1jNC1XSFhOVW00bGV5MFpwMU5nZXNCeGtYVlhDV1U?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-06T04:51:17.000Z",
+   "fields": [],
+   "summary": "한국·윤석열 전 대통령, 북한에 대한 무인기 작전에서 2심은 징역 23년… “비상계엄의 구실 만들기”라고 인정(KOREA WAVE)"
+  },
+  {
+   "id": "首尔市长赴深考察机器人产业",
+   "title": "首尔市长赴深考察机器人产业",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hU19aR0pDZndnc2czVW5WZjVrUkVkQWRhNllaUG51NUZ2VndQYi00Nll3dmkzTEk2SUtITHotSnJ4UTRBUWEtSUEwSkxweGgtUmFhYmVvVmZlcFgzRUxWcGhVbEJJbUsxeG9SZUFsenJwVDBnYlE?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-06T04:40:25.000Z",
+   "fields": [],
+   "summary": "서울시장, 로봇산업 시찰차 선전 방문"
+  },
+  {
+   "id": "northkoreaartificialspidersilkfiberisbiologicalsteelthatcanreplacesteel",
+   "title": "North Korea “Artificial Spider Silk Fiber Is ‘Biological Steel’ That Can Replace Steel”",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IV2swcGwtd2drTFFIRHdaZTh3QVZUYktuLXpsQjFkdDc3T1FHZDNoR2JnZjJZeWJtU0N3SC1sR2RTaTFEMjVKeXZ4S0FyRjZSeWhlTnR4NlQzZDVnOEVGQ2NnX2lwUU9ZeDF6bWd30gFuQVVfeXFMTkhXazBwbC13Z2tMUUhEd1plOHdBVlRiS24temxCMWR0NzdPUUdkM2hHYmdmMll5Ym1TQ3dILWxHZFNpMUQyNUp5dnhLQXJGNlJ5aGVOdHg2VDNkNWc4RUZDY2dfaXBRT1l4MXptZ3c?oc=5",
+   "source": "NK경제",
+   "country": "US",
+   "published": "2026-12-06T04:33:58.000Z",
+   "fields": [],
+   "summary": "북 “인조 거미줄 섬유는 강철 대체할 수 있는 ‘생물학적 강철’”"
+  },
+  {
+   "id": "朝媒总结金正恩访华推动双边关系迈入战略新阶段国际",
+   "title": "朝媒总结金正恩访华：推动双边关系迈入战略新阶段 | 国际",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PTU5FWUE2cHBlTTJzVkI5RDNGdE1BY1JaOVhfdWN3U2ZobV9nRlBEUHB1ZlBrVW1meHBoMV8tWWxRZko4a0l2eDRwWGdrb0NRMGZfU1Z5SHp6a1BuMEtMYmxqc3pWb1hiNVNPWGNxQzRiN3ZlOENYQg?oc=5",
+   "source": "马来西亚东方日报",
+   "country": "CN",
+   "published": "2026-12-06T04:29:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 언론, 김정은 방중 요약: 북-중 관계를 새로운 전략적 단계로 격상 | 국제적인"
+  },
+  {
+   "id": "トランプ大統領北朝鮮金正恩総書記と近いうちに会う再会に改めて意欲",
+   "title": "トランプ大統領、北朝鮮・金正恩総書記と「近いうちに会う」…再会に改めて意欲",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBNRFV3aGdKdjVGeUs5TTRGSVJVMXV1cVpDSGw3NEYyc3hRRjlmUkJLTTIwUW0zNXpQQndLME9RWFJTVmxsalZqLVJhNk54QmVhLWZYWkFONHNWNUJOR1Y0MW52UUxIRHBxcFQxOXh3U2VxQdIBVEFVX3lxTE13NC1yTjlzM2ZLYTZMY1BUUHRzc0xDeUlreGVZSVhjZnk4eC1iSkhROXBOdGd0MnRDZUQ2bnBaSlV6TF82NENycUhleW5EMWFrQUdOTg?oc=5",
+   "source": "AFPBB News",
+   "country": "JP",
+   "published": "2026-12-06T04:14:54.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프 대통령, 북한·김정은 총서기와 '가까이 만난다'… 재회에 다시 한번 의욕"
+  },
+  {
+   "id": "トランプ大統領北朝鮮金正恩総書記と近いうちに会う再会に改めて意欲koreawave",
+   "title": "トランプ大統領、北朝鮮・金正恩総書記と「近いうちに会う」…再会に改めて意欲（KOREA WAVE）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEZXgxUHdjSkJXVURvQllxQnowOUJENXNoQkVNaVVsN3psSEZGUDhzTWJCc1RndmJpSDRxMFhfUlJxSXNZLXhYWUhFMmp4eFg1THB4b3Z0cEhGYjBmLWFVNjRVRzJPZXNQWkdsUDdja29RSkhUTHZjVTZuVm93VEk?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-06T04:12:16.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프 대통령, 북한·김정은 총서기와 '가까이 만난다'… 재회에 다시 의욕(KOREA WAVE)"
+  },
+  {
+   "id": "jailtermforyooncutincaseoverordertoflydronesinnkoreathestraitstimesnewspaper",
+   "title": "Jail term for Yoon cut in case over order to fly drones in N. Korea | The Straits Times - newspaper",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR0Q3a1ZCQmNaOXJ4c3VIY2luQmNQeEhVRkZ0aEJpcmJuUnB2VVIxNGVUdFlyVUhrMkhvZGlFd25Vcl9oQjM0WnVYYXdLX1NSaWMzX3QwU0ZYdEI0VTN6dWE5Uk9FM1Q2elZrclZjblN4YW5wZ243eHltZDlNcFdQeW1jTDZGVXoxYWRvWkdFQzRkX3JjVFMxdER4NDdGYk9ZMm9YQTF4ckRBbWJmUXdGMk9JX2hmTXBkM2YxNjhWRzBPa1Ay?oc=5",
+   "source": "Magzter",
+   "country": "US",
+   "published": "2026-12-06T04:06:58.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북 드론 비행 명령 윤씨 징역형 | The Straits Times - 신문"
+  },
+  {
+   "id": "李克勤朝鲜是帝国主义势力最难渗透的国家是不是",
+   "title": "李克勤|朝鲜是帝国主义势力最难渗透的国家，是不是？",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14SXVRZzNoVnVRQ2VIU2hObUIzOWlNaHRJTkQ2N0NYRENCWjB5RWRudzVWa01PNmxXOThVbElxZWU5amJPSWtJdEFkeHJ0bHo3RDFZNjJ5cTJzRWVnQjFLb185bmdXZjZhUUE?oc=5",
+   "source": "乌有之乡网刊",
+   "country": "CN",
+   "published": "2026-12-06T04:06:31.000Z",
+   "fields": [],
+   "summary": "해켄 리 | 북한은 제국주의 세력이 침투하기 가장 어려운 나라가 아닌가?"
+  },
+  {
+   "id": "ロシアには全方位北朝鮮には健全な習近平が金正恩に約束しなかったもの金賢エキスパート",
+   "title": "ロシアには「全方位」、北朝鮮には「健全な」…習近平が金正恩に約束しなかったもの（金賢） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMVlMUGh0Yk9XZHcxOUd1djFBTmk0NHc2XzlMRHY3b09TSVNQdkwxUVJ3MVVkU20tMmlSV1hlX0hBNFo4b0hBV1pMNENDTG1VQ2lKWkhrdkw3bUVORmRISy1OVkt1VXhGX2UyTGJjam93bWtCOVppNENOclFWYUxtTmxkRk1pYnpz?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-06T04:05:59.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "러시아에는 '전방위', 북한에는 '건전한'… 시진핑이 김정은에게 약속하지 않은 것(김현) - 전문가"
+  },
+  {
+   "id": "韓国李在明大統領極左と極右が私益のために手を組もうとすることが最も深刻な問題",
+   "title": "韓国・李在明大統領、極左と極右が「私益のために手を組もうとすることが最も深刻な問題」",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPWVJOT0x2UUxlTGw2VU41MjJhdjVqWkU3NENXd2V2Q3o0T0hYa3VWT3pxU1dmLTN2QTV5NGRybzRHQlBQMUR4blVWM2gyOEo4NERkaGxCWVVmdms0aDk3ZUVtb2VoUExKN2hLWTdnbk1KSkU5OTE4dmJteHhtWFpaSGZlZGVLZGpqWVNUT2RJQnJGRi13T0YyLUZsRWtoWGRteVRXa3NLcWdEdGxlRDFwMS1mQXhSbTVvY3J1MmNqa25Oa1FIUzRkclFXbjE4d3lWc21zRGhCcFMwbE9mN1ZLN19LbW9iaTVWY3FpdExhWEF2WGQ4QWFpb0hVV2wxTVFad2JvTnF4ZjEyd0R6TUZmSUt0YTJncXd2cGFRTHR4cXEwcmJUc016MmZsaDJPbGwzeUZFQ0g3Q2lSdFpQZm9ORUl3?oc=5",
+   "source": "KOREA WAVE",
+   "country": "JP",
+   "published": "2026-12-06T04:05:10.000Z",
+   "fields": [],
+   "summary": "한국·이재명 대통령, 극좌와 극우가 “사익을 위해 손을 잡으려는 것이 가장 심각한 문제”"
+  },
+  {
+   "id": "jeonbuknationaluniversitystepsupeffortstopreventexamcheating",
+   "title": "Jeonbuk National University steps up efforts to prevent exam cheating",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVBFcC1OZlkweGZMaGpwLVAwOHY4S2k2aHh4M1Y1T1hiSnZoeHdtenFlek4xcEc1UEF5SUlMU0RGZ19US2hqVC1WeThfYm1oTm9LR05ZdE84SmpydDBDRWtxSUpoS05TREROMnhIekd2X3hHWk1sVUo1Q19YMEs2eFU2cVNoS1J2bVg1NjI2WVBsZUc5Q0lFY1NCNmtSVHB2NmlITHhsQ01mY2vSAcwBQVVfeXFMUHhWMDdPNWczNmU1VFgzUGNpMnJURW5WelEyVlZJQXJPOTBuYkZVZFBsbEliTFVBS0x4bjVUV0NtQjN1X1B5azcxeXRqQjBzZWJBNmVkekNQUnhwU2twSF9JeXBoRFNTRWlmUTJPeDlkMktCVnRtdDB5aE9WZnU2djlvT3lPVGV5OVA4M0ZQcEJmR3h0OTFqTXVEU3dLS0VCYzBpblZZdy04Rm11cUQxMVdvcU5fd2l1Tmw5N3pBenZrQ284RDY0SU1STXEz?oc=5",
+   "source": "The Korea Times",
+   "country": "US",
+   "published": "2026-12-06T03:37:03.000Z",
+   "fields": [
+    "education"
+   ],
+   "summary": "전북대, 부정행위 예방 노력에 박차"
+  },
+  {
+   "id": "朝鲜动态劳动新闻社论以社会主义为核心的朝中友谊将永垂不朽",
+   "title": "【朝鲜动态】《劳动新闻》社论：以社会主义为核心的朝中友谊将永垂不朽",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01X01HeHEzVmdidGVVbmVuVFAtMy16QVNPUjdpYlZWb1VaTk1ILTU4aWVCUUsyczVJWXlXUUsyLUk2RTVHVV9OYUFRMURfY2hqZzZfcURuaXdhdnFUY3pHb3dMQmo5WGs?oc=5",
+   "source": "乌有之乡网刊",
+   "country": "CN",
+   "published": "2026-12-06T03:31:29.000Z",
+   "fields": [
+    "security",
+    "society"
+   ],
+   "summary": "[북한뉴스] '로동신문' 사설 : 사회주의를 핵심으로 하는 북중 친선은 영원할 것이다"
+  },
+  {
+   "id": "回旋镖落回自己身上朝鲜已在厦门把跆拳道申遗办成韩国民众围堵政府大门表达抗议",
+   "title": "回旋镖落回自己身上！朝鲜已在厦门把跆拳道申遗办成，韩国民众围堵政府大门表达抗议",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON2JHckZpZ0w3YmxtMzN5X1M4OFdYaWgxVkV0LUhEdWpmczBUWXlFR0ZBaUxHa2lLdmhWUkp4aXZDTnNnZm52OWE1TFhqX1F0NVd5Um1Ga000eUtmdklkQ1VNWFZOQWdKdWlQdWtDVU9yZXVkWjJpWlh6SDBwa2pocnhDMUl4b09feFBhSw?oc=5",
+   "source": "Sohu",
+   "country": "CN",
+   "published": "2026-12-06T03:28:34.000Z",
+   "fields": [],
+   "summary": "부메랑은 저절로 떨어진다! 북한이 샤먼에서 태권도 세계유산 신청을 완료했고, 우리 국민은 항의를 표시하기 위해 정부 정문을 둘러쌌다."
+  },
+  {
+   "id": "北朝鮮の中央教授講習所チョソクサイトを通じて優れた講義案を全国の学校に普及",
+   "title": "北朝鮮の中央教授講習所、「チョソク」サイトを通じて優れた講義案を全国の学校に普及",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VeXhtY3VDZFlXQy1SdGdzTzk5cDNDaFREbUdNOWpjRXV3X09Pd2tUdnlrZzJzT3lkOUh2Rzl5dEZqN3N0R0xCR2x2MTI1S19US3F2Y1NQYlRKM2N3ZU9jSFhrMlJBelAyUWww0gFuQVVfeXFMT3g0bW9nYTZBekZBYzhWVXJwRXZEbXR6ak9EWF8yUmN6SWd2QWdOYU5OLVJNMWRkcjRrUWxZTVlwQ050V1UxUm5SSktKajJ0X1hjV182RG1rSXNKR3NvX2pKT2xjX0lfUUhzRjBRbGc?oc=5",
+   "source": "NK경제",
+   "country": "JP",
+   "published": "2026-12-06T03:11:55.000Z",
+   "fields": [
+    "education"
+   ],
+   "summary": "북한의 중앙 교수 강습소, '초석' 사이트를 통해 뛰어난 강의안을 전국 학교에 보급"
+  },
+  {
+   "id": "北朝鮮動画現場で撮った中国が安保理制裁違反の車両輸出約75台が夜間にぞろぞろ北朝鮮へ",
+   "title": "＜北朝鮮動画＞現場で撮った！ 中国が安保理制裁違反の車両輸出 約75台が夜間にぞろぞろ北朝鮮へ",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yRkNrNFBadlBkd1JKWk1WWnZ1aTQyZnhCRWpnT2pRdURnLXNmM3BFVUp3NTRhVXlGeXctWkhYenZLd3VCVGpvMlBRVmk0WDNaWGFJbUUzVmx4d21oR0cyS2FOdzhaSXppMXZVemJMYkxBVS11VXFKQzZaODY5WUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-06T03:11:02.000Z",
+   "fields": [
+    "security",
+    "economy"
+   ],
+   "summary": "<북한동영상> 현장에서 찍었다! 중국이 안보리 제재 위반의 차량 수출 약 75대가 야간에 조금씩 북한에"
+  },
+  {
+   "id": "northkoreamarks80thanniversaryofstatenewsagencykcna",
+   "title": "North Korea marks 80th anniversary of state news agency KCNA",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGs4cEhtUno5NTd1TUZ2ZUxjc2M1SjhpMVJCTlU5Uzc3eWVMWGk4X0Y2R1p0TEZ5V2xoY0tMYzlSYmpmTmpRa2RrYmlrN3UzSlpZejNwdllwbTNZOGVkZmJsUGxKZlJfODNLZnkwVU9mRFVRUDVpUnhPZnlGMXRRR0g0Tk13d0xySm0wUjhaMUNweUk4bVpwU0xvUmVlaFFGVm1sOENFVUFIS3FTalpV?oc=5",
+   "source": "Korea JoongAng Daily",
+   "country": "US",
+   "published": "2026-12-06T03:09:38.000Z",
+   "fields": [],
+   "summary": "북한, 조선중앙통신 창간 80주년 기념"
+  },
+  {
+   "id": "北朝鮮人工クモの糸繊維は鋼材に代わる生物鋼",
+   "title": "北朝鮮「人工クモの糸繊維は、鋼材に代わる『生物鋼』」",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pTDlUTm9rdVI0Y25nNHV6d2VtaVV4ZUdfVFU1Z2FadzdBS05qSDd0UEM0aWpjN0Nway1sN1dPN3FVQXJSLW0wQXNnVU1aX0szaE9NLUppdE5uXy03cVV3d0tpaW9JdjlDMjhz0gFuQVVfeXFMUC1YV2hIZkczbTNfeVBxX1ZvbXFEZDgzb3d6TF92dGxFR2NsSzRfSlQ5bnpzWWtfT0syQWZXdFdsVHcxQTF3V1JiOE5LX2dYOUtwbjU1UmdtODhkM1IySllhSEpOSlVUNl9RcmVKZEE?oc=5",
+   "source": "NK경제",
+   "country": "JP",
+   "published": "2026-12-06T03:00:06.000Z",
+   "fields": [],
+   "summary": "북한 \"인공 거미의 실 섬유는 강재를 대체하는 \"생물강\"\""
+  },
+  {
+   "id": "テコンドーの創始者はかく語りき",
+   "title": "テコンドーの創始者はかく語りき",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDRVZCME9pWm9DNkV5a25EbTAtV0VPYTd3VUlGaEF1N0ZpVW9QSHdLUm5peWpZZjVwWkJfd2lqc2czMDBFeWxYMTRwb3F4Tk1DQ3JiZklTUUF5NXM?oc=5",
+   "source": "アゴラ 言論プラットフォーム",
+   "country": "JP",
+   "published": "2026-12-06T02:50:32.000Z",
+   "fields": [],
+   "summary": "태권도의 창시자는 말한다."
+  },
+  {
+   "id": "achineseimmigrantchefdiesafterannycsubwayattack12yearoldamongchargedworldnews",
+   "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged, World News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmRVVnNKOTI4M18weUlIT0ZDS0Q0bGdvZncyVElDQ2JiT2Jwb3RBaFJrWTJuamNyOXI4Tm1iSGI1YzM5c1VfLUN3VXFTMEtYMWNVbzdHT2pyZjFCcVM3SkZpT0cxTkx6OVJYZXJBS3Yybi1waTU0RnI5NnV6SFdkZF9fYVA3bGhyWmVRbjV3TVd5QVhLR1lpaVhXLWpYRUxnazlrLTJNSk1BemYtMHJNWDNQNGJMdWpFVWc?oc=5",
+   "source": "AsiaOne.com",
+   "country": "US",
+   "published": "2026-12-06T02:48:00.000Z",
+   "fields": [],
+   "summary": "뉴욕 지하철 테러로 중국인 이민자 요리사 사망, 기소된 12세 소년 월드 뉴스"
+  },
+  {
+   "id": "долинапослетогокакпокинулароссиюзахотелавыступитьвлнриднр",
+   "title": "Долина после того, как покинула Россию, захотела выступить в ЛНР и ДНР",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBHaEViemFWc1BVc2N4OWx1T25LR2JZNlUzWlVFallXamJWWkRpUjRkU1NFb3ZsdE92QlQ1Yk1teG8tRUxxQTRR?oc=5",
+   "source": "URA.RU",
+   "country": "RU",
+   "published": "2026-12-06T02:44:00.000Z",
+   "fields": [],
+   "summary": "러시아를 떠난 후 Dolina는 LPR과 DPR에서 공연하고 싶었습니다."
+  },
+  {
+   "id": "trumpshouldcallthenewbond",
+   "title": "Trump should call the new Bond",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMVA4bExOc3ZieEkyZ2lRRTRlNDJXRnpfd1RTQ01jYkFvRG1VTlcxYVpycUd4eV9WZEplRlE2OTZaVFJiVEt3RjlPOVJ0SDF1dXMzZjV2SkhaLUljOF9ROTY0NTRsNFc2MGdTUExSWUxBbUF2b3EwWExycEg0MVVOWi1JSTltUl95M0NZdHMtRzNidXRqUHNvNEo0YVg5M3o2ZUNISdIBpAFBVV95cUxOMVA4bExOc3ZieEkyZ2lRRTRlNDJXRnpfd1RTQ01jYkFvRG1VTlcxYVpycUd4eV9WZEplRlE2OTZaVFJiVEt3RjlPOVJ0SDF1dXMzZjV2SkhaLUljOF9ROTY0NTRsNFc2MGdTUExSWUxBbUF2b3EwWExycEg0MVVOWi1JSTltUl95M0NZdHMtRzNidXRqUHNvNEo0YVg5M3o2ZUNISQ?oc=5",
+   "source": "The Week",
+   "country": "US",
+   "published": "2026-12-06T02:38:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프는 새 채권을 불러야 한다"
+  },
+  {
+   "id": "southkoreaseeksunescotaekwondolistingafternorthkoreawinsrecognition",
+   "title": "South Korea seeks UNESCO taekwondo listing after North Korea wins recognition",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZjFldG5iaWN5S0NYbWV2SWU0MkZfMFd4azhrV2ZmcC1TNkJmOFp6azlXQURuR3FXUEpHTWhEWWpHOHR3c0JRNnA2SEdCY0EtOTNHNUVHUFFuSE5EbmtxUWthQ3ZMbndsQVlJaFpBeWNFRU9iZnZ5STExbllITDBkM0FfUW1JOHA2RUV3TExGZlZnbVZhNTR2OEpEcXB3d0FURDlMN3ZDT3hFRWNfNHR4SW1WVFV2SklabmJkRTd2akxzdENU?oc=5",
+   "source": "Awani International",
+   "country": "US",
+   "published": "2026-12-06T02:32:07.000Z",
+   "fields": [],
+   "summary": "한국, 북한이 인정한 후 유네스코 태권도 등재 추진"
+  },
+  {
+   "id": "特朗普推动年内会见朝鲜金正恩11月apec会面可能性",
+   "title": "“特朗普，推动年内会见朝鲜金正恩…11月APEC会面可能性”",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmc2anlGdEVZV01YY1ktQWV5ZktrVWQybGlsRHVPTlY0M2xsVkZVZ1UzX3M0T0VpMzBydlRpTjE0c1d5ZlJuMWg1SU9JNzRxS2ItX2xIMDdxVGExQjhKQ2lXY1Uxd0xmSWNJdHNoVkJsSkllOHpTZEViVFNvWUFzZXpVWDBYOE9wUkNYRHA3cFpyZkJuTGlWc294Vl9SalBR?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-06T02:18:42.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "“트럼프, 연내 북 김정은 회담 추진…11월 APEC 회의 가능성”"
+  },
+  {
    "id": "北노동신문김정은방중계기로북중관계새로운전성기",
    "title": "北 노동신문 \"김정은 방중 계기로 북중 관계 새로운 전성기\"",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54UERWRllhRHhSaVZZNjhudS1HRC1PaDRzWkNWTThuUGhnY201aW83XzlXUndGNDBDb1hZT0NxbkFKWDF2X2ZZSkNXakp0MWdWcFdwTW9SeTDSAVNBVV95cUxNUUR6WGVVc3NXS1g5cnpVcHppUmtON3UwYXVFTElOaVdCRXllbjUtZXQ1b2VIMnh5Z19INlN1X09NT2dCdnpkRVNTOWl3dm14clFNaw?oc=5",
@@ -12,6 +690,16 @@
     "politics"
    ],
    "summary": "北 노동신문 \"김정은 방중 계기로 북중 관계 새로운 전성기\""
+  },
+  {
+   "id": "日菲澳加速联手阻中共区域威慑格局生变",
+   "title": "日菲澳加速联手阻中共，区域威慑格局生变",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lTGdnRHJ4LV9NX0VENHF3Rk5uLWNxN013OHJfUVhJU0dIQzV0VEtfZWZXb1Q3cXFVV1hMeU9ZN1pVQjR1cFljT2ZkRThYU004MThTcC1hUHlPRjUtelptUA?oc=5",
+   "source": "阿波罗新闻网",
+   "country": "CN",
+   "published": "2026-12-06T02:00:23.000Z",
+   "fields": [],
+   "summary": "일본, 필리핀, 호주는 중국 공산당을 저지하기 위한 공동 노력에 박차를 가하고 있으며 지역 억제 패턴도 바뀌었습니다."
   },
   {
    "id": "북한북중관계새로운전략적단계전성기맞아",
@@ -32,7 +720,8 @@
    "published": "2026-12-06T01:59:35.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "북-중 관계 심화, 그러나 미-북 정상회담은 G20 앞두고 계속 압박"
   },
   {
    "id": "exclusivewhoinvadedwhomkoreanveteransministryfixestranslationblunder",
@@ -41,7 +730,8 @@
    "source": "The Korea Herald",
    "country": "US",
    "published": "2026-12-06T01:49:16.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "[단독] 누가 누구를 침략했나요? 보훈처, 번역 오류 수정"
   },
   {
    "id": "트럼프김정은과조만간만날것내가대통령인한안전",
@@ -54,6 +744,16 @@
     "politics"
    ],
    "summary": "트럼프 “김정은과 조만간 만날 것…내가 대통령인 한 안전”"
+  },
+  {
+   "id": "wsjросіявивозилаукраїнськихдітейдотаборувпівнічнійкореїдляідеологічногоперевихов",
+   "title": "WSJ: Росія вивозила українських дітей до табору в Північній Кореї для ідеологічного перевиховання",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR215dFJuaksyMlJuY3JWMXpfZWhWYlVTOGFvdnpiRTJvWDYzTFBfODUzMkhVb2dYOHpkVmx3Ul9nNy1Zaml3N0RCZkt0TzlhSlkwOWU4eWNvTktaS3ZodzQyR2lQWUNYaWMtZG1wSUV6ZzN4OTh0d0l2S2tuZi1kV3NGT1JXbXVYV096TkxabkpRNXpyM1hiZTFNdGl2ZzZsUnRFTGFHRE40MEdZUlF1aUY4UFlIR3pDenN2cGlIRVh0clB4QmtsZkIxR293dFdTWnp2SGJLSm5GMUZpaV9F0gHfAUFVX3lxTFBHbXl0Um5qSzIyUm5jclYxel9laFZiVVM4YW92emJFMm9YNjNMUF84NTMySFVvZ1g4emRWbHdSX2c3LVlqaXc3REJmS3RPOWFKWTA5ZTh5Y29OS1pLdmh3NDJHaVBZQ1hpYy1kbXBJRXpnM3g5OHR3SXZLa25mLWRXc0ZPUldtdVhXT3pOTFpuSlE1enIzWGJlMU10aXZnNmxSdEVMYUdETjQwR1lSUXVpRjhQWUhHekN6c3ZwaUhFWHRyUHhCa2xmQjFHb3d0V1NaenZIYktKbkYxRmlpX0U?oc=5",
+   "source": "MY.UA",
+   "country": "RU",
+   "published": "2026-12-06T01:40:38.000Z",
+   "fields": [],
+   "summary": "WSJ: 러시아가 사상 재교육을 위해 우크라이나 어린이들을 북한 수용소로 데려갔다"
   },
   {
    "id": "北김정은방중계기로북중관계새전성기전략적단계",
@@ -96,7 +796,20 @@
    "source": "Eurasia Review",
    "country": "US",
    "published": "2026-12-06T01:21:59.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "김 위원장 방문, 지역적 시사점 - OpEd"
+  },
+  {
+   "id": "北朝鮮ロシア派兵ローテーション方式で戦争学習か金賢へのコメント",
+   "title": "北朝鮮、ロシア派兵「ローテーション方式」で戦争学習か(金賢)へのコメント",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbi1aQnpKWXZwZFBTUkRjV3RZSFhhVTZpdlliMGMwNkNDTjA2ODNqeE1hZ1lKa19pamVxUV8wQS1EVGpmbTJWRGZHaHRxVDBpM3U3T2JabFNjZUN1U004T3JEYVZkMVRRalFCbkxKQ1B5UHpkTWtFSUQtNklXbDBpX194d0huOTdCN3F4MzF3?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-06T01:11:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 러시아 파병 '로테이션 방식'에서 전쟁 학습인가(김현)에 대한 코멘트"
   },
   {
    "id": "靑북중비핵화실종에도미북대화기조유지안보통상공조점검",
@@ -119,7 +832,8 @@
    "published": "2026-12-06T01:07:14.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "북한 언론은 김정은의 중국 방문을 요약하여 양국 관계를 새로운 전략 무대로 격상시켰다"
   },
   {
    "id": "трампанонсировалновуювстречускимченыномвближайшеевремя",
@@ -130,7 +844,30 @@
    "published": "2026-12-06T01:06:31.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "트럼프, 가까운 시일 내 김정은과의 새로운 만남 예고"
+  },
+  {
+   "id": "economydrivesshopperstokirklandbrand",
+   "title": "Economy drives shoppers to Kirkland brand",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS2doMVctdlJ3ekEwUmF4V2lpdWhTNW94TjRsU1I2Yy16aC1hTm5TRVpkMnhvVXpxQTMxVVh2WjRBUXBsY0g1TkRjRXdDaGVWRTdNZ3VVV2dpSm1sWXRSOGswbXpFbWh3UU5vcVo5a050YWsza2h5SjVCN0VELW9hMW5KQTBrZ9IBlgFBVV95cUxQTjFSQ09MMEtuQnFpQUJwaXVocVZjRGxadnVCU0VLd0JOay00WDh5Y1Z4cG1nbXoxRTA2R2JUamJ1YzZpVnZPX21qR25MS2liaG1RTlBqTWdsam83bkJuRWppWnJDejJIS2VlYzFUbWsxMmRycTg1UUE4VHczMkh1V2RjRk1LRnR6ZDM5bzJRWWllOGlXbVE?oc=5",
+   "source": "The Korea Times",
+   "country": "US",
+   "published": "2026-12-06T01:00:03.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "경제는 쇼핑객을 Kirkland 브랜드로 유도합니다."
+  },
+  {
+   "id": "image",
+   "title": "Image",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdHFKb21qTXVwOGFtM2R4TXdXVFJsNlNMcnY4RVY1MjBqRzMzbVpZZE10bUdSUjI2bU1LdmlWdlA1aG5yUGVaUUgzbHh2T3BKcmpXWlotcGtUdFBVM3pGNGx2RFFiZlJ0VncyOFYtdEwwTk0taURZ?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-06T00:54:00.000Z",
+   "fields": [],
+   "summary": "영상"
   },
   {
    "id": "북한태권도유네스코등재한중일과건수비교",
@@ -139,7 +876,8 @@
    "source": "www.famtimes.co.kr",
    "country": "KR",
    "published": "2026-12-06T00:51:25.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북한 태권도 유네스코 등재…한·중·일과 건수 비교"
   },
   {
    "id": "北朝鮮最新写真中国が制裁違反の車両輸出現場撮った2bydやトヨタ車も平壌や咸興など大都市へ運ばれる11枚",
@@ -150,7 +888,20 @@
    "published": "2026-12-06T00:46:25.000Z",
    "fields": [
     "economy"
-   ]
+   ],
+   "summary": "<북한 최신 사진> 중국이 제재 위반의 차량 수출 현장 찍었다! (2)BYD나 도요타차도 “평양이나 함흥 등 대도시에 운반된다”(11장)"
+  },
+  {
+   "id": "limwoongsoonsdiplomaticcareermirrorssouthkoreaspoliticalshifts",
+   "title": "Lim Woong-soon's Diplomatic Career Mirrors South Korea's Political Shifts",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSE01Mlp5b1JVOG1mSDI3S1ViYnRYQmt1Vldkd08yQUt0cEp6N1hiTHZQS19FQ1VhRWYzWmNyb0ZzMEFXRV9GV1lsNTk5LVdLTEI4TzN4MHRCR1E3SW0wZ2ktNkhVbnJuNVBvcUpEYXA0dGRoSUQzanh6bFl4ZUNxTGQyUWJMYTZi?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-06T00:42:53.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "임웅순의 외교 경력은 한국의 정치적 변화를 반영한다"
   },
   {
    "id": "美国拒绝国情院长访问朝鲜监视机构",
@@ -159,7 +910,8 @@
    "source": "朝鮮日報中文版",
    "country": "CN",
    "published": "2026-12-06T00:42:25.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "미국, 국정원장 '북감시국' 방문 부인"
   },
   {
    "id": "北노동신문김정은방중계기북중관계새전성기맞아",
@@ -170,7 +922,8 @@
    "published": "2026-12-06T00:42:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "北노동신문 \"김정은 방중 계기 북중관계 새 전성기 맞아\""
   },
   {
    "id": "방중김정은2030년불가역적북핵굳히기李비핵화요구커녕美와전작권갈등",
@@ -182,7 +935,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "방중 김정은 '2030년 불가역적 북핵' 굳히기 … 李, 비핵화 요구커녕 美와 '전작권 갈등'"
   },
   {
    "id": "북한노동신문김정은방중으로북중관계새로운전략적단계로",
@@ -263,7 +1017,8 @@
    "published": "2026-12-06T00:02:17.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "노동신문 \"김정은 방중으로 북중관계 새로운 전략적 단계로\""
   },
   {
    "id": "北중앙통신창립80주년낭설범람속보도전선굳건히지켜",
@@ -330,7 +1085,8 @@
    "published": "2026-12-05T23:23:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "北 \"북·중 관계 새로운 전성기\"… 김정은 44년 만의 국빈 방중 사흘 만에 1면 사설"
   },
   {
    "id": "金正恩に息子は後継者になれない韓国情報機関",
@@ -417,6 +1173,30 @@
    "summary": "북한의 ‘실전 운용 가능한 핵탄두가 대폭 증가’… 한국 연구기관 분석(KOREA WAVE)"
   },
   {
+   "id": "習氏と金氏１２月初旬会談か中国で複数都市訪問検討",
+   "title": "習氏と金氏１２月初旬会談か 中国で、複数都市訪問検討",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41Uk5abU92ak1zYk5fZ0s2MThJdFV6Zk11dUVQVTVuQUVPUGtuVWMxdllpUm9mZG1wanJodlp3STB5c1BxZE8tU245MFpNS0UxY1hkQUZMeGg3aTZhN2gzMUNrNllpaEVrTXRURUdyc0FrdWs?oc=5",
+   "source": "山陽新聞",
+   "country": "JP",
+   "published": "2026-12-05T22:56:07.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "시진씨와 김씨 12월 초순 회담인가 중국에서, 복수 도시 방문 검토"
+  },
+  {
+   "id": "北朝鮮の実戦運用可能な核弾頭が大幅に増加韓国の研究機関が分析写真枚国際ニュース",
+   "title": "北朝鮮の「実戦運用可能な核弾頭が大幅に増加」…韓国の研究機関が分析 写真枚 国際ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jRXV3ang0Rm00WnBqa2VBRWtlTjdhNkJrV245c3dXM2xsOTJFN3dsWEZBakIyTk85U2pwWHNBNHMzaDA5aFRqZGhiTVIxOFZpWXZfWkJLWmVvLUJKT0NuUWJvUUdRcVNMRnF3Njk5WWZEaExnMVVLTnBMSlhvOVE?oc=5",
+   "source": "AFPBB News",
+   "country": "JP",
+   "published": "2026-12-05T22:54:54.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한의 “실전 운용 가능한 핵탄두가 대폭 증가”… 한국의 연구기관이 분석 사진장"
+  },
+  {
    "id": "고려항공김정은방중시임시편운행경호지원인력수송한듯",
    "title": "고려항공, 김정은 방중시 임시편 운행... 경호·지원 인력 수송한 듯",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uWEE3RTN3WUxYZUhiUmZfLU9fenlGRk1ndG4xOUVydnFyd3BqX2xmYmR0QUlGUDY3bzNIRHdrMmhKenB1VGpDWE9sN2UySmotX1dvRGZpLTR3eUd3VDNhY2pHeDJWUXJ1RVdJ?oc=5",
@@ -437,7 +1217,8 @@
    "published": "2026-12-05T22:45:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "북한, 김정은 방중 뒤 중국과 관계 격상 거듭 강조 : 국제"
   },
   {
    "id": "北노동신문김정은방중으로북중관계새로운전략적단계로",
@@ -505,7 +1286,8 @@
    "published": "2026-12-05T22:19:28.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "아침중의 「이례의 급접근」… 시험되는 이재명 정권의 「페이스 메이커 외교」(한겨레 신문)"
   },
   {
    "id": "командованиецахалупрекнуломинистраобороныизраилявпереоценкеиранскойугрозы",
@@ -514,7 +1296,8 @@
    "source": "prospect.com.ru",
    "country": "RU",
    "published": "2026-12-05T22:16:50.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "IDF 사령부는 이란의 위협을 과대평가한 이스라엘 국방장관을 비난했다."
   },
   {
    "id": "смертьпервогомужапаузавконцертахслававкндркакживетларисадолина",
@@ -579,6 +1362,18 @@
    "summary": "북한, 스마트폰으로 군함 건조비까지 걷는다 : 국제"
   },
   {
+   "id": "牛乳片手に満面の笑み金正恩氏が中国で手にした三つの成果高英起へのコメント",
+   "title": "牛乳片手に満面の笑み…金正恩氏が中国で手にした「三つの成果」(高英起)へのコメント",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUZ6Ykw0Vmhkbk5BaV9xMVVXWDRTZ3lkc043U0NFYTVSZ0pCdnlFSmtuaTJ2XzgxdC1EWXBZdk45RnNmVmpjNGhsUGJQUXM2dlRCVjUtMTJQeHVJU3p6aFVkc3VxV1FDTWZnTWNfN1gxQ1NxdnZxTGtBbFhSdjNpVU1YempxbGxTaU1mWnBR?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-05T21:43:31.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "우유 한 손에 가득한 미소… 김정은씨가 중국에서 손에 넣은 '세 가지 성과'"
+  },
+  {
    "id": "金総書記初の国賓訪中厳戒態勢の北京最新動向は",
    "title": "金総書記初の“国賓”訪中厳戒態勢の北京…最新動向は",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DWlp6WnJ3eVdSSVZnUGluM2U3eXpxckY1Wm55d2pIYWlMemJvSGNLZVJpVWg0cmMtcWNpYjZTUTh4UVk3QzR2V3lGTV9SekZ3bFllNjdWanUxcVBnLTZXWktwdHhLQjA?oc=5",
@@ -619,6 +1414,16 @@
     "security"
    ],
    "summary": "일본의 방위비 「증액」 기대 미국 방장관, 안보 문서 개정 전에"
+  },
+  {
+   "id": "フアンceo議会で厳しい追及トランプ氏の姿勢に変化も先端半導体の中国流出疑惑",
+   "title": "フアンCEO 議会で厳しい追及 トランプ氏の姿勢に変化も 先端半導体の中国流出疑惑",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaTW10QmFpSm80TV9HMWxSa2k1Zm13TXV5WXh0bk1FeXUyN0IyeFdlT0o5dmVhekRjNk5TVjBUQXJkTG1UdDQ5VEM5bnZJS3JCQ0RNZXJidWhfSTQ?oc=5",
+   "source": "ABEMA",
+   "country": "JP",
+   "published": "2026-12-05T21:32:46.000Z",
+   "fields": [],
+   "summary": "후안 CEO 의회에서 엄격한 추궁 트럼프 씨의 자세 변화도 첨단 반도체의 중국 유출 의혹"
   },
   {
    "id": "kimjongunstatevisittochina2026",
@@ -681,7 +1486,8 @@
    "source": "JTBC",
    "country": "KR",
    "published": "2026-12-05T21:10:22.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "교보문고, ‘왜곡 논란’ 김일성 회고록 판매 중단…\"법원 판단 기다리겠다\""
   },
   {
    "id": "coldwariiinasia",
@@ -954,7 +1760,8 @@
    "published": "2026-12-05T19:28:16.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "\"김정은, 3년 내 무력통일…군단장급 이상 44% 전격 교체\""
   },
   {
    "id": "northkoreasnuclearpoweredsubmarineinfinalconstructionstagesseoul",
@@ -1162,6 +1969,18 @@
    "summary": "트럼프, 김정은 북한 국무위원장과의 회담 발표"
   },
   {
+   "id": "朝鲜越过军事分界线制造地雷田",
+   "title": "朝鲜越过军事分界线制造“地雷田”",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2Z3N0tVY3p0eGtKdXJRUDNWRVRkSXZOUGRGazdhU01YMzNZSmxXMGdHVW91UG1LQXBZSEM0OUwxeEVxcUljS3V5bngxZVA1MjJWaEVMMFpTTldzWU5BRlE2M3hMUUtZQkxxRWZNVXNuckxlbjlONWUzTkE5SHVaRE4xYmszV0w0TUh6X01R?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-05T17:48:01.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 군사분계선 넘어 '지뢰밭' 조성"
+  },
+  {
    "id": "northkoreanearscompletionofitsfirst8700tonnuclearpoweredstrategicmissilesubmarin",
    "title": "North Korea nears completion of its first 8700-ton nuclear-powered strategic missile submarine",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbXRPcDVVblAtNmxrM1FITmJVbHRaVF9pZi12alJTQzU5OUpuWTBYbXNqaXlVelBiWEVna1d6QTFVWGtWZDlRZTVCRXkxcWZoZzlYZlVWWWlJYWpvMmZGNGE5ZnRxeGQ5MU12ODl2cm85U1d5NWsteG5TTUhOUmQwYi1vemZwNGs3TDFDZ1hGTDIyRFBQQnhXNWtHWTdoV19HN0duSkRCZzJDVC1PYjNMQXVqNGJaMnB3WHRFYUlvRWZuN1pSTnhhNUx0Q0psdHUyVXFqdUdlSDhEbFlhanM0?oc=5",
@@ -1306,6 +2125,16 @@
    "summary": "중국은 푸틴의 북한 미사일을 박탈할 수도 있다: 시진핑의 변화하는 입장에 대한 고든"
   },
   {
+   "id": "品非遗美食走进中国朝鲜族民俗园马来西亚代表团延吉之行有点潮中国吉林网",
+   "title": "品非遗美食、走进中国朝鲜族民俗园！马来西亚代表团延吉之行有点“潮”-中国吉林网",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VY1VPTVM3ajhvekl0NnZ0TzRKNk1hNVBuSGh4ZWVNdksxMXFDQll1clZxLWY1a0I1M3NlbmJZb0xZMGFjbU9STXRsTF9XS25pMGhlNHpWTHhtMjFYazVv?oc=5",
+   "source": "第一新闻",
+   "country": "CN",
+   "published": "2026-12-05T16:21:00.000Z",
+   "fields": [],
+   "summary": "무형문화유산의 진미를 맛보고 중국조선민속정원에 입장해보세요! 말레이시아 대표단의 연길 방문은 다소 '유행'이었다-중국 길림 인터넷"
+  },
+  {
    "id": "трампанонсировалвстречускимченыномвближайшеевремя",
    "title": "Трамп анонсировал встречу с Ким Чен Ыном в ближайшее время",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWZJNi12cnNKODFNbXBtZEVoVkQ0emxyc1o2ZGRNVUdSMWItVDRhU1RrV2wxOFpTYmE0cDNGV0NreWdTN1R6WlpvcTRLZzdEMUxsZkROTnpFSzFSR3hTTEdGR0FFNGNmWlRHNW93ZkFkZlN2MmFEVi1jQzBFbEdyVzdFQV9pdy1qdUhvQnJRQ2pFd0c5T3JqbHRPc9IBlAFBVV95cUxNLWsyYjhsc1dWY2Vvd28wYzBGNUJXNnZkVU9ULW52RjBEb21zMDQzTVZyN185bi13SjRGd0FoTmxkR1JMVVpPXzUteFFFempJYW1VMEQ3R21LeWN0NUtaRHJNYVBtRTE2NXlWMWpaRmpQWXMzQ2JNdURfMGVSZXVmbmlyY3NnRzVrNVZCWDZ1LXQ2cll5?oc=5",
@@ -1316,6 +2145,30 @@
     "politics"
    ],
    "summary": "트럼프, 조만간 김정은과 회담 예고"
+  },
+  {
+   "id": "нефтьгазинефтехимиявкитаерассказалиозначениисотрудничествасроссией",
+   "title": "Нефть, газ и нефтехимия: в Китае рассказали о значении сотрудничества с Россией",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE44ZTdqT09uOEpqREt6SEg4Si0xZ2FIcGRWMXlDNGhYSTdKY1NvZDhBZi1HWmdDcFhwRE9zWU5rbkxULWU4RXc?oc=5",
+   "source": "DEITA.RU",
+   "country": "RU",
+   "published": "2026-12-05T16:15:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "석유, 가스, 석유화학: 중국에서는 러시아와의 협력의 중요성에 대해 이야기했습니다."
+  },
+  {
+   "id": "kimjongunarrivesbyheavilyarmouredtrainforchinastatevisit",
+   "title": "Kim Jong Un arrives by heavily-armoured train for China state visit",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRkY5Mnp3SEZwcThrTkZSZml1b0ljNER3UTVpTGh5d2Z2NjhpeHppeW54WG1YLXdBdkN0S3RTbHQ4bHpJQzlQVllxV3NBQTBiVTMzNk9XLXNFbXhLcF9RSlN2UW1HWUFnYWltR3F3YTNhc3BjMVg0NC1mYUowVHV3UkNCUjRRSEJpOWY1VXdvS2I0c0wzNi1JenQ0R0lEbkZRYUlRemxCZHhvWlVuVXlTRkxFMGdCODNDdjNNTkhhaVdycEszbElVTmdR?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "country": "US",
+   "published": "2026-12-05T16:07:20.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 중무장열차 타고 중국 국빈 방문"
   },
   {
    "id": "뉴스앤포스트2026년12월5일주요뉴스오전브리핑",
@@ -1338,6 +2191,16 @@
     "politics"
    ],
    "summary": "또 “김정은 만날 것”… 트럼프의 거듭된 회담 예고 실현 가능성은?"
+  },
+  {
+   "id": "weakmag25earthquakeunconfirmed12kmwestofhwasongnorthhamgyongprovincenorthkoreaon",
+   "title": "Weak mag. 2.5 earthquake (unconfirmed) - 12 km west of Hwasong, North Hamgyong Province, North Korea, on Saturday, Dec 5, 2026, at 10:15 pm (GMT +9)",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ3U4U1d2bVpXWERrYzBaaElWaFQ5djB5LU81WUVKTVFiaWpaZFNVUDVTUjZRZGxLMEJXd3pJV0E1NURQQm5YdVJKYXFTQzdzSTVEdkRzTDR3UnQzdXBJX1EySzJ2REZPUkVoZV9sbWhmZDUweHN5OVZ1NWNmQlhlaGlQamVSdURVM0dIUzkySThvaG1lY0c1ZFRiTkFWRGtHUHJMSQ?oc=5",
+   "source": "Volcano Discovery",
+   "country": "US",
+   "published": "2026-12-05T15:09:40.000Z",
+   "fields": [],
+   "summary": "약한 탄창. 2.5 지진(미확인) - 2026년 12월 5일 토요일 오후 10시 15분(GMT +9) 북한 함경북도 화성시 서쪽 12km 지점"
   },
   {
    "id": "이만갑북한김정은해킹한해커",
