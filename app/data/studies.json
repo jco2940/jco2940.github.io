@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-06",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -151,6 +151,26 @@
    "source": "openalex",
    "added": "2026-12-03",
    "titleKo": "코로나19 이후 중국-북한 식품산업의 구조적 재구성 - 생산-소비 관계를 중심으로 분석 -"
+  },
+  {
+   "id": "doi:10.51223/kosoma.2026.11.20.4.57-77",
+   "title": "The Divergence of South and North Korean Taekwondo Governance in Modern and Contemporary Korean History",
+   "authors": [
+    "HyunSuk Yang"
+   ],
+   "date": "2026-11-30",
+   "venue": "대한무도학회지",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "education",
+    "politics"
+   ],
+   "url": "https://doi.org/10.51223/kosoma.2026.11.20.4.57-77",
+   "source": "openalex",
+   "added": "2026-12-06"
   },
   {
    "id": "doi:10.5281/zenodo.24624913",
