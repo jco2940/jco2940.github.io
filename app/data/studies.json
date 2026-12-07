@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,48 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.1142/s3082866x27500023",
+   "title": "Prospects for Renewed US-North Korean Talks in Trump's Second Term",
+   "authors": [
+    "Jiyong Zheng"
+   ],
+   "date": "2026-12-04",
+   "venue": "China and the World",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "url": "https://doi.org/10.1142/s3082866x27500023",
+   "source": "openalex",
+   "added": "2026-12-07",
+   "titleKo": "트럼프 2기 북미대화 재개 전망"
+  },
+  {
+   "id": "doi:10.1177/10783903261511550",
+   "title": "Trauma and Change During Long-Term Resettlement Among North Korean Refugee Women: A Descriptive Phenomenological Study",
+   "authors": [
+    "Sun‐Hui Kim",
+    "Bomi Kim"
+   ],
+   "date": "2026-12-04",
+   "venue": "Journal of the American Psychiatric Nurses Association",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "diaspora",
+    "health",
+    "women"
+   ],
+   "url": "https://doi.org/10.1177/10783903261511550",
+   "source": "openalex",
+   "added": "2026-12-07",
+   "titleKo": "탈북여성의 장기정착 과정에서 나타난 트라우마와 변화: 서술적 현상학적 연구"
   },
   {
    "id": "doi:10.25501/soas.1252906",
@@ -170,7 +212,8 @@
    ],
    "url": "https://doi.org/10.51223/kosoma.2026.11.20.4.57-77",
    "source": "openalex",
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "titleKo": "한국 근현대사에서 남북 태권도 거버넌스의 차이"
   },
   {
    "id": "doi:10.5281/zenodo.24624913",
