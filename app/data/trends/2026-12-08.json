@@ -2,6 +2,919 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "зеленскийназвалчислобойцовкндрякобызапрошенныхмосквой",
+   "title": "Зеленский назвал число бойцов КНДР, якобы «запрошенных» Москвой",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ0ZKMDlSZm9TNTVCY0xxN2doRWhfOU5obWdFd24zVW1LcHA2NjZ3QllSdjVZLXF2RXFXdmMtYXExcTdpbDRDRC1fRjhuanBqOS1hUXNIRU9KT2ZWOERRSmtfQ3BzWEE3cTJtdmt0ZlY2TUNzWE5fQXgzSWZmck1XZmtVbVE4dE5oZ1FRZlJnWjFSU0tXLV9RRjItUkNqVlNVcl9RVNIBqAFBVV95cUxPTzUwem5TYUJZNkhCM09MRkdCZ2M1ajRWRXcwR2NKdERqMzVpQ2dUUnNXM3M2cl9uTUcwbkdpZFh3SEZhYkFNcXktTWhCc255S3o0SV9xYUQ0cXJNSmJ6aktnVXl5ZnhVRnRJRTZPU3pxN1R4SXcxcHB3bG1fQndoam1nNjh4VkVZbTkxa3hUNGxZeFVPMk5fYlZSWENELWhvMDR5MFljaW8?oc=5",
+   "source": "EADaily",
+   "country": "RU",
+   "published": "2026-12-08T11:15:00.000Z",
+   "fields": [],
+   "summary": "젤렌스키는 모스크바가 '요청'한 것으로 알려진 북한 전투기의 수를 언급했다."
+  },
+  {
+   "id": "northkoreasnuclearweaponsareaclearandpresentdangertotheusa",
+   "title": "North Korea’s nuclear weapons are a 'clear and present danger' to the USA",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNFRRT1dBb3FvQ0FQd0ZBWjFOcnJkbkx2cUV3bmdDbHhBY29mM1JLZk1DVk1raW83SXZUTHNQRlZhR1haVHRmdDFFeU94elUtTno1Y2poN2VDc0dqWURCYkZaY3BKOEJHNVlNYUhPXzlpejRLODhka2xpVEJaVWgwUmc2RmbSAYoBQVVfeXFMT2dYc1hZUW5kd1g3T3hnMmxoZF9YTXBNY3o4LXBaWmxENXlKSHhLLXRzeXpOQlhGWmM3bURqeHJpVDE3YXpCcEdVaTFfcUFkdmZhakxqRGEycDFrQzVXM1ZmOHB0ckdQTmh1VXFYV3pOTmNtRWd6aUFpSVBqd3B5UWR2VGFOcUFjMlpB?oc=5",
+   "source": "Fox News",
+   "country": "GB",
+   "published": "2026-12-08T11:00:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북핵은 미국에 '명백하고 현존하는 위험'이다"
+  },
+  {
+   "id": "zelenskysaysrussiaplanstobringin50000morenorthkoreantroopswarnswariswidening",
+   "title": "Zelensky Says Russia Plans to Bring in 50,000 More North Korean Troops, Warns War Is Widening",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RWk1aeExSc3FVZl8tNEJJUnlXeWFKM2NZSGZubC13T2FHZVYwbzV4VS1PTmdybDBsMlJKa0NaTVZkT0ZWNmkwSE1Qdw?oc=5",
+   "source": "Kyiv Post",
+   "country": "GB",
+   "published": "2026-12-08T10:58:18.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 북한군 5만명을 추가 투입할 계획이라며 전쟁이 확대되고 있다고 경고했다."
+  },
+  {
+   "id": "севернаякореяначаласобиратьдонатынастроительствовоенногокорабля",
+   "title": "Северная Корея начала собирать донаты на строительство военного корабля",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcnd4cTNwOEpINHN6bC1YQUxGSzVwZjFpRDJZUGdTYXF1X242YmYwUThHSEh0U0hLb0dKRWZGeTk5SWs5TlBiWmpPbVlqUEVHc1BYZHkyTmhqM2lyU1BTYWpzVTdaOEZOTVF3bWdsV0VkRzRaekdMbkdLOFptTFVUMXFEV3hCcEJUS3VPTU5ocThsWHFSNm1GVFJLRXpRZ0dvSWpRdTBrbHBsUEFzbHRhU09UMXhsb3dKclFXT1ZSbw?oc=5",
+   "source": "Русская служба The Moscow Times",
+   "country": "RU",
+   "published": "2026-12-08T10:42:41.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 군함 건조 자금 모금 시작"
+  },
+  {
+   "id": "zelenskyyclaimsrussiaplanstodeploy50000additionalnorthkoreantroops",
+   "title": "Zelenskyy claims Russia plans to deploy 50,000 additional North Korean troops",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSFkySjdqMU8zLWdxaXl4ZkdnbUhVNDBBQWpta3FFcHlNWDhCMUtGLWFVci1uUEtEalZ0OG5wXzNMSkJGcDlLa0cwYUZHYXRYc0JBRkptWHFhd2JHN2M3Z0NIRmp6dXoydGxFTVRqY1hkcnlHckhVRzZrOVVra3NrNUFKYS1ZWDYxeDJqbWV1eWRwNmtwdV9MTVFUVVVxanZudklPTUVpTjRTT2FVSlFLSU4waEN2QjZZWHhlbGdUR2E?oc=5",
+   "source": "Anadolu Ajansı",
+   "country": "GB",
+   "published": "2026-12-08T10:31:56.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키 \"러시아, 북한군 5만명 추가 배치 계획\""
+  },
+  {
+   "id": "москвахочетпривлечьеще50тысячвоенныхизкндр",
+   "title": "Москва хочет привлечь еще 50 тысяч военных из КНДР",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzBrVWZxcTZLaFBsME5iS0w1djFjOXowWFk1elZ6Q01mWmdULUFFUWRkcDJXRnowNExqRVBjNDYwSGZhN201Vk5BTnF5MFZGS09jMzh6Wmx6V3NFUUlzYU9JaVVZektISzV6UDJJMmRubk4tUWlmanR1S0o5TkRWWFJaVm9Hd0NNYS1qaU1B?oc=5",
+   "source": "Бакинский рабочий",
+   "country": "RU",
+   "published": "2026-12-08T10:26:21.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "모스크바는 북한으로부터 추가로 5만명의 병력을 유치하기를 원한다."
+  },
+  {
+   "id": "россияпланируетпривлечьеще50тысячвоенныхкндрзаявилзеленский",
+   "title": "Россия планирует привлечь еще 50 тысяч военных КНДР, заявил Зеленский",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5WHh1Q085SUs1dHJSZjFNZTRGamVxWkJHVXN1ZkVfNzRfdGlUanVrWWVtR1NtTHVhdHpKSm9UUl9TUXYxUFVoaWVBWVJ4cnBXeGtBT2lQdG1ueEM0RE5HWFF0cEYwTGU5NlpPSEZzQ21LZTZTRnc?oc=5",
+   "source": "tribune.com.ua",
+   "country": "RU",
+   "published": "2026-12-08T10:24:51.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키 \"러시아, 북한군 5만명 추가 유치 계획\""
+  },
+  {
+   "id": "zelenskyyclaimsrussiaplanstodeploy50000morenorthkoreantroops",
+   "title": "Zelenskyy claims Russia plans to deploy 50,000 more North Korean troops",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlRFUjA3bDhoNDdNcTBrX2o4TVdyaTBScGpOYVdmX0NqYnBFSzlTSnpPeERNSWdhWXhlZWk0X21qcl93bWNxM0hPUUJBNzVBUEdZQnhiaUpZZXlxV0ItaHpqMXVSYkFmOXVEY2prX1FUZUNZQkVrVmlmRm5wTXdqNDBQR3A4OWF5eEIySVF3UXo2V1BJUzE0?oc=5",
+   "source": "Latest news from Azerbaijan",
+   "country": "GB",
+   "published": "2026-12-08T09:58:52.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키 \"러시아, 북한군 5만명 추가 배치 계획\""
+  },
+  {
+   "id": "зеленскийзаявилчтороссияхочетпривлечь50000военныхизсевернойкореи",
+   "title": "Зеленский заявил, что Россия хочет привлечь 50 000 военных из Северной Кореи",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjR5ZVQ3b0dZLURtWVBFUXI4U21ybUROSUFpdTZTNzNSWi1kQ3dzOFZSeS1yX3hNbFJFTmpzdWNxaWhTb1FkUVZ3bXFEemJlT18wRVZOQVNxandNakk0U2QyNUFTUElkS2ptZTRPcmwxWXRRTUtGdFJ5WHV5bjByTkJZd21ybkE0a0FNOENBZkc4N2w1a1hrMEZZa3lRX1Vnem02aWctbXN3TWZHOXBXWmZ1cmt4Qjd5S0cxMkJodXVLei00aXNR?oc=5",
+   "source": "Русская служба The Moscow Times",
+   "country": "RU",
+   "published": "2026-12-08T09:56:31.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 북한에서 5만명의 병력을 끌어들이길 원한다고 말했다."
+  },
+  {
+   "id": "russiaplanstorecruitanother50000soldiersfromnorthkoreaforthewaraccordingtozelens",
+   "title": "Russia plans to recruit another 50,000 soldiers from North Korea for the war, according to Zelenskyy",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc2R4bmZmN3B5TXUxbTh3Z0VJalBhZVZBSHB1LU0tYkt1Zkg2bWpJcmc0b01zWEZaRTlpcDBrNlB1SENOMkhvVWFnS2NyZEVNcndOREZNNDF6cFUwR20xSVpqY040YTdnY1labUlwUENIVS1rbko0VlhiSXpNd3NFN01ib0pFX0ZEZTA2VVc4ZWFNSFMxMFhIVzMwdl8zMVV3U3hOZllFdFpRQ19t?oc=5",
+   "source": "UA.NEWS",
+   "country": "GB",
+   "published": "2026-12-08T09:52:56.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키에 따르면 러시아는 전쟁을 위해 북한에서 추가로 5만명의 군인을 모집할 계획이다."
+  },
+  {
+   "id": "россияпланируетпривлечьеще50тысячвоенныхизкндрзеленскийрассказалоподготовкеновог",
+   "title": "Россия планирует привлечь еще 50 тысяч военных из КНДР: Зеленский рассказал о подготовке нового контингента",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcjRwMjJEcmZEUmpXUml2WC12cGlFSWJDOS1TUXQwVTU4VF9NbENrd0dDYzBsVmg5TmxVMktCeTBTSDRiWG1rbFo1SURiUXlxcVJqOC05SWs5ZUpRYUNMRy1mTU9BTGVTOGcybVU3QlpINzJaYTZJaEM0NzJrRktqMzNydHBjVUN1ZzItMVMxRDR4Q3c1WVdBYzZxa0llR2o1UXJ2SXA5V3Z0LWpnakxSYnVuSmsxUi1IN18wS1BSeUdUV3ZuOGI2LThMX1FrdHR5QmpNZ2FRRmbSAeABQVVfeXFMTnRxeFc4b3QtSnlwQzZaOThmbVZ6eFBlZVR4ZGpOSG01YXY4MWFCYkZRbUNBRkRhMlNYam1BbDNDQ3Q2S3llekpLQjl5NXowOVlBMmR6WnJpU21nMGdpSG4zWTFMSXlLLU45WWRYY1R3aThyU0k2NGN5ZTl3RDlsaHpxblBXWVlidGFuOFhiTHZfV1VmOXRiNnlJTWJTOU9ZcXc3Snl5eE5rUXFES3lpNXdlak9TaWFTc09tQUNHZ2NEbUtkQmFVQzRWNDQ1TWg4OEExLVpoZzJFVHFKVklFUXU?oc=5",
+   "source": "Парламент.UA",
+   "country": "RU",
+   "published": "2026-12-08T09:43:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아는 북한에서 추가로 5만명의 군대를 유치할 계획이다: 젤렌스키는 새로운 파견대 준비에 대해 말했다"
+  },
+  {
+   "id": "朝鲜海关禁止出口无商标散装货为了国家形象",
+   "title": "朝鲜海关禁止出口无商标散装货，为了国家形象？",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOOUdpYkJaUzhuQnhIV3Z5S2pnVDJVeG9Wd0hydENRT2xCbDl1SlhwTUZTb3VORkZOdV9qc2NVS0M2SVZWQzBvcUVOb05NOV8tc3dnSUlxeEpobWROeWhuM1lmNW5NcVI5RXFYWDJtUUhvcWNWZVZwMzI0NEhYU0lhbjU5VFBxZlFMeHYzVnhVSF9xLVNaSjdFQ2FmUUFvV2p2clNtXzBndEVpTTN3XzY1VVBteHE3a2NtYVctdHhpbmY0RzBRdzg5LXkxRThNWWdEYVJsa3NUT25ZSXVtNy1vNDlDNWQ1enkzcmZadl93azRPVTFVT3ZDQjdjRDBsUk5aekoyRkUySklSbDh1dlZrMXNXYXd4SW9WbW1TbVZjbEJGNmhCVzduRzBzZ0NMdjV5d3JuOVdyVExmcllXdmVsbGlmeUk3OW04T0s4cXdrVW8?oc=5",
+   "source": "데일리NK",
+   "country": "CN",
+   "published": "2026-12-08T09:41:40.000Z",
+   "fields": [],
+   "summary": "북한 관세청, 국가 이미지를 위해 무상징품 대량 수출 금지?"
+  },
+  {
+   "id": "россияпланируетпривлечьквойнеещё50тысячвоеннослужащихизкндрзеленский",
+   "title": "Россия планирует привлечь к войне ещё 50 тысяч военнослужащих из КНДР, — Зеленский",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2pSazlmbG9zZWdqMmRhX1Bydm5wRHAtbEpqSFFoYjBHVjlpaHRfUTFWRUMxSzNDR2h0bElQRm5kZ0p2ZXV2YVlVSS1ILWFTOUpMb3FyTEt2R0cweDF4NHg2N3JVTUNFMktzQTRNUkdKUlZhbGlGYm5TUjd0QlRyX1BVUmxIWjMyTUJhaEo1VVFZbkxhUzNyUWdETmFSTU1BT1BqSWZOT0FCOWp2?oc=5",
+   "source": "UA.NEWS",
+   "country": "RU",
+   "published": "2026-12-08T09:40:42.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아는 전쟁에 북한군 5만명을 추가로 투입할 계획이다 - 젤렌스키"
+  },
+  {
+   "id": "севернаякореясобираетпожертвованияугражданнастроительствовоенныхкораблей",
+   "title": "Северная Корея собирает пожертвования у граждан на строительство военных кораблей",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUFJU20wamx4bXM4STc4RjJFWFdybXd1U0Z5azhoN1FOZldLN0FjUFZVc3hBS29EQmFJay1jVXJwZ1NuZG5mSTRPTFptOTlURmJjX05vNkM2TjhOWTFyQ3NmcmVlbVRsOEpHQ1oxYkJIVW51alpFVHczQmRDUUJSMk4tUjNhTVFzOV9WSUdwNU5Scl9fZkZMbXMyZDVtQVd2R3FJcWdSQlktOTJLcE1PMXlwbTM1dw?oc=5",
+   "source": "Daryo",
+   "country": "RU",
+   "published": "2026-12-08T09:40:30.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 군함 건조를 위해 시민들로부터 성금을 모으고 있다."
+  },
+  {
+   "id": "зеленскийроссияпланируетпривлечь50тысячсеверокорейскихвоенных",
+   "title": "Зеленский: Россия планирует привлечь 50 тысяч северокорейских военных",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQS13VUpTcmNjUmtINnZ6TE5kX1N3RGh5WVRtNWxZWXMyemJIc2o1d19KQk5VX0RGOEFVSk1oc29tM1NjTWROVzhRX2xQdU5jRTNhQ2N6UUcyVG04aEJqT2E2cl9mYXVFdzUyakFIZGNHdF9oY0l1d2FiSzRva0tnSjQ5NjlMTFJrUk81S3ZHcGNnT2ZLU3RDRDBuRl9mcThvdzRwWlhubjkwa2tGUzQtSUZxRQ?oc=5",
+   "source": "112.ua",
+   "country": "RU",
+   "published": "2026-12-08T09:36:38.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키 \"러시아, 북한군 5만명 유치 계획\""
+  },
+  {
+   "id": "путинпланируетпривлечьквойневукраинееще50тысячвоенныхкндрзеленский",
+   "title": "Путин планирует привлечь к войне в Украине еще 50 тысяч военных КНДР - Зеленский",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYmt4aW9ic1NQSkF6N0pmLTZmUUpGaUFmYWJxblhrelpjR1l5bWhTVkp5ZU1fQ0JNUzFELTlmem9KZUE0SUVMMjZXbjktdTFuS3RCWWVfTVhYdDlhSzZvbzJrYmpyNlc4YWxWWkpaRk54LVNvdkduMjBnWE03eUgzV292eFJwV0lMZEtuOWx3RjlJaXhRU01zNS1WOUp4ck03TVdOWFMyYWZocEE2UnRr?oc=5",
+   "source": "informator.ua",
+   "country": "RU",
+   "published": "2026-12-08T09:35:03.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "푸틴 대통령, 우크라이나 전쟁에 북한군 5만 명 추가 투입 계획 - Zelensky"
+  },
+  {
+   "id": "зеленскийрассказалсколькоещевоенныхкндрхочетпривлечьроссия",
+   "title": "Зеленский рассказал, сколько еще военных КНДР хочет привлечь Россия",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc25maHdmZ2R6NEQ4OWVKUzRoNFpKWG80QnpmMmRpLUxFeVpjYk96R3E0Tk9XQXl3OThVTjVzOFNmUjB4RTEycmdiQ2F5U2dHUXEydDdoMUxDNGd1d0ttdFNTNkd0MWdPOTZDVVZsY0xYTy1ydmVVZkRmUEQwSy1PYzBpZnZ6QVJ3MDZ2OTVORHFsdHBHLW5MelU4cDFlbUJHUkpKUlZhUXhMTlBaSlExR3pvd19ZWTExbzRHMERIdmhHd3pWSVlGQ3B4dWbSAdABQVVfeXFMTWJpRWtPeUt6R3RUYXdINWk1dk8zMlg4T1Q4TmFqVTFEbU5RRS1najI4empxXzhVc19kZlhnMVFYVW9PSmNKOGgzS2RLUzJhYjR0YUhPc1p5N05QR2J6RHlXSm1YLWFJTlRkYkY4LUM5Q3VoazZ4Ny01YnFVN2xvNWxucUMtTk9ma0RVTVNSVWVfNFFWNUVjbVlyQno2N1l5ejF0S3Z5UFlTR1N4ekprX18zVXE3QWxvWWIyMko4TWZiQUxNSnVmNzlCQTFqVXZkeg?oc=5",
+   "source": "OBOZ.UA",
+   "country": "RU",
+   "published": "2026-12-08T09:35:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 얼마나 많은 북한군을 유치하고 싶어하는지 말했다."
+  },
+  {
+   "id": "russiaplanstodeploy50000morenorthkoreantroopszelenskyy",
+   "title": "Russia plans to deploy 50,000 more North Korean troops — Zelenskyy",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObzlibktWSlQ1Y1FlQnd4UVZZdmVmdWNFdGo0NXZLVFZ5bnVOTTdtWm1BZDZWMjRuTXJFOHRNMTR2ZEZGU2lBbDZXNHhYak5IN0NuTnltOUtZczg0dVZsZXhvdEFMV2FaeGtCNHNKYUZ2SDg0akcxUmlUMkJLOWY2dW51a3pTTWlGT2dKRGxDcndvYy10dTVRS2lsci04bWlNaU5KeHlreExSNGlpWHpJNDV4WlR0dEpCYXgwVDN0cl9MS2ZYR25taF9n0gHGAUFVX3lxTE5PYkNDMUgxUXYyM0lqZm9ndDAyd2RDSE9yVGUxU1RSWGJQMmtLZm1qZFk1dkZLRnVXclBpaHRrMUtPU0dPblNiVzZsYTYyMEhpNGJOZDhVZ3FiWHQyeEd0cG0xUGphVEVtOGwtYmZiWkRFeUctRWJOQ0Y4bEVyY0hDT2N1cFdiOG5vSHFVQ3BITjJWckRNMVMxUFozN3YwOGlYTWtsRmZ1cHR1Qmx5T0V6YU96Z3VIa2NHc0xGN01fNHYwVVotdw?oc=5",
+   "source": "The New Voice of Ukraine",
+   "country": "GB",
+   "published": "2026-12-08T09:34:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아, 북한군 5만명 추가 배치 계획 - 젤렌스키"
+  },
+  {
+   "id": "жителямкндрпредложилисделатьпожертвованиянануждыминобороны",
+   "title": "Жителям КНДР предложили сделать пожертвования на нужды Минобороны",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUd3TWxQeWRRNlR6b2NVQjZSMm1oN056SnBCdjRGSDQ2RUZXVTdFU0V3QWNXaFpPeGgxTEdhU1Z4aE02TzBVeHhUVzlKd0FjX3NTcHhGcHFyNS10cHdHeEJOVS1SMzlQTmJlemdFQWFMQTItNTNzUTg2SGd1Z1BsbXBSRXUtM3RVSkEwZVpfWjZfR2hiR3c2TkRTcER2dw?oc=5",
+   "source": "Vesti.az",
+   "country": "RU",
+   "published": "2026-12-08T09:34:00.000Z",
+   "fields": [],
+   "summary": "조선민주주의인민공화국 주민들이 국방부의 요구에 맞춰 기부하도록 초청받았다"
+  },
+  {
+   "id": "zelenskyysaidthattherearenolongeranyredlinesamidrussiaswaragainstukraine",
+   "title": "Zelenskyy said that there are no longer any red lines amid Russia’s war against Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9qQzd5VnFMNXFyUENleVYxNm8zRjdOdHEwdkR1Sk9FMk9SbWFLVXYxX09EWW9GMkhTdXQ4STJIdTI2ZDB6SG5tYXdHQ1g4VGRvdUl0enI5QTZZVjVNZ3NzU2VBTmtMN0hVSVh4cTMxeml3TjExMEFsOUJ3aVVUakh3dVc3aVZDU012Ry1JM2dBWVROWWxxWHVxZWdYc3VxeDlSZmlEaEFQSDBER2fSAawBQVVfeXFMTXNxVURybGVuMm9xNEJxMmFNVmctMzE0QXpSd1RrM2QxRDR4RE5VV2Y1ZHpJb2MzMXpPODFRWVdBWEV4aGZKaTdzNjF4aGs5b2F5VFdNTmxXaWs0ODlYM0JrejZtWVY5cHpERVQ5TEZZN2xYMWcwLUE1MHE2cXZPOEI2XzE2TldNaklhaUV1QlU1c0ZMSENCMHlxY0RqeEdBS09lU1A0eG96cS1iUw?oc=5",
+   "source": "Українські Національні Новини (УНН)",
+   "country": "GB",
+   "published": "2026-12-08T09:31:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 우크라이나와 전쟁을 벌이는 동안 더 이상 한계선은 없다고 말했다."
+  },
+  {
+   "id": "зеленскийзаявилчтокрасныхлинийнафоневойнырфпротивукраиныуженет",
+   "title": "Зеленский заявил, что красных линий на фоне войны рф против Украины уже нет",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVENHTjZMaHQ3bF9FckNFS0JXWDAxT180Z0JSVjlJNHU2TnM0Q3k4N0tDbzc1NFg4MGN3ZWdCbFlHNXIyR3RjeC00M2pXNXFDVkpYVE82MFppWXhPNTRPLWJITTRfUFR3YTJSLXRKcDBPLXRmRDM2T2JTS05nbnl0U0Y2b2JmazFzMGJVQV9XYWx2UW1HaXQ3Z1RSWjQ4YWpfcE9Z0gGiAUFVX3lxTE9NeXNTWW1tc3ZGNkFoVnVNU09yVXN5a19RVl9GeVR6ekpsM3ZlWFVRdjZGRmNYN2JNOS1rM3J1Y1N3VmpKZmF1UUZYRW5wV2daTTlYZ1Via25naUFvekdBOHVJclVGWm1pQWlUMGFCYV9oczZHVUdmSDd4YVRMbFk4X0JVRWt0blVEUHhNY3AyQ251MlkxVXdIVXZlYnJWWFJWUQ?oc=5",
+   "source": "Українські Національні Новини (УНН)",
+   "country": "RU",
+   "published": "2026-12-08T09:31:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아의 우크라이나 전쟁을 배경으로 더 이상 한계선은 없다고 말했다."
+  },
+  {
+   "id": "chinaandnorthkoreabackinfantinoforfourthtermasfifapresident",
+   "title": "China and North Korea back Infantino for fourth term as FIFA president",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTFhrckcxRDh6bmp1cXJGMVIwLUdtU1BpMnRyYWFhaXpnSXE3Qk9GT3p1TTZ1TjY2WC1GOGhULWU2Zm05TUx0cllxLW1obUY2Nk05WE9UTk9uWUlQTzJIam12ZmxNSnBaaUVpVW5OWWdJNmF0Qi11cUptMnZIYzd2V0xWRFY5UGxvam9QSVpIR2NsLTZxU3lCZE1wNA?oc=5",
+   "source": "China Labour Bulletin",
+   "country": "GB",
+   "published": "2026-12-08T09:29:11.000Z",
+   "fields": [],
+   "summary": "중국과 북한, 인판티노 FIFA 회장 4선 지지"
+  },
+  {
+   "id": "рфпланируетпривлечьеще50тыссеверокорейскихвоенныхзеленский",
+   "title": "РФ планирует привлечь еще 50 тыс. северокорейских военных — Зеленский",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa3NrZWs0NGdRRklEZldWeTNpZkItcTBIbzh5MFJ4czFrN2pUOXJudFJUa2V0ZU5hTFplNWFqWEhPcS1NQVZRS0ZxUHk5LWRuUE9mVzhvNmw3QjRxMDN3XzlBNFhaaE1ScHBlSU5hRGF2enRWUGU5ZVZ1VTZscERSYmF5VlJ5NjFpQWpFMFlWTUJCeG9Gb2VQUE9RbkVUaFg4TTNIX1Z5bGV0RmYwdERwVXpJY9IBuAFBVV95cUxQVHVNOGJkVzZTb1BXRlZaZlVvdm9LNlhDeU1ESmU0VnA5RHA4MlZPcFVqRFU1UHIzYUJPMGp0djBUOVJwNElWcTczWGcyNXRzNU5TQVVLTXAxQ0h4blY4bDdvMmhQT0syRGdpZTE2NDR2QmJId1B6M3VFOFFHeExnWkVmR012ekNsTTdIR1NMcktKNDdWdy1rbFNkdEhnakxSNUl6M0hKaU9ZQ0pzclluZlVCSzNZd2ds?oc=5",
+   "source": "Факти ICTV",
+   "country": "RU",
+   "published": "2026-12-08T09:29:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아, 북한군 5만명 추가 유치 계획 - 젤렌스키"
+  },
+  {
+   "id": "зеленскийзаявилорасширениироссиейвойнынаевропу",
+   "title": "Зеленский заявил о расширении россией войны на Европу",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZFRKbVZtcUFRYzcxZlZJRnBXemJuZnlJY0U4Wm1vQURubnRRVGJpSVR5ZVE4cGt0TXVITXF1UlV1Q2VNLXpsano2YkVMTkpfYVZWYzRodHQtaVJlaGFVZU9pQ1hyRzZCQ0Y4TGhya20tcnJ0bGFXaU16eTNpVHBrQk5jYlFOQXkxYjZkUkR0aUFidVZjaVdOUkNER2k?oc=5",
+   "source": "5.ua",
+   "country": "RU",
+   "published": "2026-12-08T09:26:22.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "Zelensky는 러시아가 유럽으로 전쟁을 확대한다고 발표했습니다."
+  },
+  {
+   "id": "southkoreatryingtolearnifkimjongunhasason",
+   "title": "South Korea trying to learn if Kim Jong Un has a son",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xVWtIMzBma18wVjNBS0lGRWppS1NkRlVBTWdNYVFEMXNWNHN4VGZheEw1bDR1MC0wc0NVMnY1MDA4czRQMVE3RlA0akRibjJlMF9RN2xhT0FvTzk0MGc?oc=5",
+   "source": "朝日新聞",
+   "country": "GB",
+   "published": "2026-12-08T09:24:49.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "한국은 김정은에게 아들이 있는지 알아보려고 노력 중"
+  },
+  {
+   "id": "北京では国賓トランプ氏は再会を望む北朝鮮金正恩総書記はなぜ米中が無視できない存在になったのか",
+   "title": "北京では国賓、トランプ氏は再会を望む―北朝鮮・金正恩総書記はなぜ米中が無視できない存在になったのか",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGV1cTlzTnRQRTBTTTJvYnpzQTU5UURQZEhmZGZ3cUpSYzhxSWNpd1RmZHJkMHhnMjVKUXhiU3U3YmhXeGpjWGkwVTVVR2RiNGJWTU5pandqdXpqTkt1YzgxTjRfN2xjalJGTmotWHZWa1NFQzRVaTIzT29ZWVNFcmI2aUc1SkMw?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-08T09:22:58.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "베이징에서는 국빈, 트럼프 씨는 재회를 바란다 - 북한·김정은 총서기는 왜 미중이 무시할 수 없는 존재가 된 것인가"
+  },
+  {
+   "id": "习近平接见朝鲜朴泰成铭记中国志愿军的功绩峰会1个月后举行高级别会晤",
+   "title": "习近平接见朝鲜朴泰成：“铭记中国志愿军的功绩”…峰会1个月后举行高级别会晤",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOE9FSXZxRENmSTdBcm1zQmdGLTdCazF6Mk96amtvT1p6elBZWEU4SDFmb0lucF9hOF9LdEdMTWFFczU1ZkZjeGQwb1lWazV6SkpDNGRuQnJFODNMTU1UTlBIekcxOUktbVlYa1IyWU1QNlplRU5jaFgyWGY0bXBBS1h1ejBFYWtJSnB3clg3VkpYdHVSTHcxR2U2OFJiSVNq?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-08T09:20:44.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "시진핑, 북 박태성 만나 \"중국지원군 성과 기억\"…정상회담 한 달 뒤 고위급 회담 개최"
+  },
+  {
+   "id": "zelenskyysaysrussiaplanstodeployanother50000northkoreantroops",
+   "title": "Zelenskyy says Russia plans to deploy another 50,000 North Korean troops",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2N1bXBLOWVyNU91ZTVJbFhScmVoN3JaeUJ0T0xFMVRsdm5sNzdTcFQxY01LaWdHZ3pfcVZ3Yk1ud2hzMWU5QlNQWXRoR0IzR01oZlZzNjhWT0FjbFNaRnlMSDJZbVlWeG13UC0xMklUQTh6RmtuTjVoUFVtWk1ZT1BMUmFsNVRHUkN5ZWwxZDgtaXIxSU1vQg?oc=5",
+   "source": "RBC-Ukraine",
+   "country": "GB",
+   "published": "2026-12-08T09:20:03.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키 \"러시아, 북한군 5만명 추가 배치 계획\""
+  },
+  {
+   "id": "chinanorthkoreabackinfantinoforreelectionasfifaboss",
+   "title": "China, North Korea Back Infantino for Re-Election as FIFA Boss",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RTklTQ01RaHRyeWlmTjF1eGxMVUVqVlpjdWR3MzBCTzgzbGR0ZHVzbnJNMkpCMmRhMHV4SHNHaVltbVBRYmFSZ05vSlVXZzZCczYw?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "country": "GB",
+   "published": "2026-12-08T09:16:31.000Z",
+   "fields": [],
+   "summary": "중국과 북한, FIFA 회장 재선에 인판티노 복귀"
+  },
+  {
+   "id": "зеленскийроссияпланируетпривлечьеще50тысячвоенныхкндр",
+   "title": "Зеленский: Россия планирует привлечь еще 50 тысяч военных КНДР",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMzgyVTkta2Uxd0VnRDk4dFVwMmFveEFVU1FHc25mNG9RTm1TSkl5eWNrNHFUTXZLNU41Z202UlZ3ZTNrdGdhRVNNRGkxcnpXUmx1aTRHYTJLQTNhaC1BWm8ybVR4Vy1zZzk0T0hOdnotUU1oZkFlX0dodlU3S1NmMDZRS05Pb1FNWUQ4SmRwSWxsZVBDTWFBYTYxb2JxdFlUMDBtWEx2QVItRmFjcnFVZTF0YXZZOXA0eUNiS2RsTjZlN1FmNDQtZDIxVUo3T25uRl82TzhZcmRPUHpFZHE5V2l4RjVSbVJ2MFE?oc=5",
+   "source": "Коментарі",
+   "country": "RU",
+   "published": "2026-12-08T09:16:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키 \"러시아, 북한군 5만명 추가 유치 계획\""
+  },
+  {
+   "id": "seoulsforeignministernomineevoicessupportforunsanctionsonnorthkorea",
+   "title": "Seoul’s foreign minister nominee voices support for UN sanctions on North Korea",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeUJQQ211dE8yNlVzTGk1aU91RVdkdnc2QVFwWS1wX0lyYnY3UHcyUlVSM3N2emZKVURSeXQ5MDFzemtSVFQ4bVM4SGhxZkIzOUpCTXMyQ2JUYzZlb0cxTldIcnlERUdzbTd6MjRGbEJOaTliWHJBNjQ0UEV0VTcxY1hRVUVhTnNiQ3FHUkNtaUdTa1NGRzhqay1JQkhsdWJPSk1qbWdrZEVUWGcxbHRJ?oc=5",
+   "source": "NK News",
+   "country": "GB",
+   "published": "2026-12-08T09:15:17.000Z",
+   "fields": [
+    "politics",
+    "economy"
+   ],
+   "summary": "외교부 장관 후보자, 유엔 대북제재 지지 표명"
+  },
+  {
+   "id": "北朝鮮軍艦の建造資金調達を模索国民にモバイルアプリを通じた寄付を呼びかけ",
+   "title": "北朝鮮、軍艦の建造資金調達を模索　国民にモバイルアプリを通じた寄付を呼びかけ",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IcVdIOThyeVBzejR1azcwcTFjdTFGUnNNSlVIelBuWWVyV0tvVE1RWkZfd0pTanpvbFh0UkcxakNlcE5RV2NLdUxUalBmZ2xpbGstZll5OFFTMllxLWFFX9IBZkFVX3lxTE5Rc251UUtFdzJlSV9wQk1jRllOZi1TNGZnRGQwd3AwYjE5UG9RZEowM1VnUVBEU09uSTNnd0dTTHZsYWFhNmF2Tlg2M0lqeUc2VmU3YU1VVWV5eFU5TFJSbXVVNmRUQQ?oc=5",
+   "source": "BBC",
+   "country": "JP",
+   "published": "2026-12-08T09:11:56.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 군함의 건조 자금 조달을 모색 국민에게 모바일 앱을 통한 기부를 호소"
+  },
+  {
+   "id": "россиянепланируютпривлечьеще50тыссеверокорейскихвоенныхзеленский",
+   "title": "Россияне планируют привлечь еще 50 тыс. северокорейских военных – Зеленский",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdFZYbUMwMlNyeWhocjhvazE5SFJnbHNzQlJmSWxtNm80eXgwemhWaUJWOERKdGM1QnpVTFp2STBmYVA5dTZ1d0ZkYU9PWWRHVWprTEFIZHdtNElBWjNLd2FiS0o2RWg4aEFNMm5pQm1NZHRJZDFmUXpLUHl4M0RIaGR4Wjl2bzl4QTlyNjNwR2dPdlQ1WV9wMUhLckhXSndwMWtCRUJ0NnQ3Wm1wb2hiTlFnMF9WU1IwRXZncXN3Z3lPZXgwWVJBWmttSkw2UEp5cnE1V9IB1AFBVV95cUxNdFZYbUMwMlNyeWhocjhvazE5SFJnbHNzQlJmSWxtNm80eXgwemhWaUJWOERKdGM1QnpVTFp2STBmYVA5dTZ1d0ZkYU9PWWRHVWprTEFIZHdtNElBWjNLd2FiS0o2RWg4aEFNMm5pQm1NZHRJZDFmUXpLUHl4M0RIaGR4Wjl2bzl4QTlyNjNwR2dPdlQ1WV9wMUhLckhXSndwMWtCRUJ0NnQ3Wm1wb2hiTlFnMF9WU1IwRXZncXN3Z3lPZXgwWVJBWmttSkw2UEp5cnE1Vw?oc=5",
+   "source": "Гордон",
+   "country": "RU",
+   "published": "2026-12-08T09:11:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아, 북한군 5만명 추가 유치 계획 - 젤렌스키"
+  },
+  {
+   "id": "красныхлинийуженетзеленскийзаявилорасширениивойнызапределыукраины",
+   "title": "«Красных линий уже нет»: Зеленский заявил о расширении войны за пределы Украины",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVVE3UDdweE91dDNfeU9lUTVPcXRONnd4SlFHYlFkVXJMRFRUWWRjYU1NbzdKdFFscEpWbjgxMTBoSlMwMWoyVnVnR1NVcDhhTFR0MTkyaE1kdVRGWFdtMFN0YkY5Z3FDSTlIdy1fd0ZyUEprTVhiLTFhZUNoTEZKMUh1ZWRfSmE3T0NrX19aRVNlWk02czR6ZkRzM1dJRENqZVkxcnd3dlhDWVBy0gGyAUFVX3lxTE1sVkVhZ0pFQjZLd3FqdFFzY3F0NWFTWDRiS1JaRVByNE1zcUxyRXctVUhtTnF3R0E0X1VQckIwTVFqZ1dWb1c0NkN2eWg4bV9QTVcybDBjenJoYkJ2RXpzVkwydEVDMEVOdHVWOWM0RjZrWDU5dHdJU29sM3k4UTU1QmJzaVFzR1N4XzBOM21Tc3BzMUdnMEluSlhQZncxWFV1dm9xN05zY1JhQTZBX0E0b0E?oc=5",
+   "source": "Главред",
+   "country": "RU",
+   "published": "2026-12-08T09:11:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "\"더 이상 빨간 선은 없습니다\": Zelensky는 우크라이나를 넘어 전쟁 확장을 발표했습니다."
+  },
+  {
+   "id": "northkoreaturnstosmartphonedonationapptocrowdfundwarships",
+   "title": "North Korea turns to smartphone donation app to crowdfund warships",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHBSZm5wWFlhSzMyaDVqdmlhVEltc0pZUkhWSEYwa2k1YlpGbTRsVDBoSEhSSDFSaWp6T0M2Yk5QNVFoUk1ueE0talJtNVRxeVZUUGZ0QWFNTTdDd3ZqeUR1Q1lpbjE3NS1RYmxZT2h0LWRkaXhTRDVtX3AtUzItc0h1bHdQb3lyQzZKQWYzRXktV19ScFVqNDBydnRzd1U?oc=5",
+   "source": "NK News",
+   "country": "GB",
+   "published": "2026-12-08T09:10:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 군함 크라우드펀딩 위해 스마트폰 기부 앱 활용"
+  },
+  {
+   "id": "chinanorthkoreabackinfantinosfifareelectionbid",
+   "title": "China, North Korea back Infantino's FIFA re-election bid",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTUJwSkt2TFJkOGZ2RkIyVEhmUlVlbXBzMllQVUZIekljbTZEdkZpUUNSclk2NDc1dDZBM1lGbkxNSG53cEd1ZzZQV3VWYlh1SkFkZDgzcDN0aC0yU0tpWGlkOHZ4ZW1xc3k4aV9ycF9uaVdRTXlSSmotVlAySnpyYjBn?oc=5",
+   "source": "Latest news from Azerbaijan",
+   "country": "GB",
+   "published": "2026-12-08T09:08:33.000Z",
+   "fields": [],
+   "summary": "중국과 북한, 인판티노의 FIFA 재선 도전을 지지하다"
+  },
+  {
+   "id": "靠ai点一下每月就能稳稳进账数千万韩元登上榜单第一却没有版权费theinfluencer",
+   "title": "靠AI“点一下”每月就能“稳稳进账”数千万韩元？……“登上榜单第一，却没有版权费”【The Influencer】",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GaXRsS0daLVNiZUNPQV9Nbmd3XzdSaXN3dDdvQk0xU1hEbVJMbE1PeTV2M0VTTUh3d0RKRXU3ZE52RnJGenJqcjZuQlpkUVhKQXc?oc=5",
+   "source": "매일경제",
+   "country": "CN",
+   "published": "2026-12-08T09:06:36.000Z",
+   "fields": [],
+   "summary": "AI를 이용해 클릭 한번으로 매달 수천만 원을 '꾸준히 벌' 수 있을까? ...\"1위지만 저작권료는 없다\" [인플루언서]"
+  },
+  {
+   "id": "рфхочетпривлечьещё50тысячвоенныхизкндрнонепротивукраинызаявлениезеленского",
+   "title": "РФ хочет привлечь ещё 50 тысяч военных из КНДР, но не против Украины: заявление Зеленского",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUxLUjVlTk9nWkdRWUIxN0IyX0lWb3FJN0ctRjdpdjBSNXQzTVNRbXJWd3NDNWNTYTBNRjR1SDNXZXlfWWg3SDdCOUUxTUtER3cyNzl4NlNDdUp4QlMwR0pZd21xZUdUY2VfQzY3UkNCMkZtWUhyenIxcng3R3hkZUgwZzlOUUdrMVRDYXNFMGZCYzhJMXpwT3ZiZzlua2ZXS0N4SFZ4ZFNPUGZ5NzF4Mmk1VlJadnBtdGxObl9xXzFPSVBmWG45UFJtMVNhV2dJNFF3WFRrZ9IB8gFBVV95cUxQMlZxM0VpTC1fUVJqQXNrNTJmNmFtZjhYS3Q4VzA1NUhIT3o3TUNwcndWZVl2dnVKNHRmamZoOXUzWjdja1B0b01XQ3E5TFdhNGh4R2JET1ZORnJSUTVRbVdPeHpLdHJCN21pRUFSaXY5NWJxX1EwS0R0Y1N5MWEwQ2R4YjhlWWxUR0tScE0wSmJWMFBTeS1sb2Y5VHdfenlWbEVsVUdxRklPN0VIWG50ekxwMFhQRW5fb2dXcldjbFhHY2RIQ29CcVp4bHk5Ujd4bmxyREF6MFhKNW1TWWlsVFVWWTRseVBsUmJsQjB6Smc4Zw?oc=5",
+   "source": "УНИАН",
+   "country": "RU",
+   "published": "2026-12-08T09:05:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아 연방은 북한에서 추가로 5만 명의 군대를 유치하기를 원하지만 우크라이나에 대해서는 그렇지 않습니다: 젤렌스키의 성명"
+  },
+  {
+   "id": "зеленскийзаявилопланахроссиипривлечьеще50тысвоеннослужащихизкндр",
+   "title": "Зеленский заявил о планах России привлечь еще 50 тыс. военнослужащих из КНДР",
+   "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxQa2lWY1Q3Vk9ESXc5eno5RXNSRkJFMy1YWWM4Z1hEZWNVN1hzOTlZM0JYMFAwdWh3aE54X1M5YXh0ZnlnX2xoZzJCZVpnbTBzb3UtY0FONWZVQmJjMFFEVlRFMzAyaHhjeWpaeGk2M3NrVndDb2VUeFY1aldhRGZlaDJGeHZLQW4weExFV3RYQ0lqSG1nWWdoUkFUTDB0cnFDUnUyWVRJLXlKbldZbnBnMG84TEM5bmpIRUNIYy0tMEpqbmhiREZ1anlRbVRrQnpidkc1b3JBcEZQT3NGMTB1TXdJeXdTem1HMGNHRHhnWHlGSGhOMXM5YmlvbHpjMjlVOThSbzJFYzVlM0tjeEdzVnB4VFdVeko4ZXZ6OS1lTzdtQV84M1lHNmt4LXZTX2ZkX0FPWWRIdEVUajJnb3FyeVBLVnhveDAwYWQybFloRGsxeWJqamdqSTh4U25wWkM0OFNDVlJTeHV5UmNPQWZERHVzS1Z1NzdEUTBuQUJLNjQ0QWhxSnFocXNPeTZkTmZWR253RkZXb1pEYUFiLXIzTG9vUWxBVWwxTUI3cnZuVHdiTlhDWmMzOXZmSXRUZHJVVC1LVUJoRE9MR0dWcUptQkVxYzM3M29wMWhVWWpfbkdBVE9PS1dvMVU1Sm42MlV1cllhdk52XzFCaXhBaEZyUkJNMjFhNTZnY2ZPNFJfcGduUUlIcW5SM2c0SUtGOEVFSzVvZlY5cF8tVjZHWElyUm1DaFREd0xHd1NPR3BzdUYtekp1dTV6a0pTZzV0TGswRUZzdkJPN253a2pXR202RHVqNA?oc=5",
+   "source": "Anadolu Ajansı",
+   "country": "RU",
+   "published": "2026-12-08T09:02:39.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 북한에서 추가로 5만명의 병력을 모집할 계획을 발표했다."
+  },
+  {
+   "id": "zelenskyysaysrussiaplanstobringin50000morenorthkoreantroopsbutnottofightukrainea",
+   "title": "Zelenskyy Says Russia Plans To Bring In 50,000 More North Korean Troops, But Not To Fight Ukraine, And Accuses NATO Allies Of Ignoring Russian Provocations",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbnMwb2w2WjFVd1NFXzhnTld2TFBSQk1QeXFzLU9aRkVtRzdHb1laOVZsT1BIdnVKZktqVDlvd3E0akVQd0ZvWXE3REg0STE1TUQtVjdOdXk4bEdSWkxjX2NEaVRCOHJFU0x5VlBqMGVncEgzS1pkMk9sSEU1VHI4MHlILXZCSkp4YjgwcER2UkdZbG1RSVQxZmRsTFUzVF9yYUZYMlJ0LUdUa0RhQURFTEZ4U2F0NEJvOTd6ZC1UVG1JanktUEswRTU1MmZSRkIzcW1lcXFSWU8yV0EtM2ZJX2pXUWF2blk2cVFmaGJlN0R0M0U5N01mdDQzUi0yVkdncmJv?oc=5",
+   "source": "uatv.ua",
+   "country": "GB",
+   "published": "2026-12-08T09:02:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 북한군 5만명을 추가 투입할 계획이지만 우크라이나와 싸우지는 않을 것이라고 말하고 나토 동맹국들이 러시아의 도발을 무시했다고 비난했다."
+  },
+  {
+   "id": "russiaplanstodeployfurther50000northkoreantroopsbutnotagainstukrainezelenskyy",
+   "title": "Russia plans to deploy further 50,000 North Korean troops, but not against Ukraine, - Zelenskyy",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYi1ubzd2X0VoV2hTTFBxMGh4LTlSVDdSak9vNlpmT2JpZEFOX2VqOUxIWTdmbU1wTXZ2M3R5dVBTajRaMm41SWhjdDA5TU8xN010YS1OX3N0MEYxRW1TNlZjdnJucWF1RjBlVU1Mb1NaUTZDdUhBT0F2ckI2RXRHSkFKemJSUTZhWHNqYTRZN1NPdWNLaUN6N1VXbGxVb1R4TFYwc25VRGhrWkxQa1N0Uk9qMDdYUGJiUDk4TS0wejhaak1N?oc=5",
+   "source": "Цензор.НЕТ",
+   "country": "GB",
+   "published": "2026-12-08T08:59:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아는 북한군 5만명을 추가 배치할 계획이지만 우크라이나에는 배치하지 않을 것이라고 젤렌스키(Zelenskyy)는 전했다."
+  },
+  {
+   "id": "еще50тыссеверокорейскихвоенныхпланируетпривлечьроссиязеленскийпредупредилобугроз",
+   "title": "Еще 50 тыс. северокорейских военных планирует привлечь Россия: Зеленский предупредил об угрозе расширения войны",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdndpdXhuZlBkaXV0SGNJYVhDMGw2bTV5a0t2cHBSNW5zM2hQWEQxcXJWdW5YS25GZVc1RkJmNnJzay1MUlRiSXBOS2pKMWdXVFdIeFFlczNTSWluNEdkVkViZ0NYT05JbFdYMjJTRDA0UGktazNQRHZ6NFlvTGsxZXREdmtYOGF6SzdtRlIxc2F2eWF4MExJUnpRWHJVZmFxNFY1cVlTV0tXeHFFeEdDSjFtMzY4cFR4OFFFYjhTVEFwbnJoMzdHbWJSUQ?oc=5",
+   "source": "uatv.ua",
+   "country": "RU",
+   "published": "2026-12-08T08:55:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아, 북한군 5만명 추가 유치 계획: 젤렌스키 \"전쟁 확대 위협 경고\""
+  },
+  {
+   "id": "рфпланируетпривлечьеще50тысвоенныхизкндрзеленский",
+   "title": "РФ планирует привлечь еще 50 тыс. военных из КНДР – Зеленский",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVVzRLMmZ6SzZqeGUySkZxUFRQZmUwOWdVQ3YxNnhiekpVYVpzaHd3VEdkdDVScy1aZzdMYW0yYS1HZzhCVEwzWXBoNmRsenpNVlozVUpOOWhnRzRLaGpnZ0hB0gFnQVVfeXFMT1lodng3N05pVFJfNGNvSjB6d2pXLTBvc2lCOW8zdXc3YkdRU01uYXNvb2MxNXNGRGI5VlFZVFE0eFBZOHkwekE2RWRfSjBENHNZd0pUaDZ3X0NqWlAtQmF6N0E4aUcySQ?oc=5",
+   "source": "Інтерфакс-Україна",
+   "country": "RU",
+   "published": "2026-12-08T08:51:08.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아, 북한군 5만명 추가 유치 계획 - 젤렌스키"
+  },
+  {
+   "id": "russiaplanstodeploy50000morenorthkoreanszelenskyy",
+   "title": "Russia plans to deploy 50,000 more North Koreans – Zelenskyy",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbEFBN1kzbDV5OTBuaVhFcTZtYUYxdmFkdjZyblVtNWJ0UXZaWGV4V2R0d1MyTlJtSkJ2dkEyZ0pMTnpxeG52SVJtTy1XNVNLSnZ1d3pMeThWQTQ0cVhXYjRn0gFnQVVfeXFMTW9DT2EtRXhkN0doNUVDMEtSTmY1V3U0S2VRRXd2RGRmMnY3VlEyZVZveml0U1VxaENmeUItOXY1VmtlTE56SEZDRUx2V203RHlMcGYweEtiRi1OLVZ1SklEQTNXelF6dw?oc=5",
+   "source": "Interfax-Ukraine",
+   "country": "GB",
+   "published": "2026-12-08T08:50:40.000Z",
+   "fields": [],
+   "summary": "러시아, 북한군 5만명 추가 배치 계획 – Zelenskyy"
+  },
+  {
+   "id": "путинготовитновоеподкреплениеизкндрзеленскийраскрылсколькосолдатмогутотправитьна",
+   "title": "Путин готовит новое подкрепление из КНДР: Зеленский раскрыл, сколько солдат могут отправить на войну",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUM0Wmt1cHlJWFhiTXRaYXZZNTJrTXNlNmJoaFNKRXhKY0MwWTJOWjJTWDVxMUthV0w0OXdNZEY2bVhoUVdjTlpSZ1FDNGV4OGZWanZUNGthdzBvT2o4d1lfM0taQXRWVlY1TVd1TlVweEFMX2tDMjFYdjRkenBjNXVVWFk1bThUVDFUWXJ2eUNxbFZhcFM4RmdXUFZ1R1Y2bmhQMkVoX0E1WmU5aVN5NFlmM2d3djNxckd3OEtPUm5lWVpXSGFiQnR0WFQ4YVNFTWfSAdcBQVVfeXFMT0VrbnBLRGhRY3VTX2QtTVpvZ0tyZnRMaGlmYXJhYWMxOExRLUNIWjA4VVBEVGFEYWhOTEo0VDZadW5LMHFfY1pISGx5eVhOMXl0ZEdVSlF1bGMyVDhXSHFSWC1HNFVsTHE1UGtRWnpWY2hUS1lPVmRMal9mZm9talBORndkbmJIeWIyZE1adm1uR2tEYlpYRFByNVRTbHp3N1NDRWNmeVNkS0JiWTZFbmRLemR2V0lmeDVjam9tNllteUNOZ3dBc29FWU1rSnJEUU9PM2tKcG8?oc=5",
+   "source": "ТСН",
+   "country": "RU",
+   "published": "2026-12-08T08:49:48.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "푸틴 대통령은 북한의 새로운 지원군을 준비하고 있다: 젤렌스키는 얼마나 많은 군인을 전쟁에 보낼 수 있는지 공개했다"
+  },
+  {
+   "id": "рфпланируетпривлечьеще50тысвоенныхизкндрнонепротивукраинызеленский",
+   "title": "РФ планирует привлечь еще 50 тыс. военных из КНДР, но не против Украины, - Зеленский",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMDVvdGRDNzBGSlJQQW9Ydm9RTVptY0U4QTRwQTFhQVlkQUgxbDBKQkh1WlEwZUVVRkFKLVlOcnNXTFQ3aDRTQ0ZiVjh6MUlaMm16ajZncElGSW9fZ3lGV25LRUpySUJMZzQxTDFDYnBjcGRvLWJtejBNUG1UQUdOSmVmNF9vRFRDeUh6U2dzbXlJYlpucWNyTXVmNVE0SHhyVHR2RVlSSUdGU3R4Qm1PcUxBSXJ3OU9QZXc?oc=5",
+   "source": "Цензор.НЕТ",
+   "country": "RU",
+   "published": "2026-12-08T08:40:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아 연방은 북한에서 추가로 5만명의 군대를 유치할 계획이지만 우크라이나에 대해서는 그렇지 않다 - Zelensky"
+  },
+  {
+   "id": "зеленскийобагрессиирфникакихкрасныхлинийуженет",
+   "title": "Зеленский об агрессии РФ: Никаких красных линий уже нет",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VM1Y0UU8xZFRPbWFqZzFEcXY2am1TNVBsU0s4eFZZZUZEbGtSdl9sRW9lamJJRXJyejdkMnluYVpHeHJ5c3ZhWjNuYjZvbnlCTktOZzB1Q1dFU0hKMWpvUktVSXLSAXBBVV95cUxOSFctY296U3FKay1kUGdPM0hnSUxWT3V4M3hKYmJEQmJ0dVhkeDltZUFJWGZaemxsQjh1Nm9YQ29maXVsVWc1UGxpeWRITHBPTUphRVhiWWFuX0hYMkFhSzd5UTk3QlpFbXdtVjNTR1pH?oc=5",
+   "source": "Українська правда",
+   "country": "RU",
+   "published": "2026-12-08T08:39:00.000Z",
+   "fields": [],
+   "summary": "러시아 침략에 대한 젤렌스키: 더 이상 한계선은 없다"
+  },
+  {
+   "id": "northkoreanchristiansfacepersecutionfromchildhoodnewreportreveals",
+   "title": "North Korean Christians face persecution from childhood, new report reveals",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWU1jRmFvX1VsdklRMlMwRElzdTBEZ2V4QTRrbkJMNG1MVjRNR1lhTW9HenhpcWZLNDNtZFNuVlhpeU9TQUZRWjlLMHJoT0JwWEJqaDhDYjE5cnUyS1NpMHpvVXNOUzZHZHVGTWxFVk80YlEzMGxCY3NFaUhrM203eFQ0S2RTMWdaMzdhRFpuZC0tVDlfTU5PMXRNaFlpY0xMUEZZd2pqSlVUeGNxMHRN?oc=5",
+   "source": "www.christiantoday.com",
+   "country": "GB",
+   "published": "2026-12-08T08:36:20.000Z",
+   "fields": [],
+   "summary": "북한 기독교인들은 어릴 때부터 박해를 받고 있다고 새로운 보고서가 밝혔습니다."
+  },
+  {
+   "id": "hiddenroutesandpublicsecurityintheofficebehindthescenesofkimjongunsironcladstate",
+   "title": "Hidden Routes and Public Security in the Office: Behind the Scenes of Kim Jong-un's \"Iron-clad\" State Visit to China",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EZUZ6TkZQQWxnZUxMMWN6WUJEVDltMzU1YmhjbmxrR2RKMHlZNEQ5T3NwMHlVaGFBd3BjUU53dmkwRGY2VjJfQ093X1l3eF9yWDNoQzJHRnhHV282N0JLa1FocHhDYzZqeFZRenl30gFmQVVfeXFMTlI5YVNnY1NFclMxcjRtTW1aeC1iLXVBMzVPZzl6X19GaWFfWHdDUXBaNko2S3RoMkJfMnI5aGowNEJZNElaMmxaSEFFQjlEQ2tNM2dpbXBjMEY5RDBLZUl1UklRZmxn?oc=5",
+   "source": "SBS 뉴스",
+   "country": "GB",
+   "published": "2026-12-08T08:35:55.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "사무실의 숨겨진 경로와 치안: 김정은의 '철갑' 중국 국빈방문의 뒷이야기"
+  },
+  {
+   "id": "никакихкрасныхлинийуженетзеленскийпредупредилчтороссияпланируетпривлечьеще50тыся",
+   "title": "«Никаких красных линий уже нет». Зеленский предупредил, что Россия планирует привлечь еще 50 тысяч военных КНДР",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWxaNmFySjRILXlkTWllSHZsLWV5cGFKbUlKeHRVLWQxNTcyYzRGbHhGbER0aHZvSkZTTnBIeXFYYnhRTXpvalBONFJPMldTYmw5RmMyOUNIR3Rqa0Mwc2hkS1ZzUzh2bllQUU92MHBGQkdLUlR2RHQ1QmdqSFBmTmRNVTluLWVjSDVBN0xYaFVJNHBqSG5mR3JBT1AwUmJscjVuSTVGVU9HOG92M3dqWldTTjdnMl9zOG5CM3lIN0VXTXppSmFHVG9XYjNHX2lINTBNYVFSd3k4QdIB2gFBVV95cUxOcWxaNmFySjRILXlkTWllSHZsLWV5cGFKbUlKeHRVLWQxNTcyYzRGbHhGbER0aHZvSkZTTnBIeXFYYnhRTXpvalBONFJPMldTYmw5RmMyOUNIR3Rqa0Mwc2hkS1ZzUzh2bllQUU92MHBGQkdLUlR2RHQ1QmdqSFBmTmRNVTluLWVjSDVBN0xYaFVJNHBqSG5mR3JBT1AwUmJscjVuSTVGVU9HOG92M3dqWldTTjdnMl9zOG5CM3lIN0VXTXppSmFHVG9XYjNHX2lINTBNYVFSd3k4QQ?oc=5",
+   "source": "NV",
+   "country": "RU",
+   "published": "2026-12-08T08:35:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "“더 이상 레드라인은 없습니다.” 젤렌스키는 러시아가 북한군 5만명을 추가로 유치할 계획이라고 경고했다."
+  },
+  {
+   "id": "противкогоукраинынетзеленскийзаявилоновыхвоенныхпланахроссииикндр",
+   "title": "«Против кого? Украины? Нет»: Зеленский заявил о новых военных планах России и КНДР",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2pXOVdwakdvYktSOGd5Z3U0MjBRYVhPeGZwVGh1THBxU1NpU05GZ0s5QlltTHFnZDFySUxldkV3Wks0dy1Fbjc2NWFvVDhmd3k2WkRiYTZCVUZ2dEY4WGpMRWFvR0VXNTA3NkZOUWdoeU5aTHN0QTYybnNNZ1Y3Vlk0TUZ4WlRVMmlsWkZxRlYyanNwbEZUeHNIbVJvTDRzUmJibmUzek8xUlh4S1JDOdIBtgFBVV95cUxNN2FpYkdxeXo4WEFUdkVadzBVU21zVEpoaTU4ekVGU2U2VHVjUzE4bm5SQWthc3RsclQ2UVdvRUl0UjBPMXVPbmZBdHFQX2d3ZGV6N2pYU0hlMXRGVnJrWktsaEg0TDZ6S0VmSzNndWdTNUhWTFFXdW1TaEZEMDhlX0o2Mml4MElNZGhwRXpWM2FxdkFWNGcyajNEdFpQS3hxUUhnX0ZRejlZTkRYSTRHTlF1YUdFdw?oc=5",
+   "source": "Головне в Україні",
+   "country": "RU",
+   "published": "2026-12-08T08:33:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "\"누구를 상대로? 우크라이나? 아니요\": Zelensky는 러시아와 북한의 새로운 군사 계획을 발표했습니다."
+  },
+  {
+   "id": "zelenskysaysrussiaplanstorecruit50000morenorthkoreantroops",
+   "title": "Zelensky says Russia plans to recruit 50,000 more North Korean troops",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZTJIQVpSUGtmSGJTc1Ywd0tsTTM5OExMQWpTWkpSLXdLNnJjZUlCVVFLcFNod3hfblBiQk1fV3dlUnpJWFRwcGpXVF9oMnZFb0hwVUtLV3pkQUFEUGJVU08xQS1tOUdoT3NBSFZhbWRPNldtckxnemlUcms4UDNKbHFHd2FqNVpfWFMzbGNyeHdkdWo3aThFV1JRTDdxZFljR1pEY3c2QQ?oc=5",
+   "source": "Operativ Məlumat Mərkəzi",
+   "country": "GB",
+   "published": "2026-12-08T08:31:15.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키 \"러시아, 북한군 5만명 추가 모집 계획\""
+  },
+  {
+   "id": "зеленскийзаявилопланахроссиипривлечьеще50тысячвоенныхизкндр",
+   "title": "Зеленский заявил о планах России привлечь еще 50 тысяч военных из КНДР",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzg4aUFDWDVOMThTTms3TWg0a3Fab1lPMVhHQzMtaHZGS2hHS3Y2RmYtbFd4LUlSNGQxYkxlT0pnc1dBVnNFQ2dINzM3ejczaU9mR3BKQXhxUEg5YWtJLVRCR0xjVnBWMEVXMjUyakV0STJjdHB2WjAtRGNnYlhYREhXcFpqdGR0WlpPNTM5RDAxZExMakFWMHpUV3hQQXQzZjFkcW9UN2pLSDFLeDV4LQ?oc=5",
+   "source": "Operativ Məlumat Mərkəzi",
+   "country": "RU",
+   "published": "2026-12-08T08:31:15.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 북한에서 5만명의 병력을 추가로 유치할 계획을 발표했다."
+  },
+  {
+   "id": "зеленскийобвинилроссиюврасширениивойнынадругиестраны",
+   "title": "Зеленский обвинил Россию в расширении войны на другие страны",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlrQURSSHJNSzZNa1RkX0hMLXpsZ0xTdUh3bkFIclhVbHlCMmNkbjk0eE5DUlgxdkQxcldrVDZJTnlyTE45dU13Ujl4dVNPc29LZ21TUmZjdTM4TWNXeWFxWjU0NXF4bE1WaUt3TXp0QzZSQk1CSElxdS1nbVg1NFZBeVBESXFiWnVMcUZGZTNTU01YTE1vcFg0NW13TEVRSFBYN0Jn0gGmAUFVX3lxTFBaaWtBRFJIck1LNk1rVGRfSEwtemxnTFN1SHduQUhyWFVseUIyY2RuOTR4TkNSWDF2RDFyV2tUNklOeXJMTjl1TXdSOXh1U09zb0tnbVNSZmN1MzhNY1d5YXFaNTQ1cXhsTVZpS3dNenRDNlJCTUJISXF1LWdtWDU0VkF5UERJcWJadUxxRkZlM1NTTVhMTW9wWDQ1bXdMRVFIUFg3Qmc?oc=5",
+   "source": "24 Канал",
+   "country": "RU",
+   "published": "2026-12-08T08:30:16.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 전쟁을 다른 나라로 확대했다고 비난했다."
+  },
+  {
+   "id": "中国中国台北朝鲜关岛中国香港韩国中国澳门及蒙古足协一致表态支持因凡蒂诺连任国际足联主席",
+   "title": "中国、中国台北、朝鲜、关岛、中国香港、韩国、中国澳门及蒙古足协，一致表态支持因凡蒂诺连任国际足联主席",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkVGRlItLVRoMkFqN2hSaGJ6SDhpRGNzblZiNGs2OFVzeG8wb3NVQkhQeW9jWEVCRDI5MUxSZHdoMDhvLXhSbGJna0NkWnMzcDhfTWcyYUJxSlRSZTlOWDg4dklUcWFtWVk0aFNFQ0NtODhyVWtmTXlrQjVnTW9RdEFTc3lWVnVv?oc=5",
+   "source": "Sohu",
+   "country": "CN",
+   "published": "2026-12-08T08:30:00.000Z",
+   "fields": [],
+   "summary": "중국, 대만, 북한, 괌, 홍콩, 중국, 한국, 마카오, 중국, 몽골축구협회는 만장일치로 인판티노의 FIFA 회장 재선에 대한 지지를 표명했다."
+  },
+  {
+   "id": "зеленскийзаявилопланахроссиипривлечьеще50тысячсеверокорейцев",
+   "title": "Зеленский заявил о планах России привлечь еще 50 тысяч северокорейцев",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ2sxdE9Zb3hDbW0xcXVKM2RBSFhyQXVld3dxTXR3eXg2azdpUURxWVV2YTFpd2V2bmNtYXJfNmdEV0VLaDVKTlZucGtGMXV4OFQ3WnlGc1pCLVpjTnlQdkZFQ0tCTFV0LXZ0T3NfRnRjRi1kSEhhbVdsZ1I3cllMU0pyOVNzbFFsQmtHRtIBkgFBVV95cUxNR0tBdWR4RUlPU1N6dWJfeHg0R0RsbnZzZE9CRFZ6REloSU9tcnlKRXR6Wk9RejlDenFIbHIyd0hJWnMzWEszNEs4U2gwVjhFZ3FyOXdqRmQwVDRCOXBFZDNfVmJZQ0thaEtQdFF6bTRTQjM4WlhxWkhoelA2ZHJPQnozVndkNzBZbmk3RDRrZnZ3QQ?oc=5",
+   "source": "РБК-Україна",
+   "country": "RU",
+   "published": "2026-12-08T08:29:35.000Z",
+   "fields": [],
+   "summary": "젤렌스키는 러시아가 북한인 5만명을 추가로 유치할 계획을 발표했다."
+  },
+  {
+   "id": "collegefacilitatingentryofnorthkoreanworkersintorussiaexpandsnationwidenetworkpo",
+   "title": "College facilitating entry of North Korean workers into Russia expands nationwide network, posts eightfold increase in profits",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85V2ZCbllVSW9wbTdYaGQ2NEdIZkt0aEl5S2xPOG4xNlFiRW9YcXcyUUU4Sm14NENiSTU4czJMZFVrdl95R3ZSUFlKRQ?oc=5",
+   "source": "https://theins.press/en",
+   "country": "GB",
+   "published": "2026-12-08T08:26:22.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "북한 노동자 러시아 입국 지원 대학, 전국 네트워크 확대·수익 8배 증가"
+  },
+  {
+   "id": "northkoreapromotesmobiledonationstowarshipfund",
+   "title": "North Korea promotes mobile donations to warship fund",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUNfR0J3UU1zUkVlcnNCUU9NWFViWVl6U3Y5MFFSM2NSQktTcENUSG1Jem9YUGhhUVpKUFBPYm9OS3M2a09zQUtKOGdIYW5BQ2ZJelI2dWt5S2Q4aHhkMGRZS0N4V0VmLVZFZk5yV21PTXJ2S1pXZ0UtNzZub1RFeHhSS3AwakdFaDIzYUw1MzlaRVFxclhoZUpYdDVWcjJaWUE?oc=5",
+   "source": "Nepalnews.com",
+   "country": "GB",
+   "published": "2026-12-08T08:26:13.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 군함기금 모바일 기부 추진"
+  },
+  {
+   "id": "岡山城ライトアップ北朝鮮拉致問題に理解と関心を岡山",
+   "title": "岡山城ライトアップ 北朝鮮拉致問題に理解と関心を 岡山",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HTWRKeHZEdEhSdVNRbzZrenp5U3ZSY2hiZUJ2a21XUEZUVFB5X0xURTJNTzQtUkg2RmtNZmo5U0JrQ0R6dlREU1QzN3ppZTQ0ekhHRlpHQ2pERmhUU3A2ZHZoWWlYdGtaTExuLTJ3?oc=5",
+   "source": "Excite エキサイト",
+   "country": "JP",
+   "published": "2026-12-08T08:26:00.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "오카야마 성 라이트 업 북한 납치 문제에 이해와 관심을 오카야마"
+  },
+  {
+   "id": "трампсновапубличноунизилзеленскоговидвинувабсурдноеусловие",
+   "title": "Трамп снова публично унизил Зеленского, видвинув абсурдное условие",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanR4aTZIbkRXRDFZQmMzTUsyeWtoZndxdDlGdUhwaXRuZTJzVkIxRHAyMC12SGVkQVFEQ2kwMHJKb091cmUydzl1TlFiREZvUXhvWHVqQW1nYVVTOVlieC1ROHlhMHFDUWJ5ZUEwTllEUDFhNy11SVZ6dEFqbDdXSmx0eWtSVWhSV1lkcXJkSUpDUVJiT2JraGIyb3BtQWFUTkNBNHJSVzQ3eTTSAasBQVVfeXFMTmp0eGk2SG5EV0QxWUJjM01LMnlraGZ3cXQ5RnVIcGl0bmUyc1ZCMURwMjAtdkhlZEFRRENpMDBySm9PdXJlMnc5dU5RYkRGb1F4b1h1akFtZ2FVUzlZYngtUTh5YTBxQ1FieWVBME5ZRFAxYTctdUlWenRBamw3V0psdHlrUlVoUldZZHFyZElKQ1FSYk9ia2hiMm9wbUFhVE5DQTRyUlc0N3k0?oc=5",
+   "source": "Cursorinfo",
+   "country": "RU",
+   "published": "2026-12-08T08:25:33.000Z",
+   "fields": [],
+   "summary": "트럼프는 터무니없는 조건을 제시해 젤렌스키를 공개적으로 또다시 모욕했다."
+  },
+  {
+   "id": "trumpandchinesepresidentxitodiscussnorthkoreaatg20summit",
+   "title": "Trump and Chinese President Xi to Discuss North Korea at G20 Summit",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9waW0zOUNDVk1yS3JqU3FKTHpMaXY5NWVLOEFwaGwzaml3cGlWSWJVLVVNcHFwU3hnUXR3U1VqeG5VUFB6RkpHeXZQTVUtRTg?oc=5",
+   "source": "매일경제",
+   "country": "GB",
+   "published": "2026-12-08T08:25:24.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프-시 중국 국가주석, G20 정상회담에서 북한 논의"
+  },
+  {
+   "id": "美中领导人将在g20讨论朝鲜问题",
+   "title": "“美中领导人将在G20讨论朝鲜问题”",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uaDE5ek5HZVFjNjBjUnotcHhVOU90Q3YwMHRiclYxZ1FTa3NFTWI2WjlsWDFYNmUzUWttbWlGZEt0QnpZbFlzUmpvOTNKODA?oc=5",
+   "source": "매일경제",
+   "country": "CN",
+   "published": "2026-12-08T08:25:24.000Z",
+   "fields": [],
+   "summary": "\"미·중 정상, G20에서 북한 문제 논의할 것\""
+  },
+  {
+   "id": "米中首脳g20で北朝鮮問題を協議へ",
+   "title": "「米中首脳、G20で北朝鮮問題を協議へ」",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWS0tNRWhsZndTOWF4di1iUFlsUjNWWW1pVkx1Q25UVWRxeFdoVWpKMDZlVnduOTJrd3NRQi1pUF9yZG4wLW5LR1pzRDY2UTA?oc=5",
+   "source": "매일경제",
+   "country": "JP",
+   "published": "2026-12-08T08:25:24.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "“미중 정상, G20에서 북한 문제를 협의에”"
+  },
+  {
+   "id": "northkoreaaskscitizensformoneytobuildwarshipscontributionsarecollectedthroughaph",
+   "title": "North Korea asks citizens for money to build warships, contributions are collected through a phone app",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclB0R2hUT25vd2s5QTBoMVplcXBQbFQ4Z2Q3WnlMOTBjY2puN05aby1XZlBHVXZaWWpTMjRnR3hrTUFtQW51X3NLdWU3eG1DY2Q4VG9SSFBGY0cxbDJkSnFGT2RPVmtKMWNoTkJkM0xKOTY3OUYwcFJFTEdtUzV6NWdKMHBYanViS1dzZENGZGNrTGdGVFNXTGs5alZ0WHM1THRwZ25qd21pdVJrMERuY01Zajh5MnBvUDRJTTBsVWNOX25hQldMczBVN3d5emFhUElOd1NJZGx5SFdfaGFMWlNn?oc=5",
+   "source": "Balkanweb.com",
+   "country": "GB",
+   "published": "2026-12-08T08:24:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 군함 건조 대가로 국민들에게 돈 요구, 기부금은 전화앱으로 모금"
+  },
+  {
+   "id": "岡山城ライトアップ北朝鮮拉致問題に理解と関心を岡山ksb瀬戸内海放送",
+   "title": "岡山城ライトアップ 北朝鮮拉致問題に理解と関心を 岡山（KSB瀬戸内海放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GQzBtYlVWaFlkY1ExTGtwSExHZXZnYkJnWkRIOVNVdmxsLUlSMXBxSHcxcmhsTjhpM1lTRm8xVWN5b3dfZThkRTFiVW13cTA2X3R1S0FBWUZWN0g5azcySjlMd1p0NnNHZlhMWEZiSW5sNTY2MUZZVWdYX2FoYUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-08T08:20:56.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "오카야마성 라이트 업 북한 납치 문제에 이해와 관심을 오카야마(KSB 세토 내해 방송)"
+  },
+  {
+   "id": "патриотизмвсмартфонезачтовластикндрзаставляютгражданплатить",
+   "title": "Патриотизм в смартфоне: за что власти КНДР заставляют граждан платить",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa0ZucjQ5c1hELTJTZ1BHanZhZzZQdkYwd2p3eXhhZ05UemhQcFhQYnFwU0dQZHk4MnlockpGYmZ3akZvUl9DbE5ybV9abVNJMnJVZ0tvV0hZY21tLVlSbHhaZ0xXN09DY2d1OE9iaG9qMWc5UEtmemhuWG0yY1NiaXBHZzFVVnFDTE1MZTUxVVpISFVpeUY4S1R6Q3h0c1ZlcnpfU2xzTjZNU0Vs0gGyAUFVX3lxTE9veVJtMFY1MWF0eVpJN1NBUHRzbGtwekdLWVhwNG4zZVVXeHdFZTJITWlQTnZvMXVLcXppUDFxcGNEQkR5R1RFZHAtdnhyYnNRVXlac3ZIQ0ZoSDFobG5MNE1DX2hYMmoyVTR1NlpST3pIOVRsZlJodTR5WHZGazNrNXl1eU5xU1VuczlHQTlDSGpNRmRRTDBZc1FadkVCQXlucndTX3B1NlAzVXNwdXNOaXc?oc=5",
+   "source": "Cursorinfo",
+   "country": "RU",
+   "published": "2026-12-08T08:12:23.000Z",
+   "fields": [],
+   "summary": "스마트폰 속의 애국심: 북한 당국이 시민들에게 비용을 지불하도록 강요하는 것"
+  },
+  {
+   "id": "whendidchinastoptalkingaboutdenuclearization",
+   "title": "When Did China Stop Talking About 'Denuclearization'?",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sYldkdWIzN3EyN2JaTWx3ZVlNLW4tZ1drY2NoRGlSNm5mSEROb3RVTDJzZ0ZiSDVmQ3Q1OFVsOVd3bjlUeUY3VW5qQ1ZlOGt0ckU0eFlkb2dfMjNSdDhjTVJzU1dlT3RtTkVZX0FR?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "GB",
+   "published": "2026-12-08T08:11:40.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "중국은 언제부터 '비핵화' 언급을 중단했나요?"
+  },
+  {
+   "id": "kimxisummitthestrategiccalculationsbehindthevisit",
+   "title": "Kim-Xi summit: the strategic calculations behind the visit",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFA3T1VrdUVOYzZtaEw5N01lWU5XNkF3cnVITlF6TkJrMzU3X3FHeGlDNGl4LTJfY1I2VEg1TlRETG9UVzJBSk5MdE9UUnE0R3Nma2VLc0l4R3VlU1BsQXN4d2pfQVJqYnJDbnQtQlZkSndLeTNqSURjVkhEUldjUmlBVlFhRVVTeEFNUGU1a0lPTXVwZEE?oc=5",
+   "source": "Defence24.com",
+   "country": "GB",
+   "published": "2026-12-08T08:00:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김-시 정상회담: 이번 방문의 전략적 계산"
+  },
+  {
+   "id": "northkoreaairsnewepisodesofpopularcartoonforfirsttimein14years",
+   "title": "North Korea airs new episodes of popular cartoon for first time in 14 years",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHBzTDQ2RWJxbERKQ0QwTkUyMnROMDZidXQ4bzZGeGZQS3BnOU42aHFhaGpsY3VqNlBfT2hkSFVtUEw2UzdyQUJGTkZOUzQyT2xnYVZkQkZoWUFMSndrRm1UcXRuX0xRdkw4ajF2a1djNGdHRUgxVjNHTG9YbjRUbXRSelZocWJ0bHRjZ1FXLVl2ZVRmRUMzaGNOczlZZk1XdERvMEg2Tkoya1k?oc=5",
+   "source": "NK News",
+   "country": "GB",
+   "published": "2026-12-08T07:53:50.000Z",
+   "fields": [],
+   "summary": "북한, 14년 만에 인기만화 새 편 방영"
+  },
+  {
+   "id": "newmemoirchroniclesfouryearsin1980snorthkoreathroughaguineanstudentseyes",
+   "title": "New Memoir Chronicles Four Years in 1980s North Korea Through a Guinean Student's Eyes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeHhpSl80SEZKVExVSjZSWkNHYkhGMG9QTEtzRUxDNmxUOFNnRHZNVmoyZ1ctNElfNFJxOHBvVm5PbGlXVkJ2ZnV6cjNTVFNiY2dfRFQzVnA3NlhScVoyRDZFSWw3QzFhUlRWSGxpVEFIcUxiekJLc3ZfQ1RKVVRENmJxVUQ2OGhGQUkxWXBGT1JzZUEtUU82NFN4cEhWQQ?oc=5",
+   "source": "openPR.com",
+   "country": "GB",
+   "published": "2026-12-08T07:52:18.000Z",
+   "fields": [
+    "education"
+   ],
+   "summary": "새 회고록 연대기 기니 학생의 눈으로 본 1980년대 북한 4년"
+  },
+  {
+   "id": "たかが卵で台湾を非難する中国ヤラセ質問が招く逆効果rkb毎日放送",
+   "title": "「たかが卵」で台湾を非難する中国 “ヤラセ質問”が招く逆効果（RKB毎日放送）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tdnVXOVdhMXdVQWlMaTZxWU5jV0syWlllcnVDaWFvcTJaOXdXNHVjUVg1UGJnNTd1NkJVQzRUeURGTW85Z1ppM0pHdFNiTmdDZXByTER4RE1GSk5fbmFTSW1tS3F2RURfTFNuaUVwLWk4WTNuekZ0Tk5yTVhmZG8?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-08T07:45:28.000Z",
+   "fields": [],
+   "summary": "「타카가 알」로 대만을 비난하는 중국 “야라세 질문”이 초대하는 역효과(RKB 매일 방송)"
+  },
+  {
+   "id": "northkoreaaskscitizenstocrowdfundkimjongunsdreamwarshipsdespitewidespreadhunger",
+   "title": "North Korea asks citizens to crowdfund Kim Jong Un’s dream warships despite widespread hunger",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmFreDAxRmRHQzNoUDdmTmlDWjB5d1QxYmNKSWxEYmhrU2VSQ3FiLVpEcDYxV1RNTmF3R081RzFvUUZTNEJiM2xLUGZaZFBZZlpZdnNJX0Z3d0t1LWZVZUhBT01SOTQ2ZmtQOGI3eHhWVVJGLTNZbTItZ18yTzhXeXpSMVQ4d2tycnVrdXBZc0tacjM5eG9KMHZEaXhTY2Fa?oc=5",
+   "source": "The Independent",
+   "country": "GB",
+   "published": "2026-12-08T07:44:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한, 만연한 기아에도 불구하고 시민들에게 김정은의 꿈의 전함 크라우드 펀딩 요청"
+  },
+  {
+   "id": "кндрвыкатиласвоисамыемощныемиг29ису25послеполноймодернизациифото",
+   "title": "КНДР выкатила свои самые мощные МиГ-29 и Су-25 после полной модернизации (фото)",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHlQMTBhZVRVY1RfSnNiSTQyeFVkWWt3VWpWV28tLUhXZ0dCRWduZnpnS2QzQzRzVjhUM29kMHdmWGs3UEQ0MXBsUkZmemJ4T1FUMkw4VDNvd2VLMmloOTduVDRqV2lJcXh1alJfTDJYUjVSUjA2MkxHWjJCM0RkcHl4cjhqSlhqRzRSeG9LRl9nRzgwNlZaRHE5MVFBVTFBc0FSVmZuenBPS2EyaEpISkFDbElhTTZpVklHNm1xdlBRZXZxSmVYSFY5RjFaZm5CNHNYZXY2bzhsUVprYXh2VU9tbGhkZ9IB5gFBVV95cUxONHlQMTBhZVRVY1RfSnNiSTQyeFVkWWt3VWpWV28tLUhXZ0dCRWduZnpnS2QzQzRzVjhUM29kMHdmWGs3UEQ0MXBsUkZmemJ4T1FUMkw4VDNvd2VLMmloOTduVDRqV2lJcXh1alJfTDJYUjVSUjA2MkxHWjJCM0RkcHl4cjhqSlhqRzRSeG9LRl9nRzgwNlZaRHE5MVFBVTFBc0FSVmZuenBPS2EyaEpISkFDbElhTTZpVklHNm1xdlBRZXZxSmVYSFY5RjFaZm5CNHNYZXY2bzhsUVprYXh2VU9tbGhkZw?oc=5",
+   "source": "УНИАН",
+   "country": "RU",
+   "published": "2026-12-08T07:40:59.000Z",
+   "fields": [],
+   "summary": "북한, 현대화 완료해 가장 강력한 MiG-29와 Su-25 선보여 (사진)"
+  },
+  {
+   "id": "trumpcallscnnskristenholmesfakenewsandrepeatedlytellshertoshutupinresurfacedvide",
+   "title": "Trump Calls CNN's Kristen Holmes 'Fake News' and Repeatedly Tells Her To 'Shut Up' in Resurfaced Video",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHZIbWRyNEdNSzYzVENvS0F0Z2h5UGYxS2lMMWJvSHZOem92Vzh0cG4tbDMxT2VJOWppVzlWcVN4VWhHWWxFYktXZE5RVGpHRmVMTW56SnBZdTVPcG5yY0oyVUNSWE9RR18xckFNUHFubWNEMmt4VV9mckhmNXVScDdvYTQzVDRtam1UVU1uSmxkOUF0STMwVEtiWEVCbVo3MElwaWhOYWNoWGQ2UndXUDVBT2h1aWdiV3F6QnZkNkM?oc=5",
+   "source": "inkl",
+   "country": "GB",
+   "published": "2026-12-08T07:34:33.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프는 CNN의 크리스틴 홈즈를 '가짜 뉴스'라고 부르고 재포장된 영상에서 그녀에게 '닥쳐'라고 반복해서 말했다"
+  },
+  {
+   "id": "россияпланируетпривлечьеще50тысячвоеннослужащихкндрзеленскийпредупредилорасширен",
+   "title": "Россия планирует привлечь еще 50 тысяч военнослужащих КНДР: Зеленский предупредил о расширении войны",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZzFsMGJLeHFxX0ExWDFUZDVaOExFZHlPazB4WjBtSTRCaXhuaDVlaUszQ2NFcUFxSzFQQ0xibzRtUDJJOVJOeUVwSHVPY2d6OWVDajBmTEdydkdCdlRIZkpoai1nRkYtTG53c0VIMlB4VXBjNFF3Nzg4VGNGdjBoTFcyV1kxYmtJQXZWWE9EbUdxZmNmbE54VjF5dkJuN18wTVk5dERLdmlxNWNER2tzcVRCc3k1LUpfUGJhZFRVWkNvdmM1elRoYnhYYWppYnFtTFQ3RzNnQzJtbzVoMS1wQjhaQU8?oc=5",
+   "source": "АНТИКОР",
+   "country": "RU",
+   "published": "2026-12-08T07:21:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아, 북한군 5만명 추가 모집 계획: 젤렌스키, 전쟁 확대 경고"
+  },
+  {
+   "id": "incheonseeksitsplaceamongtheworldsleadingcities",
+   "title": "Incheon seeks its place among the world's leading cities",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZV2YwYUlXNXlUTHJ0U2FiQ2ZOQzZNSDI5cVBlNGFZeTFSVFp1Y0R0M2s4a2FobUk0YTIzTEZfRVlCa3VFaFdRdllaUURXRExLQVl6Q1pVVQ?oc=5",
+   "source": "The Korea Herald",
+   "country": "GB",
+   "published": "2026-12-08T07:14:08.000Z",
+   "fields": [],
+   "summary": "인천, 세계 최고의 도시로 도약하다"
+  },
+  {
+   "id": "朝鲜统治家族不为人知的秘密",
+   "title": "朝鲜统治家族不为人知的秘密",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxRjdsLTFPeWF5YlBHeFVYcmtRZzJEdzROQ3I4OWpSZVVlS2E1cnNnRTdONXozMXRFVkVzQlNKdXFNZE00b1phbnp0MFJ2QVU5R1pnVnlaUE56SjAzS1JpTGpqLWpjWF9rUEVHMNIBbEFVX3lxTFAxRjdsLTFPeWF5YlBHeFVYcmtRZzJEdzROQ3I4OWpSZVVlS2E1cnNnRTdONXozMXRFVkVzQlNKdXFNZE00b1phbnp0MFJ2QVU5R1pnVnlaUE56SjAzS1JpTGpqLWpjWF9rUEVHMA?oc=5",
+   "source": "BBC",
+   "country": "CN",
+   "published": "2026-12-08T07:06:57.000Z",
+   "fields": [],
+   "summary": "북한 지배층의 알려지지 않은 비밀"
+  },
+  {
+   "id": "米国が初めて棄権した北朝鮮人権非難決議案に反対した国と棄権した国辺真一エキスパート",
+   "title": "米国が初めて棄権した北朝鮮人権非難決議案に「反対した国」と「棄権した国」（辺真一） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUI2RWZKZzRCcng2VWRsT3dyTHQwcXRqSHNhU1RwX2RfOEc3OVllcVlHUXNuNnhDSVA1MDFkaVBKYzdEN1ZpdmJHM25pV0lFM09lUGlSTjRQQWVMblVoaF8zcVYzbUxSYVJ6OXhxbmFGSUJiQ0kxSmYxbVR2SVh3RHIzZTZRNTdo?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-08T07:01:14.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "미국이 처음 기권한 북한 인권 비난 결의안에 '반대한 나라'와 '기권한 나라'(변진일) - 전문가"
+  },
+  {
+   "id": "金正恩超越金日成大幅删除宪法序言中的先代业绩",
+   "title": "金正恩超越金日成？大幅删除宪法序言中的先代业绩",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSS1KNE9aNm56NXVTRlZlc3d3c3phbWZVYThVcDFIU3NIZW9IUnRiQzBtWG5naTNHYVppR0xsdnA0RXNLbG9xSlVncGFIZzEzbHQxYXpJdzA1dUJMaGdEM3lUcWszMjVkb0R3OWpINWV0X084M0gtdXpHV1VLaGhINkN5eU53bFgzdGtn?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-08T06:57:18.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은이 김일성을 능가한다? 헌법전문에 조상의 업적을 대폭 삭제한다."
+  },
+  {
    "id": "단독겉만번지르르한北지방병원링거한병없어주민은집팔아약산다",
    "title": "[단독] 겉만 번지르르한 北 지방 병원, 링거 한 병 없어… 주민은 집 팔아 약 산다",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Vc3l4RW9sWE5wbVBvaHBPUTJuN1dwNVRVVkFrdGZqek5UM2JOZ19SRXZOTTgwWklNMGlyWF9tY2E1VTcyNmktOEIta2swUko5SE5MQUFiMUlDcGp3cXFYbEtueXNrT0c2SGJoQw?oc=5",
@@ -12,6 +925,18 @@
     "society"
    ],
    "summary": "[단독] 겉만 번지르르한 北 지방 병원, 링거 한 병 없어… 주민은 집 팔아 약 산다"
+  },
+  {
+   "id": "兔子再次联合演习朝鲜发出最后通牒鹰酱面临多重压力",
+   "title": "兔子再次联合演习，朝鲜发出最后通牒，鹰酱面临多重压力",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53WVRuSDJMMTJTdk5NMnZNUFdPUk5tb3pBcXViY0l0cTRzMW5xWUVXWmdhcjUwY0ZHaHVTeThsU3F6YlF0bHA5MWsyVDhqVE9VNnJIdg?oc=5",
+   "source": "手机网易网",
+   "country": "CN",
+   "published": "2026-12-08T06:39:56.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "토끼는 다시 합동 훈련을 실시하고 북한은 최후 통첩을 발령하며 이글 소스는 다양한 압력에 직면"
   },
   {
    "id": "7回目の訪中で金正恩がついに得た成果日米韓に悪い知らせとなる地政学的影響",
@@ -138,6 +1063,16 @@
    "summary": "대북 강경파 차웨이드, 입장 바꿨다…\"북 비핵화는 달성할 수 없는 목표가 됐다\""
   },
   {
+   "id": "米日は可能で韓米は危険戦作権一つの屋根に一つの家族原則focusインサイド2",
+   "title": "米日は可能で韓米は危険？ 戦作権「一つの屋根に一つの家族」原則 ［Focusインサイド］（2）",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42UnVNSHR4akdVY2k2b3QwS0tzTkY1UHpCV2dxbU5NbTNrV1hrWUFWdmJWcW5NM3BsMVVOVV9UYURTNk1YeHRndFgxalBYeFJrM3l4RFZWdzdiNi1OcXJwWl9IYy1RYW54S3A5bNIBbEFVX3lxTE42UnVNSHR4akdVY2k2b3QwS0tzTkY1UHpCV2dxbU5NbTNrV1hrWUFWdmJWcW5NM3BsMVVOVV9UYURTNk1YeHRndFgxalBYeFJrM3l4RFZWdzdiNi1OcXJwWl9IYy1RYW54S3A5bA?oc=5",
+   "source": "Infoseek",
+   "country": "JP",
+   "published": "2026-12-08T06:02:26.000Z",
+   "fields": [],
+   "summary": "미일은 가능하고 한미는 위험? 전작권 “하나의 지붕에 하나의 가족” 원칙 [Focus 인사이드] (2)"
+  },
+  {
    "id": "제주소녀는어떻게남한을뒤흔든고정간첩이됐을까유석재의악인전",
    "title": "제주 소녀는 어떻게 남한을 뒤흔든 ‘고정간첩’이 됐을까 [유석재의 악인전]",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GVXpBNGhRdnlXYnR3Q3RJLXBlTmw5eW43QUgyX2FJYV9CbWJnQlhrcEt1WFpMNGdGWDkyV3RTdVREV2szXzZIRkFFNFNZV0h6b3NUdVYtb1pLNE1TdXRzazc1dHVzemtneEVjd05VaEtObkswd3BNZnB4blE4NTA?oc=5",
@@ -146,6 +1081,16 @@
    "published": "2026-12-08T05:55:00.000Z",
    "fields": [],
    "summary": "제주 소녀는 어떻게 남한을 뒤흔든 ‘고정간첩’이 됐을까 [유석재의 악인전]"
+  },
+  {
+   "id": "済州の少女はいかにして韓国を揺るがす固定スパイになったのか",
+   "title": "済州の少女はいかにして韓国を揺るがす「固定スパイ」になったのか",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDc2UEhhdWlfUERGZ2J3S3VMS0kxaEFQZ3NvSVh0S1RCa1BPSHhqaHRvVGZIeVhZcW14WGh4V3hkdUItdTdIUkh0OG9xMTh5V3RYeHRzMXhFdXNNdTdfYWxxd3l6ZmdGN015a2V4ZWVidGM0dUhKRF8ycm5QVHdMS1BXWUFKS2c?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-12-08T05:55:00.000Z",
+   "fields": [],
+   "summary": "제주 소녀는 어떻게 한국을 흔들며 '고정 스파이'가 됐는지"
   },
   {
    "id": "무상의료없앤北주민이약직접사는유통망확대",
@@ -201,6 +1146,16 @@
    "published": "2026-12-08T05:39:48.000Z",
    "fields": [],
    "summary": "미국, 국정원장 '북감시국' 방문 부인"
+  },
+  {
+   "id": "韩国人对日好感度543历史新高",
+   "title": "韩国人对日好感度54.3%，历史新高",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRndqUHdXdEJoZlcxUEM4YWtUSjRxVDR3T241LXFUcW9MVFdMckJMeXlINkZ5YVF5am4yRXNkSjViYjZlNlRCOGlwU2QyOXAydEZjNlliVUI4clRVRzUyWUt0TU1JeTNfR282Ty1udFM5amhhVmNQSVBHVW81UnAyUUVWTXdKcEU?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-08T05:35:52.000Z",
+   "fields": [],
+   "summary": "한국인의 일본에 대한 호감도는 54.3%로 역대 최고치를 기록했다."
   },
   {
    "id": "어둠틈타北넘어간무번호판차량들함께만든대북제재허무는中",
@@ -269,6 +1224,16 @@
    "summary": "Slack 채팅이 공개하는 북한 IT 사기꾼의 은밀한 삶"
   },
   {
+   "id": "米国李在明政権との情報共有制限解除へ韓国大統領府発表自主派排除で関係修復か",
+   "title": "米国、李在明政権との情報共有制限解除へ　韓国大統領府発表、「自主派」排除で関係修復か",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSFJnbW9HempMaVliNVc3eEdJaTZrSENpQmdGcDA0bXBsYm9RWEFnWkg4Rjc4ZGlIZ2JIZUNYRVpWWjB1UUNSbFk1MUphNGl5SzA0bXA5ZW1yY2ZfVXBGUGpjeEF6a2h2YU9IdFdnVkw0NTFnYndMeDAwa0dYQ1AtMDBnbmpBbkNTRU0ySnZtdERSd9IBkgFBVV95cUxNSFJnbW9HempMaVliNVc3eEdJaTZrSENpQmdGcDA0bXBsYm9RWEFnWkg4Rjc4ZGlIZ2JIZUNYRVpWWjB1UUNSbFk1MUphNGl5SzA0bXA5ZW1yY2ZfVXBGUGpjeEF6a2h2YU9IdFdnVkw0NTFnYndMeDAwa0dYQ1AtMDBnbmpBbkNTRU0ySnZtdERSdw?oc=5",
+   "source": "Infoseek",
+   "country": "JP",
+   "published": "2026-12-08T05:12:12.000Z",
+   "fields": [],
+   "summary": "미국, 이재명 정권과의 정보 공유 제한 해제에 한국 청와대 발표, '자주파' 배제로 관계 복구"
+  },
+  {
    "id": "北朝鮮が狙う核保有の承認日本の立場はどうなるトランプ大統領に大幅な譲歩の用意はあるか専門家の見方",
    "title": "北朝鮮が狙う核保有の承認、日本の立場はどうなる トランプ大統領に大幅な譲歩の用意はあるか...専門家の見方",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxWnYtMWFNYy1lNGdQZ1ZfVGx2bl85MTY0TWFWN3ZzamtQUHNoOEQ4TTRTT3JwWVVmdEhzXzJ1N1NpVjdCSHozeXpzUE8tWk4xaDBENnJWOXYtODNDQTI4dk5Hc1NJUnFzSXRfeUtB?oc=5",
@@ -319,6 +1284,18 @@
    "published": "2026-12-08T04:47:01.000Z",
    "fields": [],
    "summary": "'화내지 마세요': 한국의 은행들은 무료 달력에 대한 수요를 따라잡기 위해 고군분투하고 있습니다"
+  },
+  {
+   "id": "画像北朝鮮が狙う核保有の承認日本の立場はどうなるトランプ大統領に大幅な譲歩の用意はあるか専門家の見方",
+   "title": "【画像】北朝鮮が狙う核保有の承認、日本の立場はどうなる トランプ大統領に大幅な譲歩の用意はあるか...専門家の見方",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KX1hqdzl5TWpXbHBHcF85ZkFyN0gybkhTY0k4MUZ6MVhVQ1Qzc3FKTXd5Q0VFUU9aTHR2Ni10Wi1odnhnelNvcWhvbE9CbnpJUF8yMzh5T1ZvMWVfMEVETTVtMjlQVUxUZG1XS3ZIZFhDUm03dTlxRlRzQ1g?oc=5",
+   "source": "ライブドアニュース",
+   "country": "JP",
+   "published": "2026-12-08T04:45:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "【이미지】북한이 노리는 핵 보유 승인, 일본 입장은 어떻게 된다 트럼프 대통령에게 대폭적인 양보 준비는 있을까..."
   },
   {
    "id": "exclusivechinaexportsaround75vehiclestonorthkoreainviolationofunsanctionsinjust1",
@@ -400,6 +1377,18 @@
    "summary": "영화 '정가의목장' 언론시사회"
   },
   {
+   "id": "朝批量发射导弹官媒再度沉默",
+   "title": "朝批量发射导弹…官媒再度“沉默”",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMi1hMUNxOEZnZ2dvTXVaQXRuLWZGTUVPUnBMN3RQaGpnZ0xXeE5lbHF3NDJWV1BqdDZxMHk1YWJMZThYQl9ibWF4Y1ZrbG1aNzdqdWVUYUhqX2tWcmlWVWZSWEZneDA3d0V6OHdjSVc0OWJUd3AzUkpYMzZGVWx1a180ZFpxUkxkbTBERXI1MFRrLXpHa0V1cnZEV1NFdmV3?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-08T04:26:10.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북, 미사일 잇달아 발사… 관영언론은 또 '침묵'"
+  },
+  {
    "id": "金正恩氏訪中のタイミングフロリダg20控え重要首脳外交はそれでもチャンス",
    "title": "金正恩氏訪中のタイミング、フロリダG20控え重要－首脳外交はそれでもチャンス",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKUWVvTkNUYUY2eDNPeEpZNjNiYlhEZWxFbEwzZFkxTWR4azdnb1YxUFNpRkV3UHVkU0pHcWlaU1hNaDh4TlV3ZTluRDRRa2s5ZE1mVVV3a05hY1NlcG1YQ1ExcUxWUlVDeU5zaVNLMlFuRm1jTjNj?oc=5",
@@ -424,6 +1413,18 @@
    "summary": "북한, 시민들에게 휴대전화로 군함에 기부 요청"
   },
   {
+   "id": "northkoreanstoldtouseapptodonateforwarships",
+   "title": "North Koreans told to use app to donate for warships",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdkRKQnloTnFpTFdQRmJ5VFdzT1U3aEEtY1dpQmtxcVdmcVpCXzluUkV3SWxLUjNCSnhEb25aT29RRWFsWk5kRnlLUDM5dXNYSnRnbXVTd2RES2c?oc=5",
+   "source": "BBC",
+   "country": "GB",
+   "published": "2026-12-08T04:19:33.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 군함에 기부하려면 앱 사용하라는 지시 받아"
+  },
+  {
    "id": "청양중체험으로배우는평화통일교육운영",
    "title": "청양중, 체험으로 배우는 평화·통일교육 운영",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMQ0NESjFzV2tDc2FZVWpBZUc3b2R6YjJISHBuc2dKalZ4ZnIxUUhpbXF3QkRqcUlHZ0dCenRnS2pNaUdRUXNqMUZIejdvVHVjN1M3Ty1FOW1CTG9BWjRpaGlucXI2VjZYSWJCZnQ3cw?oc=5",
@@ -446,6 +1447,16 @@
     "society"
    ],
    "summary": "하나원 화천분소, 기능 전환 앞두고 지역주민과 김장 나눔"
+  },
+  {
+   "id": "视频王沪宁陪同朝鲜最高领导人访问丹东8cdf4d76f9754e148a9373ff2da72aabmp4",
+   "title": "[视频]王沪宁陪同朝鲜最高领导人访问丹东[8cdf4d76f9754e148a9373ff2da72aab].mp4",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX1hQWVRMYmZuMVA5NW9lZmx2SnZvLXJpVm1NeW5tR3pBN2Qyb0wtQ3hFM2lzYzZ0ZEdFa04zZG5ONF9QSXdlOXkxaVFVWnJRVDJsM1pOZGptZUU1aWx1amhRb014bDhfWTI1bVhwWm44ZEJ5c1UxN09hWFVYX0swTUx2ZTQ5bjZKYmZwY1RCVVFPaUZES1VLZQ?oc=5",
+   "source": "政协网",
+   "country": "CN",
+   "published": "2026-12-08T04:15:01.000Z",
+   "fields": [],
+   "summary": "[영상] 왕후닝이 북한 지도자와 함께 단둥을 방문했다 [8cdf4d76f9754e148a9373ff2da72aab].mp4"
   },
   {
    "id": "北朝鮮人権侵害問題啓発週間",
@@ -500,6 +1511,18 @@
    "published": "2026-12-08T03:33:49.000Z",
    "fields": [],
    "summary": "[#张佳宁아바타 변경#] #张佳宁님의 아바타는 한복을 입은 애니 이미지입니다# 최근 배우님이"
+  },
+  {
+   "id": "俄罗斯计划再从朝鲜征召5万名军人参战泽连斯基",
+   "title": "俄罗斯计划再从朝鲜征召5万名军人参战—— 泽连斯基",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORXpqWkRoNDZzai1jZF9IZGxWeGFWRzlqWl9oTUhRQlQ4ZTdIRVZVWjJsbFRuc2tGaVpmeFlQa2lTRE1GMVZWb0haQ3YxUV9ieV9HZE1GYVZsOExhYzF1UUJUR21RRHhVMEtNN0ZBUWtVV3RBdjd1MlZLdC1ZYlYxZXBuSXpVNHd6dXBibGkxeExZSkE2RUV6eXMxR0dpOGtfRE9fLUFIaFNHUE53?oc=5",
+   "source": "UA.NEWS",
+   "country": "CN",
+   "published": "2026-12-08T03:31:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "러시아, 전쟁 참전 위해 북한군 5만명 추가 모집 계획 - 젤렌스키"
   },
   {
    "id": "평양포커스김정은방중출발부터귀국까지총정리",
@@ -595,6 +1618,16 @@
    "summary": "【와카야마현 지부발】일각도 빠른 납치 피해자 전원의 구출에～북한에 의한 일본인 납치 피해자 가족 지원에의 서명 활동·캄파 활동을 실시"
   },
   {
+   "id": "トランプ大統領政府閉鎖時には韓日やウクライナに出す資金なくなる",
+   "title": "トランプ大統領「政府閉鎖時には韓日やウクライナに出す資金なくなる」",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QUFpReF84S0ZQYklZenpWcW9pVTNoQ0Q1RTdDZnJXbWh3UkNTX2JPT1hvM1pWSmxCd1Nlb0ZMZGpTVGJVUlFxYVNqUmdJSTBPWWswUXBZZVZNalQzc2RmeUUxNW1VQ3k1a0Y3allOU3kxQmxBeGVZ?oc=5",
+   "source": "中央日報",
+   "country": "JP",
+   "published": "2026-12-08T03:07:00.000Z",
+   "fields": [],
+   "summary": "트럼프 대통령 \"정부 폐쇄 시에는 한일이나 우크라이나에 내는 자금 없어진다\""
+  },
+  {
    "id": "цтаксекретарьцктпкчоенвонпоздравилмедведеваспереизбраниемвер",
    "title": "ЦТАК: Секретарь ЦК ТПК Чо Ен Вон поздравил Медведева с переизбранием в «ЕР»",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTHlaSG93YlVFdTJFcWlTd0VWaUZoNEV0Z1hqbnRGSnFrMnZ6TVlLTm9WMTNyYURGeVZCV3FLaHFQcDdpR3dKZjNUZEZrSVpLVEFWYi1TelR5TXgzWHhYdkFrUWVscmlOZlJQQkUxSG1xRkRVV1hIS3pGZ0c0MmlKV2xBb3VmcVJpbjVsWmRiclN6RHl1Vkt6VkFiSXg0TDVSMjNfYmZNVjAyQWdraVFaVWNIVEpLOTg?oc=5",
@@ -685,6 +1718,16 @@
    "summary": "[영상] 이걸 이렇게 놓쳤다고?…북한 태권도 '단독등재' 전말"
   },
   {
+   "id": "fort兑kpw将forta转换为朝鲜元实时fort兑kpw价格mexc",
+   "title": "FORT 兑 KPW：将 Forta 转换为 朝鲜元 | 实时 FORT 兑 KPW 价格 | MEXC",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwQTh3M3VTRGpiVGlpUlpyZkFyaXhWNVIwd0w5ZTdFVTlvREF3ZVdPRDYwaW5zRVNRczdoNXA3OFJSZmVBRTBfNEVsNG5tSXZaSDBaNUJn?oc=5",
+   "source": "MEXC",
+   "country": "CN",
+   "published": "2026-12-08T02:48:45.000Z",
+   "fields": [],
+   "summary": "FORT를 KPW로 변환: Forta를 북한 원으로 변환 | 실시간 FORT to KPW 가격 | 멕시코"
+  },
+  {
    "id": "북한만화영화다람이와고슴도치14년만에신작방영",
    "title": "북한, 만화영화 '다람이와 고슴도치' 14년 만에 신작 방영",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05bXhucTR0d0NFaWhmMVlScHZtcDFoRGoyVFlqT1Zxemh6Z1BJZS1KcHdfTF9EVktYeFBFR3M3YlR0bU5IZ2NMS2Y4WHNFWE43Y1M4cnR0MXRnOW5sT1JWdtIBYEFVX3lxTE05bXhucTR0d0NFaWhmMVlScHZtcDFoRGoyVFlqT1Zxemh6Z1BJZS1KcHdfTF9EVktYeFBFR3M3YlR0bU5IZ2NMS2Y4WHNFWE43Y1M4cnR0MXRnOW5sT1JWdg?oc=5",
@@ -695,6 +1738,16 @@
     "society"
    ],
    "summary": "북한, 만화영화 '다람이와 고슴도치' 14년 만에 신작 방영"
+  },
+  {
+   "id": "britishambassadortosouthkoreasaysrussiaisnotafriendofsouthkorea",
+   "title": "British Ambassador to South Korea Says Russia Is Not a Friend of South Korea",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2Yya0JtS3p2LTE5MXpYV2o3T1U5TDNFZ2JKUWZuX0xKcS1HYU5kb2VWTkpFY1ByT2dsNlVLWFJtXzBsc0tnVjY3M05ESEEzQzBacnJERXR5OVIwLVNBUlV0cXRCazlmZE90Y0lGbXljSjJsVHBHeU5wdV9kZElyU1Q1M2U?oc=5",
+   "source": "조선일보",
+   "country": "GB",
+   "published": "2026-12-08T02:37:30.000Z",
+   "fields": [],
+   "summary": "주한 영국대사 “러시아는 한국의 친구가 아니다”"
   },
   {
    "id": "леопардзамеченугостевогодомавзаповедникеприморья",
@@ -916,6 +1969,18 @@
    "summary": "북, 군 고위인사 조정…박정춘 복직·국방부장 해임"
   },
   {
+   "id": "朝鲜劳动党领导层过半数换代2号人物崔龙海卸任",
+   "title": "朝鲜劳动党领导层过半数换代…2号人物崔龙海卸任",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnR3LXA0VGM3Wlk2OWxidm0wdENRVHo5b2cwSDZOYzJWY3lqQWRfYWtFTkwta0FnNmRTNDF3WExETVAwdUtrVlByYXJBenRHZEE4cldlNE9IY1kzcld4UW9qeV9tZG5LNm1vWGlfS1dCQUlXNlR1YXladDZFLXYtOTZaOGxUa3QzOEs4ajc0SUI2V0dtOVlFZXowbHAxQ295?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-08T01:17:10.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "당 지도부 절반 이상 교체…최룡해 2인자 사퇴."
+  },
+  {
    "id": "娘ジュエ氏のスキー姿はなぜ放送された金正恩体制15年の後継不安",
    "title": "娘ジュエ氏のスキー姿はなぜ放送された 金正恩体制15年の後継不安",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzbThnb1pyRE9PQ183WWs5LTUxZTVJc1Z4bW1ob0hZNVFSLWpqX25IYzZWWjk0RTF0a0dNMkI0MW1LS3NKaHJTQVlkdnc1cmh3UHZudWgyTEZEZnRheFJfQ04wZFJhRTA?oc=5",
@@ -948,6 +2013,16 @@
     "security"
    ],
    "summary": "북한의 '민족의 목소리' 리춘희는 입만 열면 미국과 한국을 불안하게 만든다. 그녀는 어떻게 김 장군이 가장 존경하는 여성이 될 수 있는가?"
+  },
+  {
+   "id": "暗号資産盗難に北朝鮮が関与米ｆｂｉ発表バイナンス",
+   "title": "暗号資産盗難に「北朝鮮が関与」 米ＦＢＩ発表、バイナンス",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84WU9adUh4MmFTYWF2OHRUZmw1Y1dNdTBmWEY2Tk1JbTV2aERBbHB3QmY1U2o1Z0ktazhUcmZPRkFNNXZLbXNwWWVlTzMtQXZLOXZSQzZZeGVnN2hHQl93d3NoZUxFeU84TGdfNnE1M0N0ZDg?oc=5",
+   "source": "山陽新聞",
+   "country": "JP",
+   "published": "2026-12-08T01:01:23.000Z",
+   "fields": [],
+   "summary": "암호화 자산 도난에 \"북한이 관여\"미 FBI 발표, 바이넌스"
   },
   {
    "id": "youthleagueordersendtotokenmutualcriticism",
@@ -986,6 +2061,19 @@
    "summary": "한국의 전장에서 적군이 서로 싸우도록 지휘한 사람은 특별한 영웅이다!"
   },
   {
+   "id": "金正恩6月25日参观打击韩国用的新型火箭炮和导弹试验称要让敌人处于恐惧中",
+   "title": "金正恩6月25日参观打击韩国用的新型火箭炮和导弹试验…称“要让敌人处于恐惧中”",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY3hwcUdKVnpBTjRkZ01wSGkwYlVXS1l1cFFYal9FM1hHazRsa0RwSHpZd0dBS196VU1Ib2tQQ2xUbzFWZGRNMDA0dF9JT1RvZXRpcWhxcVpZZVVpQTRNd0Y4NHNEam1jSHFNVXJ2THNpUVY3YVFNR1JoUGVTVm95T1hnaDhfdm91TlVINXZ3?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-08T00:44:15.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 6월 25일 남조선 공격에 사용되는 신형 로켓발사대와 미사일 시험장 참배…\"적들을 공포에 떨게 해야 한다\""
+  },
+  {
    "id": "prayingisacrimeinnorthkorea",
    "title": "Praying is a crime in North Korea",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzS2V1R2R2U2hsVS10QTJNWDZhaHVNWERjbm5DZ3F2a2FmTWUtakZvaFBxeFZBQlJzcU1xbktxYm53cHZKb2dBUnJqeDBuY3lFSFgyam9wTzRCcHg5ZG1haXR6dXdMdkpNNk02VFc1VElRZw?oc=5",
@@ -994,6 +2082,18 @@
    "published": "2026-12-08T00:36:53.000Z",
    "fields": [],
    "summary": "북한에서는 기도하는 것이 범죄이다"
+  },
+  {
+   "id": "北朝鮮が弾道ミサイル発射日本のｅｅｚ外に落下か",
+   "title": "北朝鮮が弾道ミサイル発射 日本のＥＥＺ外に落下か",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YMXhsSXRoSHU1RFZuWUZDdXpZWFBlbjlCcFRFcWNsUjliRjMxZEMyc1o4Q1NIU0t3RmFZbDhkRmlXdzFNNDY2dWlSQlhmcWo4S3VWdkhkR2ltU3FiSE04STJ1V2EwbFhWSlo4?oc=5",
+   "source": "山陽新聞",
+   "country": "JP",
+   "published": "2026-12-08T00:32:15.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 탄도 미사일 발사 일본의 EEZ 밖으로 떨어지는가?"
   },
   {
    "id": "xicouldconveyviewsofnkoreanleaderkimtotrumpatg20summitinmiamiusexpert",
@@ -1018,6 +2118,40 @@
     "security"
    ],
    "summary": "북한, 군함건조의 자금을 조달하기 위해, 국민에게 기부를 요구한다"
+  },
+  {
+   "id": "northkoreau19northkoreafootballnationalteamgamesstandingssquadandstats",
+   "title": "North Korea (U-19) - North Korea Football National Team - Games, Standings, Squad and Stats",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wWEI5aU8walBRTjdSSmxoNHozT1NkZTJsY29NNU1WbzVVSU5feXZjUU5sRENHeE5Yb3pOV2FhNk5wUWVsYUtUb29nYWg0VnhCVi1IdHZGT291ZDlPd0VSQVptUndMU0NqU0s0clhzRnZBYXF2UGxYSVVR?oc=5",
+   "source": "playmakerstats.com",
+   "country": "GB",
+   "published": "2026-12-08T00:04:23.000Z",
+   "fields": [
+    "society"
+   ],
+   "summary": "북한 (U-19) - 북한 축구 국가대표팀 - 게임, 순위, 선수단 및 통계"
+  },
+  {
+   "id": "キムジュエスキー姿が映す金正恩体制15年の後継不安",
+   "title": "「キム・ジュエ」スキー姿が映す 金正恩体制15年の後継不安",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Kdi1aWk1kdW1mUG9lb05uM1JXZTktbkRoTU5hdWZMdlFMVTUwczBPR3plbnlTZGhkbVRpM1ZmeF9FUFkyclMxVlVJVjBXNzcxV2t2UlJ3M2RvUzltem14NDgzei1Mdw?oc=5",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-08T00:00:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "'김주애' 스키 모습이 비추는 김정은 체제 15년 후계 불안"
+  },
+  {
+   "id": "usintelligencesharingwithsouthkoreanearlybacktonormal",
+   "title": "US intelligence sharing with South Korea nearly back to normal",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFpXaGthUWRyTUphMHVjQVV4NHNDSGo0aHJOZWVtRFRYOE5lVWQycWwyWEZPX1o4M05TMWR2aXN3U1BzenFKcllla1lXXzdmdUpER1R5TVBLRk12N25zb2tVUGdLSG1jbS1XRXdpbER1Q1lwcEl6a3ZLX2FBUDkyZ2tUaXg3MUs2MDVueW1NU1dfd1lhaTNGSjdwbDlmRVdMMXFN0gGjAUFVX3lxTE54Wldoa2FRZHJNSmEwdWNBVXg0c0NIajRock5lZW1EVFg4TmVVZDJxbDJYRk9fWjgzTlMxZHZpc3dTUHN6cUpyWWVrWVdfN2Z1SkRHVHlNUEtGTXY3bnNva1VQZ0tIbWNtLVdFd2lsRHVDWXBwSXprdktfYUFQOTJna1RpeDcxSzYwNW55bU1TV193WWFpM0ZKN3BsOWZFV0wxcU0?oc=5",
+   "source": "Social News XYZ",
+   "country": "GB",
+   "published": "2026-12-07T23:51:12.000Z",
+   "fields": [],
+   "summary": "미국과 한국의 정보 공유가 거의 정상으로 돌아왔습니다."
   },
   {
    "id": "北朝鮮金正恩総書記米朝交渉なしで核と体制維持を模索韓国の研究機関が分析",
@@ -1127,6 +2261,18 @@
     "economy"
    ],
    "summary": "[사설] 'AI 몬스터 해커' 등장, 가장 관심 있는 건 북한이다"
+  },
+  {
+   "id": "зеленскийсообщилопланахрфпривлечьеще50тысячсолдатизсевернойкореиинапомнилороссий",
+   "title": "Зеленский сообщил о планах рф привлечь еще 50 тысяч солдат из Северной Кореи и напомнил о российских дронах в десяти странах",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85dkpWWmlRajhsVHloMllKWU5pSjdQenQyaGxzS214djdhZnY4OEtJczd6UTNMNkdCbHdoS2hISGY4Wnk2dDBvNS1KbGptd2FLS1RZSHlRT2VCdw?oc=5",
+   "source": "NEWS.PN",
+   "country": "RU",
+   "published": "2026-12-07T22:53:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키는 러시아가 북한에서 추가로 5만명의 군인을 모집할 계획을 발표하고 10개국에서 러시아 드론을 회수했다."
   },
   {
    "id": "shoefactoriesselldirectandworkerslosealifeline",
@@ -1251,6 +2397,18 @@
    "published": "2026-12-07T22:10:00.000Z",
    "fields": [],
    "summary": "G20서 北 문제 테이블 오르나 … 빅터 차 \"中, 북미 가교 역할\""
+  },
+  {
+   "id": "めぐみさん拉致１５日で４９年早紀江さん１回でも会いたい",
+   "title": "めぐみさん拉致、１５日で４９年 早紀江さん「１回でも会いたい」",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmxJUWk1MERaSmhvdElDYXQ5Q0d6d29pc0wxWDJySUpGMGVETUJrZ1Vtd3lPU2V3QVZKblIyTkNWd0tWNnZKS0pxUlZ2bjFTdHdsaHVUSXBnbW5peGZPZDBVX3F5THQ4NlI4akhYb0NoejJNdnVtaHZkcHVxNjZUbmJwUF9OZlpmNUE?oc=5",
+   "source": "山陽新聞",
+   "country": "JP",
+   "published": "2026-12-07T22:09:27.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "메구미씨 납치, 15일에 49년 사키에씨 「1회라도 만나고 싶다」"
   },
   {
    "id": "苦しみ共鳴してくれた北朝鮮拉致被害者の家族が帰国",
@@ -1452,6 +2610,16 @@
    "summary": "빅터 차 “미중, 이달 G20에서 다시 북핵 문제 논의할 것”"
   },
   {
+   "id": "俄造炼油厂朝产燃料",
+   "title": "俄造炼油厂，朝产燃料",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFNyM3FJci1YMjQ2UmpXdzBzdVhWVkluSmNjV2RBRHd2TXU1TDloQUQ2UlNHUHJvbnU0bDB1enYwLUFDZTV6cDlkUGxwNW1KdllKVENxZTRnVXZvT0RITGVBUjRQbm5ZX0hyY3NoamVjeDhUbFRSeVFNY1U1MDd1UzA2c1lMZ0E5TXA4bkJfTk9ENTZ1eTM5eUE1ZmpUcGgz?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-07T21:30:25.000Z",
+   "fields": [],
+   "summary": "러시아제 정유소, 북한에서 연료 생산"
+  },
+  {
    "id": "opinionfromshenzhentopyongyangatestforeastasiasuneasypeace",
    "title": "Opinion | From Shenzhen to Pyongyang, a test for East Asia’s uneasy peace",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2o3WEFyOVBrb0VzR3U2R3MxUm15cHBKT1NsVHFja19tQWdYMjhMWFM4dWVUaWllN0I0T0EtT0JCRERHR2NyVzN5RmI2LWRHb1puWUF5RE5ObFMyQTRnR1doUUMzeGg5Q0VzSng5WlNrWi1keFdFWnp0MEphQmR0T1BzaVB1M3IwaU1hd2RkQzRFMnpQNy1nNWdubEZNelY1QU12VFlLZmfSAagBQVVfeXFMTWNqN1hBcjlQa29Fc0d1NkdzMVJteXBwSk9TbFRxY2tfbUFnWDI4TFhTOHVlVGlpZTdCNE9BLU9CQkRER0djclczeUZiNi1kR29abllBeUROTmxTMkE0Z0dXaFFDM3hoOUNFc0p4OVpTa1otZHhXRVp6dDBKYUJkdE9Qc2lQdTNyMGlNYXdkZEM0RTJ6UDctZzVnbmxGTXpWNUFNdlRZS2Zn?oc=5",
@@ -1498,6 +2666,16 @@
    "summary": "이일규 전 북한 외교관 “김정은 국빈 방중, 대미 협상력 강화 포석..북한, 유엔 기구 복귀 위해 물밑 접촉”"
   },
   {
+   "id": "朝鲜领导人来华是要做3件大事",
+   "title": "朝鲜领导人来华，是要做3件大事！",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vendTdndvVG8yQWx5ZnRmWHRZUE9TQU1OSnNEWDdjYjkwTUtqWkxRUDhaemVoZnNNckhybF9aMzNndEUwSlhScEk4MEd2WGFlN3FB?oc=5",
+   "source": "网易新闻客户端",
+   "country": "CN",
+   "published": "2026-12-07T21:19:10.000Z",
+   "fields": [],
+   "summary": "북한 지도자는 세 가지 중요한 일을 하기 위해 중국을 방문했습니다!"
+  },
+  {
    "id": "북한it전문가들캐나다를노린다",
    "title": "북한 IT 전문가들, 캐나다를 노린다",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BZktYOTk5VGlFWmYzVFVRbmF5MXVjeHVGck9BcTExbjVYdGpoWExHaXpxOExwcndMYV9lM1hIQzhlR1B0SUs3alZfQjdydmxnV2tv?oc=5",
@@ -1542,6 +2720,16 @@
     "women"
    ],
    "summary": "중국에서 북한 여성을 '이중 착취'… 더욱 강해지는 핀하네 구조(고영기) - 전문가"
+  },
+  {
+   "id": "国足亚运队逆转朝鲜边路防守和机会把握亟待提升",
+   "title": "国足亚运队逆转朝鲜，边路防守和机会把握亟待提升",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5HQlo2QlVWOGdGSmVGR21za21TTWE3X0hSSUZpVlZqTDFZbG8yUlVLcTFoSUE4TGVNRjBRNDg5bXhmQ3lNMjN4X19Kc2hfM0R1QnNj?oc=5",
+   "source": "网易新闻客户端",
+   "country": "CN",
+   "published": "2026-12-07T21:09:22.000Z",
+   "fields": [],
+   "summary": "축구 국가대표팀 아시안게임이 북한을 역전시켰는데, 윙어 수비와 기회 포착 개선이 시급하다."
   },
   {
    "id": "政治家の思い出作りと核兵器について7338",
@@ -1823,6 +3011,18 @@
     "women"
    ],
    "summary": "북한, 미혼여성은 국영기업에서 일해야 하기 때문에 시장 장사 금지 - DailyNK"
+  },
+  {
+   "id": "pyongyangwarnsofretaliationagainstwashingtonandseoulsdrills",
+   "title": "Pyongyang warns of retaliation against Washington and Seoul's drills",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNk8tR2ttMHplOEZnS3lkb0hlbk9oU08wRzhsVjJ2YlhyYkt5TnZIdWtNQm40UEhBY08xSnpkUWpoWXYwOFh6WTdvVEdWdUVCMXU1U3pSU2RTNTJqUFluR19UeFRQcDFXOER6YUN0eTN3MU80S1ZieVBNeWZLbi1YUlo0VzdvZkZaYVhiSTFMdkVzcW1WTnRpTHFweFJzZDFZWXFmX0NjWTNFWGxrWFM0dGVrd2FObk1PSG1MS21nY3M?oc=5",
+   "source": "Bota Sot",
+   "country": "GB",
+   "published": "2026-12-07T18:29:41.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 미국과 한국의 훈련에 대한 보복 경고"
   },
   {
    "id": "xicouldrelaykimsviewstotrumpatmiamig20usexpert",
@@ -2136,6 +3336,18 @@
    "published": "2026-12-07T15:55:00.000Z",
    "fields": [],
    "summary": "잇따르는 한준호씨의 허위설명…"
+  },
+  {
+   "id": "northkoreaholdsmilitaryparadedisplaysnewintercontinentalmissile",
+   "title": "North Korea holds military parade, displays new intercontinental missile",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQXRnN1hGNldkRjhBcGZPU1NkOF9JUmdtRDRsdllXX29majdaUFVaaTA0anJiQ2VULTZ4dWN0N2ZLX1JvRGRmQnNIN1didEp1QVF0TzRTN2ZGU1U4MEV6c3ZCWVJjcXBxZWFCT1FOaDZPVFJjV1lTZUM4N1ZrV3pXSlpXTkVNM1cxWWI0dkl6V0ZrSTNfYzlheFI1dUh1dUxiUGFmU0sybGdMRFJIbFpRdGNXSlpRMW1BN3ZoMQ?oc=5",
+   "source": "Bota Sot",
+   "country": "GB",
+   "published": "2026-12-07T15:51:07.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 열병식 및 신형 대륙간탄도미사일 공개"
   },
   {
    "id": "국정원김주애오빠있어도북한후계자될상황아냐",
