@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,29 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.3390/su182312477",
+   "title": "Niche Breadth and Profile Similarity of Ecotourism Development Conditions on the Chinese Side of the China–North Korea Border",
+   "authors": [
+    "Guangyi Jin",
+    "Xuanyang Gai",
+    "Yuanyuan Li",
+    "Ri Jin"
+   ],
+   "date": "2026-12-06",
+   "venue": "Sustainability",
+   "countries": [
+    "CN"
+   ],
+   "lang": "en",
+   "topics": [
+    "economy"
+   ],
+   "url": "https://doi.org/10.3390/su182312477",
+   "source": "openalex",
+   "added": "2026-12-09",
+   "titleKo": "중국-북한 국경의 중국 측 생태관광 개발 조건의 틈새 폭과 프로필 유사성"
   },
   {
    "id": "doi:10.1142/s3082866x27500023",
@@ -807,6 +830,27 @@
    "titleKo": "탈북여성의 PTSD와 DSO 증상과 신체증상을 연결하는 심리사회적 경로"
   },
   {
+   "id": "doi:10.31780/jpu.2026.16.4.99",
+   "title": "Continuity and Changes in North Korea’s International Human Rights Discourse : Mutual Support between North Korea and Russia at the UN General Assembly, 2012-2025",
+   "authors": [
+    "Jeonga Moon"
+   ],
+   "date": "2026-11-01",
+   "venue": "Journal of Peace and Unification",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "humanrights",
+    "politics"
+   ],
+   "url": "https://doi.org/10.31780/jpu.2026.16.4.99",
+   "source": "openalex",
+   "added": "2026-12-09",
+   "titleKo": "북한 국제인권담론의 지속성과 변화 : 유엔총회에서 북한과 러시아의 상호지지, 2012-2025"
+  },
+  {
    "id": "doi:10.1016/s0140-6736(26)01482-0",
    "title": "North Korea's health revolution in its 2026 medical journals",
    "authors": [
@@ -846,6 +890,27 @@
    "source": "openalex",
    "added": "2026-11-28",
    "titleKo": "북한 안보위험과 한국 증시 대응: 글로벌 불확실성과 시장상황 비교 분석"
+  },
+  {
+   "id": "doi:10.31780/jpu.2026.16.4.61",
+   "title": "Rethinking North Korea’s Role in the CRNK Triangle: Towards a Concept of Sanctions-Evasion Interdependence",
+   "authors": [
+    "Hyeyoung Michelle Na"
+   ],
+   "date": "2026-11-01",
+   "venue": "Journal of Peace and Unification",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "url": "https://doi.org/10.31780/jpu.2026.16.4.61",
+   "source": "openalex",
+   "added": "2026-12-09",
+   "titleKo": "CRNK 삼각지대에서 북한의 역할 재고: 제재-회피 상호의존의 개념을 향하여"
   },
   {
    "id": "doi:10.37547/tajpslc/volume08issue11-04",
