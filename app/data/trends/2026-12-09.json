@@ -2,6 +2,1341 @@
  "date": "2026-12-09",
  "items": [
   {
+   "id": "смисевернаякореязапустиланеопознанныйснаряд",
+   "title": "СМИ: Северная Корея запустила неопознанный снаряд",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3VLOUxvanlweEVEWmY1Z3dRcDhPRUR0d1hSa0s2dF9DYi1CcWpGdTNsQjBUaHdxUjZqZFlSLWxYV1ZoQjY3bzcwQkFyTVl3VHFNOGVHanF5Yy15cTlIZ0sta2JGZDhEc0U5UGFTR21falZXQlNhRWNaMWgwUE81bFZpRE5Tcnd2MmVuTlNnbDFKRXpCNk1Gdw?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-09T11:55:41.000Z",
+   "fields": [],
+   "summary": "언론: 북한이 미확인 발사체를 발사했다"
+  },
+  {
+   "id": "trtworldnorthkoreafiresmultipleballisticmissilestowardsseasouthkorea",
+   "title": "TRT World - North Korea fires multiple ballistic missiles towards sea: South Korea",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5IQU90VUk0TmdkM2hfa0xsMTB1SnlNV3lpUnpfUTdGMU9fN2JKVW1nRTBEaXhKZnZRWlZF?oc=5",
+   "source": "Howl.Link",
+   "country": "US",
+   "published": "2026-12-09T11:41:19.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "TRT World - 북한, 해상을 향해 다수의 탄도미사일 발사: 한국"
+  },
+  {
+   "id": "hedgehogsandhandgrenadesnorthkorearebootschildrenscartoon",
+   "title": "Hedgehogs and hand grenades — North Korea reboots children’s cartoon",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdWQzam1LNnN1WTZPU0Z2QW5XanVBNVE1c0UzLUxKWFN3aWlrTGlvcENPcjZHWEpRcVpGT2FYbnNrakZUOHRfMDFFX29jd2lMM2hxMFREcVhtWER4ZmdSRlI5ZWQtWmNreG1JZmtQZ05XeGFRenA4SWpILTI4b3ZFNXVXZEd5S193RHNaeU1wbUFFWnFC?oc=5",
+   "source": "The Times",
+   "country": "US",
+   "published": "2026-12-09T11:36:03.000Z",
+   "fields": [
+    "youth"
+   ],
+   "summary": "고슴도치와 수류탄 - 북한이 어린이 만화를 리부트했다"
+  },
+  {
+   "id": "northkoreafires20thballisticmissileofyearaftertrumpmeetingoffer",
+   "title": "North Korea Fires 20th Ballistic Missile of Year After Trump Meeting Offer",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFQ3ajg1ZWJYU0FUQnRzendObWtvYlFRVVJNa0pqTjdsOElrMWJOalFzSTVjMU1sRGRhcEM0b3RlcUtGMkxNTEZ2b0RDcVAzYkM2bV9hUmxZd0lQOXBlZTJ3VU1LX0g3QUROUVItdHpOLU93TTBwZ2xJR0g2bXROTWFTN25FUmR4?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-09T11:33:18.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한, 트럼프 회담 제의 이후 올해 20번째 탄도미사일 발사"
+  },
+  {
+   "id": "northkoreaturnstocrowdfundingforwarshipconstructionprogram",
+   "title": "North Korea turns to crowdfunding for warship construction program",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGFCQ1ZfWURqOHFleWhxaWw0bDhUVnhFSFB4M19mSHFOSmtoZnpETnYwMGVFX3BOSWtHaXRWZE1wYU9ITlpHdmFkc0p1bk5RQTlvUjZiVG9TRHNKM3JOQk8xN2trN3RTRFNtRmJ5OVNWcW50dnRiVEY0eFEwcnRrRnFFNnJOSkNDM2d0a2hyNEpuZDM0VERUSUpwcGtCb20tWGpOOWY0d3BhM3VPNmdYS3ZNcHlsYnFfN1E?oc=5",
+   "source": "巴士的報",
+   "country": "GB",
+   "published": "2026-12-09T11:32:22.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 군함 건조 프로그램 크라우드펀딩에 돌입"
+  },
+  {
+   "id": "金正恩访华刚结束即发射导弹朝鲜40天来首次试射韩日美紧急联动应对",
+   "title": "金正恩访华刚结束即发射导弹——朝鲜40天来首次试射，韩日美紧急联动应对",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNRG5PLTh6d1NoanB6eVE1NlVfUFBqVlowRngtb00zQ1JORjhTd3NqWUVtUVlfUE9BUWdESGRIdTcxa0JZNHg1YUZ5b2dBUHZ4eVl3Vi1mU1ZXcUpKUnZuYXd0N0h0anNYM1lPYWw2OU1YOUMzLW93QlZoN1NsMHNGbVZ0a3psc0twMnFSbGVsLVhEM1JvenpsTWU5V3d5YndMOHlSQXVCNDNVb0JFekpwdEY1Y3RPQlprYTNjSkN1SE9YRzdwTWxMZlJTb3E4RElsc1lDMHRaZmNUVU0yMXN1Q3F4eDRKUkphSUdDcmhxODR0SmpMQ3NWbW5LMmM3VTQ0YVpZOVA5QjhPTEViMVk5U205N2daN1J1NnRTNmV0dWR4UdIBogJBVV95cUxOYU8tVXFqdmx2Q256VWRzcmZpemRUTG5MeThNbFBkaUp6R3FybmRFbFhsOVNraERCdUNlblZfeDRkVXdCMVJRT1lsSUp3Ym9OOU52aVE4ZXFTTVlHazFSUnJQWDJIbjhscThDNjZudzA3eURZS3Iya0Z1d1h2WXFLYjRYQWF6Tkx4RVR3aW50aU5lcFRDZ2dXTmZCTTdoRVQwR0NfY2JRQUxFdWlqZTRpamdnaEl5cTRXdnllVWNsTDcyeWpCV29SalotNkR3UFNWeFluaWV5QnVQRnBqUlRoc2ROazZpcFpUeG9WTmRvcnQwdEtkRUZuZlcybWdnekdqd2VBcHhVMk5zbWdDZmszbW1aVmJCQjdCV09Cdkctb1MtUQ?oc=5",
+   "source": "DW.com",
+   "country": "CN",
+   "published": "2026-12-09T11:32:18.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은 방중 직후 미사일 발사 - 북한, 40일 만에 첫 시험발사, 한·일·미 공동 긴급 대응"
+  },
+  {
+   "id": "消息金正恩寧願睡火車也不住中方賓館",
+   "title": "消息：金正恩寧願睡火車也不住中方賓館",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WZVAtMTBvLWdxWXhwQ3BCVXYtSmM2dTNEeDJuVkxjcURRY0d6OHhWX0NJUl81aWtLTEF4cVdRVkQya2I0WVBrSV9fclVQT2lJcGR1NzhhWFE2MC1oaEZjOdIBZkFVX3lxTE90RExPX1ItRDhuYlpOSGpaamRQZEtvb01PY1BLVmlfZGRCSG5EUkZnTUYwRHVnTU0zcXNHYWlTZEd3S1FrRWtYYi0tS2V4Mkd2dzFzanFkRkVGOThJWE84ZWtLZFp1Zw?oc=5",
+   "source": "大紀元",
+   "country": "CN",
+   "published": "2026-12-09T11:24:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "뉴스: 김정은, 중국 호텔에 묵느니 차라리 기차에서 자겠다"
+  },
+  {
+   "id": "northkoreafiresmultipleballisticmissilesintowaterseastofkoreanpeninsula",
+   "title": "North Korea fires multiple ballistic missiles into waters east of Korean peninsula",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWwzTVlLb0ZFMk1JeEpYTFY4cTFwUFpHUVk0NjAzc2JBQUpxSW03QnVod3UzVnpfc2trblFOX2tCR3VXMlFyWUpUUnVpeU9abkFEa3NvenZnUTJZZHg3NXFmNzVwZ3I0RFluYWlGTVhGR0VoajVVVVdJUE8tSGU1elFjS2l5LW9DVlNRWnNDT09RSkZZc3g3UFJCWEg4bFFybWh1aG12TENUUUotNURoaHF5eHY?oc=5",
+   "source": "联合早报",
+   "country": "GB",
+   "published": "2026-12-09T11:22:10.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 한반도 동해상으로 탄도미사일 여러발 발사"
+  },
+  {
+   "id": "详讯朝鲜发射数枚短程弹道导弹飞行距离超800公里",
+   "title": "详讯：朝鲜发射数枚短程弹道导弹 飞行距离超800公里",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOW84bHIzNWlUSklSUmEyNTNrSDJicDVFLWotTUduaUVhQmpPR3IxRFFUZVJCczZ4RXVBbUlDOGxhZTdEWFdTbURyOFhUMnB4eHkzY2RUWENFQQ?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-09T11:11:15.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "내용: 북한이 비행거리 800㎞가 넘는 단거리 탄도미사일 여러 발을 발사했다."
+  },
+  {
+   "id": "朝鲜向东部海域发射多枚弹道导弹",
+   "title": "朝鲜向东部海域发射多枚弹道导弹",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nOWRHaHkxdXVjUTVfNUdVUVUtRHRsT1NZanhicm5ma1hjbWVUOTN6T1NRRkZqa1hnN1ZXcC1wTHpDd2Z5MU83Z29KY2toMWFpNTVrMTdEMENwdnBmWjVaenoyOG9rZ0FaT29J?oc=5",
+   "source": "联合早报",
+   "country": "CN",
+   "published": "2026-12-09T11:09:52.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 동해상으로 탄도미사일 여러발 발사"
+  },
+  {
+   "id": "kangkumsilsaysnorthkoreadevelopednuclearweaponsforsurvival",
+   "title": "Kang Kum-sil Says North Korea Developed Nuclear Weapons for Survival",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN1NGZmx4V0RzbXY0dGdMOU1HWWhib29sek9wbU80Sm5RMk5kWGp6V19XSktsZG14bmNKMm11NzRqd3BpMHkxREl2TlZjeEswTDJ5UnQ2bFVnNmhLMFlCSWlBUlNVa3R3SDZkeER2YURwM21lR182Y3lUcUJIRkNhZ296YkNrU2Rp?oc=5",
+   "source": "조선일보",
+   "country": "GB",
+   "published": "2026-12-09T11:07:56.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "강금실 \"북한, 생존 위해 핵무기 개발했다\""
+  },
+  {
+   "id": "skoreankorealaunchedanunidentifiedprojectiletowardthesea",
+   "title": "S. Korea: N. Korea launched an unidentified projectile toward the sea",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZGxOQnpwY1VjLTIwLUxpRW1iMUxBdm4ydWg1dFpHMjVZTFNma3pjMzNOTGV2eUFfMXk4eW5GY2Q5Sy03eDFHZmpDT0ZtMU93b3VmYlQ4NEx6c1BuaGx4bmx0WEZGQUxWS1Q1U2FHZklhOWFFOEE3Z2k5YlRDbHAwcHllNWRUbWhyVFNUaHNiRGRTb2VaTGtXbWpZYVgzdVJNc3VvMw?oc=5",
+   "source": "Egyptian Gazette",
+   "country": "GB",
+   "published": "2026-12-09T11:06:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "남한: 북한이 바다를 향해 미확인 발사체를 발사했다."
+  },
+  {
+   "id": "岳健勇准备闹翻但争取不翻朝鲜拥核与大国决断的历史教训",
+   "title": "岳健勇：准备闹翻但争取不翻——朝鲜拥核与大国决断的历史教训",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcVlham9nakFkZHRxZmhYQlFpdUJ6MU9JZnZhTGxkLXNJWVp5ZEVZY28xSGxoRDM0SVdIMEJza0owLUYzaTd3cFNTRDZzM05BaHNhdEROV2YxTWlGOW51NmNpUF9veHFkbWFfUA?oc=5",
+   "source": "联合早报",
+   "country": "CN",
+   "published": "2026-12-09T11:00:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "웨젠용: 빠질 준비는 하되 싸우지는 말라 - 북핵의 역사적 교훈과 강대국의 결단력"
+  },
+  {
+   "id": "康埈荣如何看待习金会再度缺席的无核化",
+   "title": "康埈荣：如何看待习金会再度缺席的“无核化”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqSWM0UVFReUdWVEktRWE5bmo4OVdWYUNrSUY3UzBxMkVFRVNTd3k2UHNnZVNUOFQyeTJDZGltU2wxWTg4aFRpeHI2S0Zva2F3TS1mWTAyTVl5QnBMMWwxY3lNY1VLa1ozc3Q5Vw?oc=5",
+   "source": "联合早报",
+   "country": "CN",
+   "published": "2026-12-09T11:00:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "강춘롱: 시진핑 부재, '비핵화' 어떻게 대해야 할까"
+  },
+  {
+   "id": "northkoreafiressuspectedballisticmissiletowardsea",
+   "title": "North Korea Fires Suspected Ballistic Missile Toward Sea",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xcnY4MUFKSk04QmJuYkdlMTFUWHYxUW9nSWJ3cF8taHQxMGZ1TnprcFA0azhBR1RFTlRwdnF4QS1hdGhnV2FJV1hLVnBvZmZ1VVhYbmlSXzVLWXNVNmZUNkQ3ZF9HY2NUaERidUltanMzOUJvZ2lfdUt4Yks?oc=5",
+   "source": "The Defense Post",
+   "country": "GB",
+   "published": "2026-12-09T10:54:52.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 동해상으로 탄도미사일 의심 발사"
+  },
+  {
+   "id": "northkorealaunchesmultipleballisticmissiles",
+   "title": "North Korea Launches Multiple Ballistic Missiles",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSUFkMnpzS3J6OFhQM3VWajM4R0ZRUlJNTFVPNFRyd3M2Y0lmY0JyLVdJNGFHdXFhNmFDZzktNUdqcmMzTXJBdzJoeFFnVzNIVDFIX1RMRnF0ZkdnY0doTlc0U1BKbHhxNmJwSkw0eEs1dEpnME5RZTF4MWQxc3JjN0JsT1pwcG5TOGtYNU11enk4cE0?oc=5",
+   "source": "News of Bahrain",
+   "country": "GB",
+   "published": "2026-12-09T10:41:41.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 다중 탄도미사일 발사"
+  },
+  {
+   "id": "usnorthkoreatalksremainpossibledespitegapsseoulsspychiefnominee",
+   "title": "US-North Korea talks remain possible despite gaps: Seoul’s spy chief nominee",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDdJMFptOWJHeGhlZEhnQUxNSjhFWGM5NHg4STA3SWtGU1ZpRmlDc3JSMzMxMkVzWTVWTVh1MDk0RzJzX3BVS1k1RUdMcHpXWVd3MUFNRVJ3SGtrM25BYkdCLU9RMEFkX0dBejNiLUQxQS1rVkNmamZvcW41WDRTSWk0VWhjc3JpbEhlQTF0ZEg3WHg4d29FSU5Md3VyWW9USHhBV29BN3VJQQ?oc=5",
+   "source": "NK News",
+   "country": "GB",
+   "published": "2026-12-09T10:41:07.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "격차에도 불구하고 북미 대화는 여전히 가능하다: 한국의 국정원장 후보자"
+  },
+  {
+   "id": "northkorearesumesmissiletestsdaysafterleaderkimsvisittochina",
+   "title": "North Korea resumes missile tests, days after leader Kim’s visit to China",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUHBFUFh1VG9rRExlTXpKR3dGZkxwNmhtYktxVjhRZUI2Z1JEeUlkWGYwdDZTbGR4eFQ1MUxiNkFvazdSTS1kNVFHQ0dabXMteGNfZC10M3o4MGRRM1loMVFnRDJpWG80TXBBY1dkYnZlQnNYbW04eTZBaHJTMnpyZ0IwZ0ZuQW4yb1hGX2NVSUVsREQteGNxaHpHOENKbzZQbTBqWVZDUmNiLXZoQWpBOC1SX2x4Zw?oc=5",
+   "source": "NBC News",
+   "country": "GB",
+   "published": "2026-12-09T10:39:37.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 김 위원장 중국 방문 이틀 만에 미사일 시험발사 재개"
+  },
+  {
+   "id": "northkoreaflarestensionsafterlaunching500milerangeballisticmissiles",
+   "title": "North Korea flares tensions after launching 500-mile range ballistic missiles",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmlPbXBIblB4dWR0UXdMREZybm11aER1ek9CbGVLbG52ZWc5ZEpUU0dzdjY5TlBTTDhuZ3lWN1FiOGJiWlhLTVpXV1hzRng5TmVZeDhSU21MMFBUUVNCVHR5eTBBRUJNZXdmX2tjY2VnRE8zSjNvQkFDZDVHZy0zclBPT2V3SFk3UmJheTlxLWR6ZFlUY1hycEpR?oc=5",
+   "source": "The Independent",
+   "country": "GB",
+   "published": "2026-12-09T10:37:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 사거리 500마일 탄도미사일 발사로 긴장 고조"
+  },
+  {
+   "id": "northkoreafiresseveralballisticmissilestowardstheseadaysafterstatevisittochina",
+   "title": "North Korea fires ‘several ballistic missiles’ towards the sea days after state visit to China",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUDVVQVFUaExpQVNWLTFqVEp1aUtMdmFTVTVUaFZJYU1pNktBalJydUZwcXd2Z2Y0RThYVTRyVFhJd2gzOEZRVjNtR245U0NRLUc2bjE0aFJQWnhWQWc5RGhVc0Q4V2luVzg1YjN5Tk03elRfM19vSzVXZ2hSOG5aRlRuY0xQNHpyVEpDNlE4RFE4UWJEU3FuSw?oc=5",
+   "source": "The Independent",
+   "country": "GB",
+   "published": "2026-12-09T10:28:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 중국 국빈방문 며칠 만에 '탄도미사일 여러 발' 바다 향해 발사"
+  },
+  {
+   "id": "кндрзапустиланеопознанныйснарядвсторонуяпонскогоморя",
+   "title": "КНДР запустила неопознанный снаряд в сторону Японского моря",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBOQXZ2aWs4UjhqZnpDSTJCRVRGcy12aDVNYUVkRHg4Tkg5THZSNEdMZmhubTBXU1Q3a0xSbGphTGR2T3Y1RlE?oc=5",
+   "source": "NEWS.am",
+   "country": "RU",
+   "published": "2026-12-09T10:27:00.000Z",
+   "fields": [],
+   "summary": "북한이 동해 방향으로 미확인 발사체를 발사했다."
+  },
+  {
+   "id": "northkoreafiresmultipleshortrangeballisticmissiles",
+   "title": "North Korea fires multiple short-range ballistic missiles",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlNpS2NFLThZVlJxTFRTb2NWQUtqdUtkZjRrZTFVUGpOYjZPeXd1UDYwbnlKWDd0SEtHYzUyclVKM2pyT3hKcjZnUVBTYWlKOFNDd05TVVVfYjZhbUZPVVl4MjRQUUxtaU10U0FXTFVmWFBxb2ZFVDJsRUJWMUY5Vk9jWlpOZTg1OFYxOEkwSFg2XzZwdk9raGM2LTNLZWvSAaQBQVVfeXFMT0pUOHdseTc1Rk1HaFViWGFKWEtpeU5MbWRvWTM0Tk5rekVvUlNYUndQd3BrNzM0VjJ0QTNQTWl4QlhDdkNKcm92eXh3cDdlbGk2Y0JRS2RGcFVYYmlUZHpSWXZ3MHBFQldjYjRRM2U3elZzQVRJY3NDQ0FFcGQ4TjJ4VUN5aFYxUWJYdklmaXZTZGVWR2t0NWRlZVlJbjFCajk2WEo?oc=5",
+   "source": "Al Jazeera",
+   "country": "GB",
+   "published": "2026-12-09T10:26:45.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 단거리 탄도미사일 여러발 발사"
+  },
+  {
+   "id": "вяпониипосчиталисколькопролетелисеверокорейскиебаллистическиеракеты",
+   "title": "В Японии посчитали, сколько пролетели северокорейские баллистические ракеты",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE55X3Bib2FmMmdfbmxPbC1LYTF5NDhPeElyMkJFcmN2eHF3ZVpFdjlxcGoxYUpvZEVMVmdtWUppVXNXSUtuNmZ3?oc=5",
+   "source": "URA.RU",
+   "country": "RU",
+   "published": "2026-12-09T10:25:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본에서는 북한 탄도미사일이 얼마나 멀리 날아갔는지 계산했다."
+  },
+  {
+   "id": "northkoreafiresballisticmissilestowardeastseaflyingmorethan800kmupdated",
+   "title": "North Korea Fires Ballistic Missiles Toward East Sea, Flying More Than 800 km (Updated)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TSGFGeFEzUmQ5czNDMmc0ZFV1S0pKcXNuV3VZNWRPcVVkMTViODQtYXoxNGJXeXUyWC1jeWVZX0xJdEd2RkZzUjNFUlFxVEVQTnZBUEZnUHIwY3BNUGxyclBKVXg?oc=5",
+   "source": "아시아경제",
+   "country": "GB",
+   "published": "2026-12-09T10:23:30.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 동해상으로 탄도미사일 발사, 사거리 800㎞ 이상(업데이트)"
+  },
+  {
+   "id": "japanslamsnorthkoreaslatestmissilelaunches",
+   "title": "Japan slams North Korea's latest missile launches",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkl4Ukg0SGFBVmR1c29WbFVoRDRRcjZUT3VzREZFT0w2bTE1U09QNW1ESUxQWkx3UkxPREhNZjlpc0c3YTNHV1AweXlaVGU0S3NGWFAxY2Q1Vl9UYU5SaXZDT3FBWlNEYUc3bjRzdXRaUkY5MTRMaVFuOGZUcndPaVhBUEZ4N1BYNTJDa2ZGMXRXMnVmZXp2UlJR?oc=5",
+   "source": "Breakingthenews.net",
+   "country": "GB",
+   "published": "2026-12-09T10:22:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본, 북한의 미사일 발사 비난"
+  },
+  {
+   "id": "northkoreafiresmultipleballisticmissilesaheadofpossibletrumpkimtalks",
+   "title": "North Korea Fires Multiple Ballistic Missiles Ahead of Possible Trump-Kim Talks",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQmpHYnpIMGw1Mnl0c2RiLWl4NThlaHFVZXNpcXpvTkR6Y2NBN180eEtMbmd2d2xHMGlRRmpWbFpVVGpCaDFvekpJZHhYOUVJN3M4c2JGT2dEM0pfeS0zQjgxSjhfbWdLSTdFTklmdmJGUWpwLWNSUmd1dDV0NWJkMk5IMmxJQldydGtwVDJZMktzLW1GendJOHNDQnFhNFpVeGhibkNCVW14NDJCRXhDb0NZNHhpV3hiUGc?oc=5",
+   "source": "Modern Diplomacy",
+   "country": "GB",
+   "published": "2026-12-09T10:19:01.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한, 트럼프-김 회담 가능성 앞두고 다수의 탄도미사일 발사"
+  },
+  {
+   "id": "northkoreafiresmultipleballisticmissilestowardsseasouthkoreasays",
+   "title": "North Korea Fires Multiple Ballistic Missiles Towards Sea, South Korea Says",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OZVJkVTBPdGRXQ0psY0NPZ1lSZU4yWjl0WVdEYzAtTF9TVEw0T09XTThMM0RsdTVIaTdGUTJCVkI1dVBXOTdVdkdBeDFyZU9R?oc=5",
+   "source": "ASHARQ AL-AWSAT English",
+   "country": "GB",
+   "published": "2026-12-09T10:16:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 바다를 향해 다수의 탄도미사일을 발사했다고 한국 정부가 밝혔습니다."
+  },
+  {
+   "id": "кндрзапустиланеопознанныйснарядвсторонувосточногоморя",
+   "title": "КНДР запустила неопознанный снаряд в сторону Восточного моря",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMk9CUDluUXI5dlF3S0ZmUUNtOEk3eVYxTVBrUmFwdjZ5Ul9DRUd3N2ZxdFp0RWVnZzZIOUZ0c212RFB1RjFYY0cyb1JZWS1KZG9WeU1tdE5rMk9mX3B2S2lVTy1lbWdHeWF3TTRQU2NRYzlDcGlQbTRUWlRhWFRsd0hvRlBBZlcwQi1kd01XbDNjdktzSXZmRnZPajR2QnRD?oc=5",
+   "source": "Operativ Məlumat Mərkəzi",
+   "country": "RU",
+   "published": "2026-12-09T10:09:16.000Z",
+   "fields": [],
+   "summary": "북한이 동해상으로 정체불명의 발사체를 발사했다."
+  },
+  {
+   "id": "northkoreafiresballisticmissilesseoul",
+   "title": "North Korea fires ballistic missiles: Seoul",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWnlwelhpQlhCcllGaEFvWEQ1VlNTSGlfazBHbC1xU1VmX0RXRWNyVWZlWlVPZlVleTc4Rm5xNC15ZWRQM3VIdnRDcjNYNldyVk56OUZkRkJ3LXJPRktQZ0dyYjB1NTA1czNBRy02dGNydlZMcVd2TmRKQWRpMm1zVTltMngxVEZobWhMcXotS0pEMUtQSGFjV3lSeFZnUmw1Y0c2TEVxZ2o3cHZzNWJEVk5Ra3p1Wk81SWF0TVFadzNVMjB5QUN0NkF2VQ?oc=5",
+   "source": "Winnipeg Sun",
+   "country": "GB",
+   "published": "2026-12-09T10:06:13.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 탄도미사일 발사 : 서울"
+  },
+  {
+   "id": "northkoreafiresunidentifiedprojectiletowardeastsea",
+   "title": "North Korea 'fires' unidentified projectile toward East Sea",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZmtncmJzajc2eUpFM1M5Q2VYVlcxUW9mdEdHTGZzaU9IWHFsTWxXNUZ5QlFYY0xoWU9SYkd4VUpwSHlEUmlxTG9oS0xlWGZ4aXloaUpZNzF0SlU4aHdGeUdZSmVJMl80NEVpVkIwaV83cWNuV2ljN1NGSU5LbExldnF1TElBVFhKOWZHVDJjZGNXWE4xUjJkUEVIOHhYeUJ3TG1VazJn?oc=5",
+   "source": "Anadolu Ajansı",
+   "country": "GB",
+   "published": "2026-12-09T10:06:07.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 동해상으로 미확인 발사체 발사…"
+  },
+  {
+   "id": "whatweknowaboutnorthkoreasmissilelaunchdaysafterkimschinavisit",
+   "title": "What We Know About North Korea's Missile Launch Days After Kim's China Visit",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFU1T2VoYjNDV3JvTUNqMFBiWGRBSEFBdjhJM2xINkZTU3M2QmNiTHhqS1l6V1o4WHFnRGtMZWk2dERYZk00emg0ZWdyZmRGZlFUaTlxMEs0ZUJWU1dtck9Zcmx5UnJKQUI3a19PNE1CaWplSDlTc210dEFsWnc4N012dHFRemJKc21rQW1EMzlycmJDN2J4WWxuZ2FIRHR4OWVzalgyRzEyOVBzRTU4NktsOG8?oc=5",
+   "source": "Around Prague",
+   "country": "GB",
+   "published": "2026-12-09T09:55:48.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "김 위원장의 방중 후 북한의 미사일 발사일에 대해 우리가 알고 있는 것"
+  },
+  {
+   "id": "韩国安室开会讨论朝鲜发射弹道导弹事宜",
+   "title": "韩国安室开会讨论朝鲜发射弹道导弹事宜",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12dG1KcXhURFJVOGx5SmJRakc0b3RUb0FHWk5OSG1fX0VBM091NFM0QkdnUEpheTNkSjNGeHl6T2RpOHQzSkxlV2h6REdhVFlHcHNYVlBLLTN1Zw?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-09T09:50:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "아무로 외교장관, 북한 탄도미사일 발사 논의 위해 회담"
+  },
+  {
+   "id": "leadnkoreausatoddsbutpossibilityofdialoguestillopenspychiefnominee",
+   "title": "(LEAD) N. Korea, U.S. at odds, but possibility of dialogue still open: spy chief nominee",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DUnd2cEpLVUN1clh5QTAwZDdMU2huLTVqSTBQSzNlTlJpVGtnTWdvR2NwUkFDMkh0SUV4YnVhb0E5ZHhhb3hHNlJnQ3o4T2Y1ZlVGaUxYVXdDVUnSAVZBVV95cUxOVktFdjA0VHBBaU8xTHZ4bE1wNm52YWJaUzloTHFXalR6RWFVVjFmZExBNENqVmx3Nk1aZ0FyczUzVlBRT2FRV01JeElGdUlJcW9VUzZNUQ?oc=5",
+   "source": "K-VIBE",
+   "country": "GB",
+   "published": "2026-12-09T09:42:37.000Z",
+   "fields": [],
+   "summary": "(리드) 북-미 대립, 대화 가능성은 여전히 ​​열려 있다: 국정원장 후보자"
+  },
+  {
+   "id": "hownorthkoreaandchinatolddifferentstoriesaboutkimjongunsstatevisit",
+   "title": "How North Korea and China told different stories about Kim Jong Un’s state visit",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHNmSm1ZNktyX3NTZXR2VXMzMG1RVFY2WmRPMlpDQlhheGpiWEF6ME5yNlF6MVVKbkZVNnc1SkJJTGNtazV2VlgxMTdWQTJXRUJ4S3V6cURIUTBNZGpkT1JpcERrWWpLS3VMTVFKNXBDbnNXOFRtSWV6RlN2cjNhTlFFZVU4T2lXSmJUVEhLeHdUSVU0SXhON0tpdnRyYm9zLVdER0tqMGJnaGhJU3pIeQ?oc=5",
+   "source": "NK News",
+   "country": "GB",
+   "published": "2026-12-09T09:41:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한과 중국이 김정은 국빈방문에 대해 어떻게 이야기했는가"
+  },
+  {
+   "id": "northkoreafireskn23seriesballisticmissilesintoeastseaflyingmorethan800km",
+   "title": "North Korea Fires KN-23-Series Ballistic Missiles Into East Sea, Flying More Than 800 Km",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01VFRwVmJYcTNLRnlOQmUxa2xlbWxRT1JvRVd6UktlYUQ0TU5WYnpFUFlMbDJ3TFQxbjlZeEhHcmxNQWJCellkRXpNUmZRbTZfLWlabnpn?oc=5",
+   "source": "뉴스1",
+   "country": "GB",
+   "published": "2026-12-09T09:39:04.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, KN-23 시리즈 탄도미사일 동해상으로 800km 이상 발사"
+  },
+  {
+   "id": "韩国军方称朝鲜发射多枚短程弹道导弹",
+   "title": "韩国军方称朝鲜发射多枚短程弹道导弹",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zcWJIelVOb01kc0pYOC1XTW82N0RiX1U3elRIWl9GQzBkU01tX2RnMGRNdEpTaU5MSmFGRGU3UElRbWR2WU13?oc=5",
+   "source": "茉莉花新闻网",
+   "country": "CN",
+   "published": "2026-12-09T09:38:54.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국군, 북한이 단거리 탄도미사일 여러 발 발사했다고 발표"
+  },
+  {
+   "id": "朝鲜发射弹道导弹",
+   "title": "朝鲜发射弹道导弹！",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa19uQ19icWltZDlXRm5yQ2F1T3NSMTBDT1NYZ3NDdnBXMGoxMWMwNF9Jb1QzSlQyUURjUVhEMU0ySVJNMjFESFVZd25oZUQwT05yVHRyY3BXR0twRzhZZG9UU3lkZnB3Vk4tbEttNDQ4MGN5NUZVaS1jV1pjUnhfTVNCbXM1RmE1UDJTMzN6ZG9lWFhOdXJzY0cxUHdYeFI5aGRGa0lXU2x1eU1LVjFfQlpGd3hyVmxYdFNtdTdR?oc=5",
+   "source": "China Press",
+   "country": "CN",
+   "published": "2026-12-09T09:36:59.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 탄도미사일을 발사했다!"
+  },
+  {
+   "id": "южнаякореясообщилаопускенесколькихракеткндризпхеньяна",
+   "title": "Южная Корея сообщила о пуске нескольких ракет КНДР из Пхеньяна",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUh1ek0tVE90MTB2WGE4cjVuM1JERGxJOUUwUExTYkFfamlwUm9WQWk2dmhTSlVhcVpTOGgteHVBRlpZNTFZQXRHYUNrR3NkUFRwMWJDazVYWExpcU9hc2dxcEI3R1dpQk0yb1g3cEJ1SFB4RjdkckIyQUdZZjRya2kyOGxYeEtpRkNMWFJJTkFkN2hyVW94OGc2bXZSWlc3VUFJbTl3NEJ4cUlv?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-09T09:34:18.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국 정부는 북한이 평양에서 여러 발의 미사일을 발사했다고 보고했습니다."
+  },
+  {
+   "id": "northkorealaunchesballisticmissilestowardsseaseoulsmilitarysays",
+   "title": "North Korea launches ballistic missiles towards sea, Seoul's military says",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONjVSVzRoQjRuWHZwR0djSlI5M2ZaYktLU0IxRjlVeU44ekFkMTRHLWtFSzlyNDR5YUpfSDlTc1N0RlpOS01Fb0ZubnN3ZnhNT2dXMjBZZGlrNkZmUmktZzR4QXJVN2VhNVdaYllzRmRFRjBicFZRZ3oxR0NOZGp1ZkxYZ05IRjVfb09KQ09icVNTUzBKdjNDWNIBlwFBVV95cUxNNXZFbDYxTTNlNjRnMHlQVjV2X1dLR1NxXzJyS3VnSG5HSk42NXY1cUhHRzdwb0QxRHkyU3JXVUNDS3hDM3ZQaU1ieGxXWUxRc2ZOd2R1anVFcWthemRmb3FaamFZX2J4MGVmT3VWcEE3N3E0eFRTam1ScXhZYXg2WVpwRmQ2UElxVW5YZzRUWS1vRVg4NEFZ?oc=5",
+   "source": "Modern Ghana",
+   "country": "GB",
+   "published": "2026-12-09T09:34:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 바다를 향해 탄도미사일을 발사했다고 우리 군이 밝혔습니다."
+  },
+  {
+   "id": "reportsnorthkoreafiresballisticmissilesfromnearcapital",
+   "title": "Reports: North Korea fires ballistic missiles from near capital",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb05ieTJhYkhBdG9Ic1hMaVdXbnJXRGZQRFhYbWNqTDJ5MjU3azgzU25QX3Z5Y2x4S2NUa01JdkpBYU5RSDJGbi00ZExGc1FJR2gtWHRZQ1FYN1hvckhZb3VxcjRTbUtZeS12emtwOUhIb0JvcGRabnVOcGJlUFd5OF9YVFVxTmRMdGVKY1pJUHZPTGliZEU0?oc=5",
+   "source": "Yahoo",
+   "country": "GB",
+   "published": "2026-12-09T09:33:33.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "보도: 북한, 수도 인근에서 탄도미사일 발사"
+  },
+  {
+   "id": "кндрзапустиласнаряднеизвестноготипавяпонскоеморе",
+   "title": "КНДР запустила снаряд неизвестного типа в Японское море",
+   "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxOS1lrT0RvR2JFZGV5Y1JlOUdGdlpCVjdqZWhyQ2hkckRLb1AtQ0JJdDhnUHVRSnNrWXF1OW1SNGhKMl94THU1cF85RE8tc2hyLVZHcjg2anNrdVFTV2RSYnYtLXcwY3VYczUzQmlvUFBtcmJCWWo1cktELVBZU1ZWcXZQWEtOZ0FrejVQQW9DZXN1VWR6SzljWDFMaVFQY0hDRHNRc19nNmZTM1hJZEFrZTJRLWRBTGNaLWlnQl9YcTJjSklibWNPS1VBVy1sVGw0SGNWNkZQZHpfekZLR0NndzJ2QkE3NDh5T1drbm50cUp1NC00c1cxVXQ5VnZmYmdMUnZCQTlNWFVPMkNuaGMydDZfZUdjRkgwcmVTRGRFNjNvY3p2YVJUVm5SOTRSNjZfQVlBZzloLTk2b2pvS1ZlS0xDVWxZU2dsN0RRSC10ZHdsNGxxUDlZMUVQQ0NQWUF0c1BtM0d0bmdWREVPWmZFanBLUmMzNE01WmVtbDhMMWs3YlFnRnFyUnV5YU9uVEFFWVV0M0hBX1pkalBRdVota3EwbVlydjV0cG95SV9zVFZLa05hX3pWNkd0YnhkbkUyUXJOTTBabUluOE1sbGY1NVJrWHdhLWozejBuMmtHcGV2SEtNbmxlZXhYUFVDSUNZSDR3OFhGVVVlTmVDWUNnaUdETXZvVGdNMTJHWTI2bi1nR1hpdnZvM1J0a1VzRS0wNEI1SXdOMmZzTzJLSzJSd0I5a2UyZlA4Z0c2RzVSRkpXMnVUZTBRWG1uOU9RUzlJQTVrMW9STG1JMGRhNldN?oc=5",
+   "source": "Daily Beirut",
+   "country": "RU",
+   "published": "2026-12-09T09:31:44.000Z",
+   "fields": [],
+   "summary": "북한이 동해상으로 알 수 없는 종류의 발사체를 발사했다."
+  },
+  {
+   "id": "northkoreafiresmultipleballisticmissilestowardsseaoffitscoastseoulsays",
+   "title": "North Korea fires multiple ballistic missiles towards sea off its coast, Seoul says",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZFhUTmE3clNMNmVBY2ZPejdsVW9pTC1peWdyYWFldUxMSDQydjRSTk1UbXhaa1QwZlVMNTFsUnVpSlBlOXBWd1Y0OG1ZVU51ZU04SFVVLWt6NkFQYnJrcGV5VnBnZ2kzU1VyUzlzZVNlWVZ4akVfRE5mSXVkeUJFWFRIWTlSYk1NdHVSbUVoOHNxTEhWcldSdmhYbFh4aGxpVGF1VHFNbC04bFMzUkFrTm1BMmlPU0EzSkJHamNUUFBWWGhldFRveXRma1M3eGFKZFBj?oc=5",
+   "source": "Irish Independent",
+   "country": "GB",
+   "published": "2026-12-09T09:30:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 동해상을 향해 여러 발의 탄도미사일을 발사했다고 정부가 밝혔습니다."
+  },
+  {
+   "id": "详讯韩军称朝鲜时隔39天再射弹道导弹",
+   "title": "详讯：韩军称朝鲜时隔39天再射弹道导弹",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yblhnU0JmVmV4OWlmeXZfNlo2VlhlTERFNkltNTBHLUlBQ1dWUWNCVjRRbVMtUVk2RzlQdW5vWDd6Y0w0TDVQT2JqZUszWnhvZXVrUENkUkRnc1Y5?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-09T09:29:33.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "세부 내용: 한국군, 북한이 39일 만에 또 탄도미사일을 발사했다고 밝혔습니다."
+  },
+  {
+   "id": "presidentialofficeconvenesemergencymeetingafternorthkoreafiresshortrangemissiles",
+   "title": "Presidential office convenes emergency meeting after North Korea fires short-range missiles",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU19KOGdEZWtDWmhyR3FnM2dZTEtQTlpsSDU2OWZ0Nzlzak5fdVpQNGt6QjVPSlhwY09KUmdFZXpHQ3pTaGpVcUczeFVoTXQ5djdVVEwtQ1VwdzZDUEhHV1lFeVdmOGxlbi15cGNLMTE0OUVoMGxpcWdSVGN4T2VZUGhyWGg0YWxCM05IX01MSmNUVGV3V3NIVmppdXZsSjBiLUlfRVJQQTVXZEFhRW1xeGNBdzVhaEg1UWhWMV9uTVR5YnpLeE5NakFZdEtMYXN3RDlJVUFtWQ?oc=5",
+   "source": "Korea JoongAng Daily",
+   "country": "GB",
+   "published": "2026-12-09T09:28:34.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "청와대, 북한 단거리 미사일 발사에 긴급회의 소집"
+  },
+  {
+   "id": "northkoreafiresseveralmissiles",
+   "title": "North Korea Fires Several Missiles",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTHpaRlpUR085WE9SY3gwQ3ZOSmNuT2VJMHh3dGVpMjVBelRHWUJNMmFtYmdIbF9wb20tdlMzV2xxcldXRm1wWXFRQU9NdTlWZEw0SjZ0NjFlWHZRa1VUN05uYWFvY21sMVFpUjdsenFYT2REM01SMHJLSS1uVng5NXNB?oc=5",
+   "source": "blue News",
+   "country": "GB",
+   "published": "2026-12-09T09:23:42.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 여러 발의 미사일 발사"
+  },
+  {
+   "id": "leadnkoreafiresmultipleshortrangeballisticmissilestowardeastseajcs",
+   "title": "(LEAD) N. Korea fires multiple short-range ballistic missiles toward East Sea: JCS",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vSE41cmxJeUF1Q0RlWVpJUzg3MjNkcEM5cVg5SjFFeHJwMElRYkRDUmRicUlQNDdwdF9kcE1SR2E4b2ZYckRCYnVRNFB0YzNGS2NpeGN6TlhLbWPSAVZBVV95cUxNbi1qQnB5N0QyMlVYQU9vYUdrczlfUVZ2TTRJOHRmbUpJdTRIQWd6eUNRa05yd0xvQWFUVjNIU1hxbmh2SjA2QktKU1dNMTF1WmVDSHZSUQ?oc=5",
+   "source": "K-VIBE",
+   "country": "GB",
+   "published": "2026-12-09T09:23:07.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "(리드) 북한, 동해상으로 단거리 탄도미사일 여러 발 발사: JCS"
+  },
+  {
+   "id": "southkoreasaysnorthkorealaunchedunidentifiedprojectiletowardsea",
+   "title": "South Korea says North Korea launched unidentified projectile toward sea",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWm1RdFBDdGZzY3pmQWRVakRxSGhpOW9OSTlsRWZaYnZhSUNXYm1MaWpPbWdWc3pWSDVzd19FUGk1RF9jT0FTSG0wOVIxajRsSl9JZVVUWjJhcGxKcEFGLWREVFpXNkd6czFJam1OZ3k4QVRXRVV0YW0tM1U4XzJaeWpkcmg5dUp5S245RmhwZjVsM1JsQWRCUmpqMVNUTnJJLUx4QWpxYXlYR3RDYkJNTlZONWxySDRLbjBNU2ZZMU1sb1ExamIxY3hVdFJ1SEs5a0HSAdgBQVVfeXFMUGRaTFdaaXY2QjJjWDdzQXdKZGk1WkVZRnZSNFZ5ZTRUbG9iM0FvQzY4MGxXaGY0Zk85czZkRDduSm1mTDVOU21Tamk4WllMS0N0QWRzWW1iNVZla2hhRXhQcUlad2phaWRBWjA3bDlfaXRYaEVnTFJBNmctVUkyV0Z6TXI2XzhNOElTbEVZajdYa29kSy05dE1kZnRPR2d0bWpWU29HYm5kd0tQaENZbDMtcVBONUFWQXlHSWhOSWplMno1R2FhNDFwRENZdHJva0VvQXJmeWYt?oc=5",
+   "source": "The Hindu",
+   "country": "GB",
+   "published": "2026-12-09T09:22:26.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국 정부는 북한이 해상을 향해 미확인 발사체를 발사했다고 밝혔습니다."
+  },
+  {
+   "id": "朝鲜发射多枚短程弹道导弹日本估导弹已坠落国际即时国际",
+   "title": "朝鲜发射多枚短程弹道导弹 日本估导弹已坠落 - 国际 - 即时国际",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ocXN3OERDRF84TDBMT0RuaDMwZmN5WndmVF80cXBSR21Vak1TTG9HRzRBWkJGWGlEaVFfaWUzRmNMYXE3REp6X3J4UW84Z2EtWC1NWGlTWGI3SDZJcU9oQXJtN2NWRkwxNVJ5X3VhRQ?oc=5",
+   "source": "Sin Chew Daily",
+   "country": "CN",
+   "published": "2026-12-09T09:22:01.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 단거리 탄도미사일 여러 발 발사, 일본 추정 미사일 추락 - 국제 - 실시간 국제"
+  },
+  {
+   "id": "севернаякореязапустиланеизвестныйснарядвсторонуяпонии",
+   "title": "Северная Корея запустила неизвестный снаряд в сторону Японии",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclZGd3psZTc2MHgtbjNyckpDNEpyQnJ5Wlg1RDRVZzlkRnJGanlPaTBYUk9qeFFDNVlVc1k3YzItUjNPOHh0R2RXeVpXamtsS21lN2Fyd0x0ckFtVHFSOHVIUFRyejZfTjdVeHQwcmhzN1hVQl9LUG5Hay1uZTVqS0g1cElkbzVXRWkwVlhsSDdWUXp3VG5CV1N5UUJtbzA?oc=5",
+   "source": "NUR.KZ",
+   "country": "RU",
+   "published": "2026-12-09T09:19:25.000Z",
+   "fields": [],
+   "summary": "북한이 일본을 향해 정체불명의 미사일을 발사했다."
+  },
+  {
+   "id": "кндрзапустиласнарядвсторонуяпонскогоморя",
+   "title": "КНДР запустила снаряд в сторону Японского моря",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMS05dXBUMWs0NzZxZTRpNFJhSDZLcTRtWS04aU55MzVNaE9aSVZwOXRZMFZlVWNlWnF5MUZUNnhoQi1fYks5RVNZSnh4aUVPMVZ0V29CTm5uRm5oQzdCY1RGbzVlbV9lUnI0OGljSnRab2VRVlBRclBzbVQ5aDVwdEI5LXRkbnZ1UUs4?oc=5",
+   "source": "https://saomos.news/",
+   "country": "RU",
+   "published": "2026-12-09T09:17:19.000Z",
+   "fields": [],
+   "summary": "북한이 동해 방향으로 발사체를 발사했다."
+  },
+  {
+   "id": "topseoulsecurityofficialheadstoustodiscussnorthkoreaallianceissues",
+   "title": "Top Seoul security official heads to US to discuss North Korea, alliance issues",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXU5QmhXd0lDX0VFZFV3YlM5TndNbnhfQmp6dnZibXFyczNSNjJhVzNPUWc3My1yNmtfTGRGVElrdDk1NXV0c2lpWHpRYVNBeFJ6d0pueE5qWFZvZ0JIaVMyMGp5ZjNfQnBxdENEWXdNWnZiNUl5Ny12ME01UXpoM2YtYTZ1dy1seEdZNGxibko5N1Fmdk9vMzZjd21TR3hmTm1wMmRNck11V002V25r?oc=5",
+   "source": "NK News",
+   "country": "GB",
+   "published": "2026-12-09T09:15:40.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "한미 안보 고위 관계자, 북미·동맹 문제 논의 위해 미국 방문"
+  },
+  {
+   "id": "theartandtheriskofthedealprospectsforreneweddiplomacywithnorthkorea",
+   "title": "The Art (and the Risk) of the Deal: Prospects for Renewed Diplomacy with North Korea",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUE0yeFNNSjY5RDRJQXF5ZURQRG1md3I0VEZ5QUxWRW9YbFBWVkg3WXQzZk9TSl8zX1FGajRMQjZrbmRwVFAzODhNc1FfNnNnV0NLNnV2ak5tZFpITzA1MnozMGdvNnhoeXVTVW9Ma1ZfU2lvVXM5QjJ6WnlWQjc3MDNpVlNOU05jV3ZiUWFlUVY?oc=5",
+   "source": "Asia Society",
+   "country": "GB",
+   "published": "2026-12-09T09:13:01.000Z",
+   "fields": [],
+   "summary": "거래의 기술(그리고 위험): 북한과의 외교 재개에 대한 전망"
+  },
+  {
+   "id": "takeallpossiblemeasuresforprecautionjapanpmoissuesinstructionsafternorthkoreamis",
+   "title": "\"Take all possible measures for precaution\": Japan PMO issues instructions after North Korea missile launch",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcEdyX1JuaC1Yci1NTGpCTjVjM2hzcXpkRjZSa1BEZDdNUW1Od1Boa1dRc2FTNEZJRHI4U29BaXpMaFRxZEhIazcxbVd1MnhwbWxLZEIzZTItQ0VOV1IyM1JSTEJmcHRBLUVsbnBwNGw0Um03Z1l2VTk3a1FnVWU4ZEpEZjhBZU5jLVMzYlZyaDVQbDZiUDVJSXRpc0FtTnZ6Rk1Ta2JSSEZiRGhaUkxPVHBOaExPNzk3Z0JiLW9aTXotUzBlYVJFYlRBMHdCSk5lbzdrb1FGcjI4Zm9RaVI5eTZZVWlyYWUwQkxwQnJnUQ?oc=5",
+   "source": "ANI News",
+   "country": "GB",
+   "published": "2026-12-09T09:11:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "\"예방을 위해 가능한 모든 조치를 취하라\": 일본 PMO, 북한 미사일 발사 후 지시 발령"
+  },
+  {
+   "id": "неменее2баллистическихракетизрайонапхеньянакндрпровеласериюпусковвсторонуяпонско",
+   "title": "Не менее 2 баллистических ракет из района Пхеньяна: КНДР провела серию пусков в сторону Японского моря",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSWttcHdWSWF4a2tKZm9sZEZ5R2RfdnUzT3BCWG1uV1FkVENpOU56dFgtV3JvbnMyN2JUS1k1dGRlX1dXTWNQbXM2TGlKN0RNRlpGWVg4dzNGanFEZThvRkZyaG1UMlhHSl9RX2lObHZtYUVHejFDZ3BsZ0RTUFdiS0sxdm9nZ0xWU3NEaUNDUUhQZGpkU0wxSXFidDdSclBndGNaY3FMQ0JfZUpsaGdEOXE3TkN1MjRDWTlBVWxSanJtNHh0TUdNT1hOX3pBZ2tzLXc?oc=5",
+   "source": "Портал РЕПОСТ",
+   "country": "RU",
+   "published": "2026-12-09T09:10:29.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "평양지역에서 탄도미사일 최소 2기 : 북한이 동해 방향으로 잇달아 발사"
+  },
+  {
+   "id": "美情报部门朝鲜援俄积累重要的21世纪战场经验",
+   "title": "美情报部门：朝鲜援俄积累重要的21世纪战场经验",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT19ZSWZtSGJXY0dIOVNUVHlGdUtYVEVUYjB6SEtxUFhGdkNnNG4tOEZuNXRtVi1seTBZaEVRNktDaktCbFBKVHBFNlQzenpBaTJUenp2emE5M0xiQzVCcTNrT0NTRWhoMHdJeWVtZFVKVzZ1cGI1R3VDZXViRmFIMktpc3BIN29NOXdVX0xR?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-09T09:09:18.000Z",
+   "fields": [],
+   "summary": "美 정보부 “북한의 러시아 지원은 21세기 중요한 전장 경험 축적”"
+  },
+  {
+   "id": "朝鲜向东部海域发射不明飞行物",
+   "title": "朝鲜向东部海域发射不明飞行物",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb1YzOVhzcVE2MG5rSUlOMGRPUXc4dkFWU0xaN18zQ2I4SS1MSHBXdHN3eklWbTVmeUg4c0F2X2F6RnlDbmN5ZkxCSC02RzBaLTdOY0dqLVlSYnlHb001MFVyNXI0cHFfYmFtR0RuN19NNXRBLUV2SkZRUk53Wkw3UWp2TjJhOERwQXlySk5FREh2Z1hOV085WFQwZHZKYklHa2dkRXZ6UXNSNUJoYjFxUWkzR1J3VWN5Q2I5U0x1ZTBVTmFldU1SVkYtTkJoRDRkUDNtY3FvZHdqOTlnbzBjWFd0OA?oc=5",
+   "source": "澳洲",
+   "country": "CN",
+   "published": "2026-12-09T09:09:00.000Z",
+   "fields": [],
+   "summary": "북한, UFO를 동해상으로 발사"
+  },
+  {
+   "id": "美国武器库存锐减韩日欧安全空白引发担忧",
+   "title": "美国武器库存锐减…韩日欧“安全空白”引发担忧",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNjl0VVFISFI5d2xia3VRR19mcTdaX0lPRnJ2Yk1qR2REWVFKQkJvWkh3ZjJrQkhFLWFjTmg2V1FkakZrRmRaVDFNa2hnT0hlZTJjOUFzUUw1QlJoUnVST205b19oNlZSU3BUMzl2b2hUS2JLZ0tJa2FPeVhIbkFHYndPMWhqOG1WTUZmX1k0OTV6OEl0eFFmbDhiRkpmN2FG?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-09T09:08:31.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "美 무기재고 급감…한·일·유럽 '안보 공백' 우려"
+  },
+  {
+   "id": "朝鲜向日本海发射多枚弹道导弹",
+   "title": "朝鲜向日本海发射多枚弹道导弹",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVnhDcmlrLTI5TVF6TW1kazBWZjhGU2ZoUldKSXBoS0hLa3NIWmwxN3F0azNiMWVwdWpieU8waDRyWWtDa2szWnkwUTBjQlhXMDNZbllMcE9sNEd1NmdjM3FsckJDbklwa3ZUMllPSlhKdzdjQWJJeEpibDZqQ1pua0RVWDNwelB3VExHQ3pVUEwxc2QxOTA5ZVhJTW5INklsZUFrM19zVGxzNk9MS0hGWEdiQ2p0VUNnQWo3NUJLam4wdUR1emlOODFxV2ZMQ2hlUTJyM3FsMFBJbnBESTdoTWZSVjFOdi1yc2RoVWxYVXBuc2NyUFNKTUNVdWVCMkc3Yzl2eE9taw?oc=5",
+   "source": "RFI",
+   "country": "CN",
+   "published": "2026-12-09T09:07:21.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 동해상으로 여러발의 탄도미사일 발사"
+  },
+  {
+   "id": "northkoreafiresmultipleballisticmissilesseoul",
+   "title": "North Korea fires multiple ballistic missiles: Seoul",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQmZYNktNbFAyZTBPU0x4ZWdsakE0cTRqR0czdjRZRzhnSlk3UWxvMHA2QVg3QmNCbGV4Q3FDTndiYUhLS0xWbzBQN0ZNMVRxVjBfS1N3MVJtdGJRaWxDWnMwUnFNVDBqWUctS0FLTVJKODBnMF80bzdsSWJwOEZqaUFKb05rMXB0SDln?oc=5",
+   "source": "Yahoo",
+   "country": "GB",
+   "published": "2026-12-09T09:05:29.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 탄도미사일 여러 발 발사: 서울"
+  },
+  {
+   "id": "presidentialofficeholdsemergencymeetingtoassessnkoreasmissilelaunch",
+   "title": "Presidential office holds emergency meeting to assess N. Korea's missile launch",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oQTBSbWxoaGhwN3FtYnBBa0dyd0xNZWJqNG1Pb0JNanE5Rk53THlLLU1HSjZSZ01TeVJ1OUVWTG0tYXN5bE16YkV4ZHhQNDVWMmI2TTVtSkl3QQ?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "GB",
+   "published": "2026-12-09T09:05:09.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "청와대, 북 미사일 발사 평가 긴급회의"
+  },
+  {
+   "id": "kimjongunfloatshiswarshipdreamwithcrowdfundingfromnorthkoreans",
+   "title": "Kim Jong Un floats his warship dream with crowdfunding from North Koreans",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSUtKems4dUFKd3ROMkFSMEtxRnU3UlZSWWhMbEZ3OU9mX0k5Y19BNlpGYTRLVHBOU0I1ZGpIcy1iNUN0NmFYek01RnNaSERzcm9jTGY1LUhYRTI1bFhuS2ZVR1BsOURXMjY5cDQ1eU81VUE0em9oTk5VWW92Q1lLTVhrWkdBWXBHdmR3dmdscElhWXVJME9XMHg2blFLMm5PS2xuRElRQ3ZwMFlmYW8ybGthckVYeTJLVjhQMHl4X1LSAcYBQVVfeXFMTTBUQkw0R3J3bWFROXpDRGJGMGJWSE5CaEl5VlJNR3JxWFNXT1gteG5GbU5BMHZtN2R4RWJTRVZldGI5c01mWkhZSENuakp3dF9iVjBnVjQxcTVWZUwyMTc5X0YyLUttSkFUeUlpd253SHJ0cUlnWjBsdjhhVTdWcTlFS0VNLU5fTENsVV8zeWkydVp0TkJkWlNucTRUU1pSSXVFSnlNNkVtTFVrOFhJZU1ITzlwaG1RanI5Rm9CUnRaSmpTOWlR?oc=5",
+   "source": "India Today",
+   "country": "GB",
+   "published": "2026-12-09T09:03:14.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 북한 주민들의 크라우드 펀딩으로 군함 꿈 실현"
+  },
+  {
+   "id": "несправляетсясвосполнениемпотерьзачемроссиипонадобилисьдополнительныесилыкндробъ",
+   "title": "Не справляется с восполнением потерь: зачем России понадобились дополнительные силы КНДР, объяснил Саакян",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdWF2Y1JjQ1M5aWF2VktycG1Eb3MwcUdGQlhJbTVEcjNIU1dTWk1SV25CeE43aGliXy1OcFF5bUR4Z1IwRVZjcEVyUW1qS1hmVHJYRjdleGItT21ZRXB1TGxVM1Q0OXdyNHVlN2FGaDVkQksyWUNwdEVRRU02RmlZTVdhMW9YLUtaMlBqLXU4Si1kOVc3WllGVlRoaU9ZQVdzWDU3UFNVSjQ5czl6b1VLUTRkTllWeVY0SWNqMUp3?oc=5",
+   "source": "uatv.ua",
+   "country": "RU",
+   "published": "2026-12-09T09:02:00.000Z",
+   "fields": [],
+   "summary": "보충 손실에 대처할 수 없음: 러시아가 왜 북한군을 추가로 필요로 했는지 사하키안이 설명함"
+  },
+  {
+   "id": "northkoreafiresballisticmissilesaheadoftrumpxitalks",
+   "title": "North Korea fires ballistic missiles ahead of Trump-Xi talks",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4cHZFNWJYNHZyX0xpUGZ3eWUxZDhWY2FsdUgwWFozVnkzeUFfNC1DdFRhcDBPN0MtVjYzY25mQzU1OGVOQzhBVllHcDlXaDBCbjc1cE14cw?oc=5",
+   "source": "The Korea Herald",
+   "country": "GB",
+   "published": "2026-12-09T09:01:24.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한, 트럼프-시 회담 앞두고 탄도미사일 발사"
+  },
+  {
+   "id": "напоминаетсоветскиеdeltaчемудивляетперваяатомнаяподлодкакндрна10ракет",
+   "title": "Напоминает советские Delta: чем удивляет первая атомная подлодка КНДР на 10 ракет",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQelkzR3ZYMHQ5YnFKSDBFWHItaUtDdmk5U3hMNnJNV2pZellZN1JvTDh6X2F4WEprODY3YnlvOTMwN1ZOcFdUU1ViblcyNnZhekgzSG55Qm1Ea3ZJQlFlZWhoX0hOS01lWEhueEhNOVRXaDE5T2hOelI3b25XN24ybXFxRV84NDZNcFRuYnVCVGlNdnpNeE9WOHNFUDJ2UkZRZ1lNTW9KdThxUdIBrwFBVV95cUxNZE5wUG1DalkyWnZ5M0stRENiSm1EYVBsMllLLXRoVVBOYXMyYnFyMGNfUnB6ZXRDcV9IS1NJbVF0Rk9yM1dzTmVjV2hJOTJKZ29MQjliMm5fRDAxT3ozZXliOEdnbTlsZDNTNkt4RkFBX1lsRzRkLXNHUW50aVBhWERMRHpoaVNvcF9wREdvdU1fdERVcW9SczItRUR6NWFfeEl1U19wbEg5dTlKa2N3?oc=5",
+   "source": "24 Канал",
+   "country": "RU",
+   "published": "2026-12-09T09:00:07.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "소련 삼각주를 연상케 하는 10개의 미사일로 북한 최초의 핵잠수함을 놀라게 한 것은 무엇입니까?"
+  },
+  {
+   "id": "кндрзапустиладвебаллистическиеракетывсторонуяпонскогоморя",
+   "title": "КНДР запустила две баллистические ракеты в сторону Японского моря",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRGN2QXNnUWRBOU9kOC01QnlEeFNEQzdJM1NQMHZfbVgwZlU3QU9QYUhLb28yNnd2MUpMUnVaLVFSS2h1VXRVazNaTnR0RWxxdzNobFV5OER6Vy1VZmhObDg3bVIyRGtOMGZEZkdDODJZMlpJZWFDaEx2OEJCSkcxS2RkajFSTWpnNVFjVDlTRWg1S2RyQzFWcER0RXBnSmlHRF9JSg?oc=5",
+   "source": "Media.az",
+   "country": "RU",
+   "published": "2026-12-09T09:00:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 동해 방향으로 탄도미사일 2발을 발사했다."
+  },
+  {
+   "id": "cheongwadaeonnorthkoreasballisticmissilelaunch",
+   "title": "Cheong Wa Dae on North Korea's Ballistic Missile Launch:",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaeW11TlJpTExaSWZWcjZmYTljWkhZd2FHc05zc25zcTZpSFBaTmFfaVFOakhKV3d0dmx1TzJWVnRKVWN4RWFYR1BFb3VZN0dubFhrdHNCQ0k?oc=5",
+   "source": "파이낸셜뉴스",
+   "country": "GB",
+   "published": "2026-12-09T08:49:27.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "청와대, 북한 탄도미사일 발사에 대해"
+  },
+  {
+   "id": "кимченынотказалпутинумойbyинформационныйпорталбеларусиновостибеларуси",
+   "title": "Ким Чен Ын отказал Путину? / Мой BY — Информационный портал Беларуси. Новости Беларуси",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ITFNhNUpPUHpIYm5SOWhhczF6UDRBdDJBanp4ZFlweVNnRjVPblJQUlVoVFlEbGdaeXQ1bURuckhUWFhN?oc=5",
+   "source": "Moyby.Com",
+   "country": "RU",
+   "published": "2026-12-09T08:48:53.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은이 푸틴을 거부했다? / My BY - 벨로루시의 정보 포털. 벨라루스 뉴스"
+  },
+  {
+   "id": "快讯国家安保室就朝鲜发射弹道导弹召开紧急检查会议",
+   "title": "[快讯] 国家安保室就朝鲜发射弹道导弹召开紧急检查会议",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44UHEzNVdHV3pvNnZiYzV6WDZ1Tm1yclNtem0wZU84Nngwa1ZOT3VoeEh3TU1MNnM2ODhyVGpTUlJYU21wSTlsMmQzZ2xvSW03T0hN?oc=5",
+   "source": "매일경제",
+   "country": "CN",
+   "published": "2026-12-09T08:47:16.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "[플래시뉴스] 국가안보실, 북한 탄도미사일 발사 관련 긴급점검회의 소집"
+  },
+  {
+   "id": "southkoreaurgesnorthkoreatohaltballisticmissilelaunches",
+   "title": "South Korea urges North Korea to halt ballistic missile launches",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXRsejczUHlOTmNRM24xb0hHOTJuV3BMLXhhaFJXQzJ5eWc4RU9nVlRybWFxUWxoWFVqS0FwLW5MRkNzdDBDY19sVDhJZmxsSGYtYy1fVUZOaHgwbDQ1WTJULUVPQWJzZXJXRGRxbGdWSmZzdUVxTHM0NHZ2T0hKMFlEZFRfdnBfT3VkNnk3ejM1YlXSAZMBQVVfeXFMTUV0bHo3M1B5Tk5jUTNuMW9IRzkybldwTC14YWhSV0MyeXlnOEVPZ1ZUcm1hcVFsaFhVaktBcC1uTEZDc3QwQ2NfbFQ4SWZsbEhmLWMtX1VGTmh4MGw0NVkyVC1FT0Fic2VyV0RkcWxnVkpmc3VFcUxzNDR2dk9ISjBZRGRUX3ZwX091ZDZ5N3ozNWJV?oc=5",
+   "source": "Chosunbiz",
+   "country": "GB",
+   "published": "2026-12-09T08:45:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국, 북한에 탄도미사일 발사 중단 촉구"
+  },
+  {
+   "id": "朝鲜边境百姓对金正恩访华不冷不热没我们的事",
+   "title": "朝鲜边境百姓对金正恩访华“不冷不热”，“没我们的事”",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQeFdaanVFckw4T3NYbU8xQl91NUNpcTlROVpMNEVzWVRfRXJJYnlWRURhQ3VZUXBBcV93TjQxZ1BNNlI3MTVOSTROWTNxZ0NuMVB5ZTRZeW5VOXJxeVI0dzFjQU0wVmJkTzZBX2FSOFpPaXprbDQ5cnktVjZ0cWc4bDdDX2JCZmRtWS1aaEJ3TzZ0ek9PR2ZOUUM0eEFSX2o0SFY5SlZ4eEZaQnRvX1BpMWc5NVB0UGdaUmM0cEJ3OGxIZE5MTno3M1FhMEpRMm85TExmRmlPdFVheklTYXk1bmJBN3R6b2l1SzRuVkV3aFhySmYxV0ZPdElqbHdTTmNTZEd2djBVWHR6d24xdmJDZ2hMd1RyUF9Yd2NJZ1pvVXBFZkpsRS1mWlA0NW4?oc=5",
+   "source": "데일리NK",
+   "country": "CN",
+   "published": "2026-12-09T08:44:07.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한 접경지역 주민들은 김정은 방중에 “미지근하다”, “우리와는 아무 관계도 없다”"
+  },
+  {
+   "id": "northkoreafiresunidentifiedprojectileintoeastsea",
+   "title": "North Korea Fires Unidentified Projectile Into East Sea",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdUxwU2ZSWnBjZzd1ZjZTM0dPeTFVQU5VNDNLSDZPRXI4aFl3UHhhRzRzT2NjanJTQzNMU2VFc3FyQnltZ0w5Y0lhdWdCQlJOYTMwTG81N2Rfb2xvcU5iRjF5OHdNTTRLRS0wcjh6VWt3Z0szNVRNYVVSeWRDRl9PLW82QkhFcWYw?oc=5",
+   "source": "조선일보",
+   "country": "GB",
+   "published": "2026-12-09T08:43:40.000Z",
+   "fields": [],
+   "summary": "북한, 동해상으로 미확인 발사체 발사"
+  },
+  {
+   "id": "朝鲜向东部海域发射至少一枚不明飞行物",
+   "title": "朝鲜向东部海域发射至少一枚不明飞行物",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOODg0cERVOUN6R004UTUtSkJiOTNObUZsYWNPMFRQdWlJcE1SRjFlV3ZiTktJSnhqUU5PTTR4d0dMNU81RjJyRWxIZTl1dTVlbGFHNWZmc1p0a0VQemxxN1hnenhsVjJrNDQ0aEREaFRqd1cybE5qaG1Yc3NJMU9iZEo5b2JZNVNIZUhvS0FRcU1MZ2xvVkpSQlk5Vktwdw?oc=5",
+   "source": "8world",
+   "country": "CN",
+   "published": "2026-12-09T08:39:44.000Z",
+   "fields": [],
+   "summary": "북한, UFO 1대 이상 동해상으로 발사"
+  },
+  {
+   "id": "japanreportsnorthkoreafiredmultiplesuspectedballisticmissilesbelievedtohavefalle",
+   "title": "Japan Reports North Korea Fired Multiple Suspected Ballistic Missiles, Believed to Have Fallen",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYN3luM21NWFlTYU5NYUpjaTRjaTVxNWhhbWJjckJydzBXN0tCSzBoN1l3Q3c2VHJfNlUzYm05bDEtMTJ4MXhRS3Rnd253a1Y3MHN6UTJmN1VzMGZ1ekF6d3JCV3Y0LWZvYk56Umdn?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "GB",
+   "published": "2026-12-09T08:37:52.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본, 북한이 낙하한 것으로 추정되는 탄도 미사일로 의심되는 여러 발의 발사했다고 보도"
+  },
+  {
+   "id": "朝鲜时隔39天再次进行弹道导弹挑衅从平壤向东海发射多枚导弹",
+   "title": "朝鲜时隔39天再次进行弹道导弹挑衅……从平壤向东海发射多枚导弹",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEb2p1Y3dqMkEzc0RwOElyRmZhWk1Pc0R2dXJ4dXRaYWNMR21TTGlaRFhKMXpTY0Q4endMN2VRTFpkX20tRnJ2aEJWbWF5VFRqUVMw?oc=5",
+   "source": "매일경제",
+   "country": "CN",
+   "published": "2026-12-09T08:36:48.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 39일 만에 또 탄도미사일 도발…평양서 동중국해로 미사일 여러 발 발사"
+  },
+  {
+   "id": "朝鲜发射不明飞行物韩国联合参谋本部称正分析射程",
+   "title": "朝鲜发射不明飞行物……韩国联合参谋本部称“正分析射程”",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9waXBnLXZMaUg4X05hVTRyLTE2bnY5dy1uRVc1bDl3M1ZhM2otOHVVX0h3cldsYUFDclF4VDFlYmRDMjZCUGlrZ1FXMUV2TkFrcUZxLVV4SUxMTkhHQjBuR1dR?oc=5",
+   "source": "재경일보",
+   "country": "CN",
+   "published": "2026-12-09T08:35:18.000Z",
+   "fields": [],
+   "summary": "북한, UFO 발사… 합동참모본부 “범위 분석 중”"
+  },
+  {
+   "id": "northkoreafiresatleastoneunidentifiedprojectileseoul",
+   "title": "North Korea fires at least one unidentified projectile: Seoul",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYW9EeG4tUGxUVzlpeGxkdlpBdEFHdGhCVlNTUV9MQTVCX1hYSEFaalczMnR2NVZEdEJCOFgxTEhGWHZMUEdiMVZoNWNnOW5ZcXBnWFNPN2lMSWZiTDJIODhMQjJhUHNKcHU2aW5UR0FiRkhKVUprcTdraUJNUEhBOElfbDZlMmNEdVJuZEZ6anFXenhnc21Fazc2RHBobkZNUG12X3BhZFFFNXZWQ1JvMEJWWXlHM09aenRYZ3dhVFc3SjA?oc=5",
+   "source": "The Straits Times",
+   "country": "GB",
+   "published": "2026-12-09T08:33:00.000Z",
+   "fields": [],
+   "summary": "북한, 미확인 발사체 1발 이상 발사: 서울"
+  },
+  {
+   "id": "northkoreafiresballisticmissile",
+   "title": "North Korea fires ballistic missile",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR2ZQVkczWGtDTi1JU2pHR0hEUlFuVm9RQnhpTXphV1YxUEVINE5nYV9sNDczWDkxRFRiV2UzUGp3bTVWak0yRUFRQU1YVEZhSnplZVRObzd6UWJUc1lpalF4cmdtbFZSRmxWdzBXYmVIWk1mUkRTY3FvaVlvaXZZc2pzSnk?oc=5",
+   "source": "Inshorts",
+   "country": "GB",
+   "published": "2026-12-09T08:32:05.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 탄도미사일을 발사했다."
+  },
+  {
+   "id": "южнаякореясообщилаозапускезагадочногоснарядаизкндр",
+   "title": "Южная Корея сообщила о запуске загадочного снаряда из КНДР",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rZlJLdXdDekFmb0E5LVE0NHp2bTdCWlJzSExITXhZU3JTV0poSk9hLVlYLWdMU19BUG1CVC1Na284UnB4RUNhY0ZJVUdLMm5xNHlGcmktNDlnLW5HT2xoWVhWN2Njb0HSAWdBVV95cUxOa2ZSS3V3Q3pBZm9BOS1RNDR6dm03QlpSc0hMSE14WVNyU1dKaEpPYS1ZWC1nTFNfQVBtQlQtTWtvOFJweEVDYWNGSVVHSzJucTR5RnJpLTQ5Zy1uR09saFlYVjdjY29B?oc=5",
+   "source": "Lenta News",
+   "country": "RU",
+   "published": "2026-12-09T08:30:26.000Z",
+   "fields": [],
+   "summary": "한국 정부가 북한에서 의문의 발사체를 발사했다고 보도했습니다."
+  },
+  {
+   "id": "北韩向朝鲜半岛东部海域发射弹道导弹即时新闻国际oncc东网",
+   "title": "北韩向朝鲜半岛东部海域发射弹道导弹｜即时新闻｜国际｜on.cc东网",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXB0bVZ0TXRhV3dheXR6YjNLdzJWcnpCaUthR1l0enJVRnBtSG1HVWt3eFNkY1lHTXlhRXdQR1ZoMjZaNE1jdzExN3kxMm5YVVNmNUpSU1JnRmJTOWtYMHdVNzlrM1dlYzJDTTZQMnE2YlZhN0VDSldtLVN1dnlMS1l2cmRYQ2xxTXVEX2hBQVlBWThnTXU2d1VGZ2NLb2hr?oc=5",
+   "source": "on.cc東網",
+   "country": "CN",
+   "published": "2026-12-09T08:30:04.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 한반도 동해상으로 탄도미사일 발사｜실시간 뉴스｜국제｜on.cc东网"
+  },
+  {
+   "id": "快讯韩军称朝鲜从平壤一带发射多枚短程弹道导弹",
+   "title": "快讯：韩军称朝鲜从平壤一带发射多枚短程弹道导弹",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93cEFpUGNXRzMtVm9TaTVUajRFR1pnQmUtU2lxcFlIMV9fT09aTndnMmxzekE4OHhOdGV0ZWdsaWFrVzVodFJLaTVQYkR6MlNQV3pSU2tNZWJoUQ?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-09T08:28:40.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "속보: 한국군은 북한이 평양 지역에서 여러 발의 단거리 탄도 미사일을 발사했다고 밝혔습니다."
+  },
+  {
+   "id": "northkorealaunchesatleasttwosuspectedballisticmissilesthejapantimes",
+   "title": "North Korea launches at least two suspected ballistic missiles — The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZElHUjRnRzRQdTQ5bnpkM2FlWGIzQ2xPeGswNkUxZjRiUHdUTWMxbHJjVjV6bDREZnRnbkRWQkdtbTkzblNyUVhBak5hTm5uQldKQjVxMk0tQ09FajV1akZIZU0yVGlaY2pyaXp4MDV4dGIyYnpSZ0dKbmxzd0s4TmFxbXJNSG9QQVJyS2FMV0VzSmZ3SWpNdFk4aDJqWjNiMWMwTmpYN250TnRqd1Y0?oc=5",
+   "source": "UA.NEWS",
+   "country": "GB",
+   "published": "2026-12-09T08:28:33.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 탄도미사일로 의심되는 발사체 최소 2발 발사 - 중앙일보"
+  },
+  {
+   "id": "中国外长王毅明日访朝美中峰会前访问引关注",
+   "title": "中国外长王毅明日访朝…美中峰会前访问引关注",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenMyYjhlNGJuTjRNZFp4NHdDS29kcGVvYXB2b3RiSUNTOTVPei0yRFhtdG4wZmhYUWZCeDJCNGtlOTJ5VU9PbmkweldLSDhkNlAza0dyRkUxZFkzMTlQVGxVZHNlTEYxLUVBUE00Unp3Y0s3TFlhaHhRdTRGbUNRRDFtQzBodWt1c1htdzZB?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-09T08:28:16.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "왕이 中 외교부장 내일 방북…미·중 정상회담 전 방북 관심"
+  },
+  {
+   "id": "кндрпроизвелазапускнеизвестногообъектавнаправлениияпонскогоморя",
+   "title": "КНДР произвела запуск неизвестного объекта в направлении Японского моря",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm9oUk9RMFBrMHhvVHI1VzJvRjFrazlDOUNMX1g0cG5TZC0yNHdOaVJ4N2l4STJUblhBM0ZCa2Z3VlFxNWVOMmhYSWtPeVVmU2RCZ1BJRUZWOU5zUUpCWlowY3o3cGtIUGpZc2VTV2REb05ENzQyOXFmM3poVHJ5dHhkM1lNYVZOVEVnX21XOE1JMjA3dUwxcVJFRlNlQQ?oc=5",
+   "source": "Oxu.Az",
+   "country": "RU",
+   "published": "2026-12-09T08:27:00.000Z",
+   "fields": [],
+   "summary": "북한이 동해 방향으로 정체불명의 물체를 발사했다."
+  },
+  {
+   "id": "southkoreasaysnorthkorealaunchedanunidentifiedprojectiletowardthesea",
+   "title": "South Korea says North Korea launched an unidentified projectile toward the sea",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY29jSTdjSHEya25rSkNJZFVBVEprWmM1bVB2czBYNzcwQ3JGaHZNRGZNcHdxX1pGd2x6UFJab2MyMGZNdW1IejJNRk9wQzFuYWRzeXlSNHRubjRvb0lqWFVKaURqVzhpNW4wLWZIUVpZTXk4ZFJ5VlN0dXI5d3dKU2NxWWNvTUkzUEhyYTlQTHdacHhhdTVZWm52M25WZmR2S0RJZEl4R2w5dTNBeXRwNzc1WkptV2c2Tms4MDhBbTXSAcYBQVVfeXFMUEFyc3BUeDJUaXY1UUFoN3pvWDVLcmx6RDFVUloyVjRXNlpZTHROd2VMVlNsbmlxSlRGdmx3X25ydWk1Y0stMjZkOEdWaFAyT1lZZUJiM01rSTBXdkdFUmhRLUdhR25YaHkzXzYtQmlFRThrTTh6X0l3OWU0SDg3ZzMzenJnbFN4OHkwejN3WkVtZjRrSTBJRGhlMGZHTWlBQ1VhenJLTUZwNW5va3ZYWEw3N2tTQTEzdkFGUXJfUnpQa255M1p3?oc=5",
+   "source": "KTALnews.com",
+   "country": "GB",
+   "published": "2026-12-09T08:26:49.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국 정부는 북한이 바다를 향해 미상의 발사체를 발사했다고 밝혔습니다."
+  },
+  {
+   "id": "минобороныяпониикндрзапустиламинимумдвебаллистическиеракеты",
+   "title": "Минобороны Японии: КНДР запустила минимум две баллистические ракеты",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TcmpMWmN0cnFTRkZFRHJqN2dIZGdoNFhQdllKSWs5ZkVveVJjMmpxbi00VUZURWtNcS1McE1nSGpNZVhMeFlvWkNKTjVmZXZjYThnMGZ4R0RJMGdFTjBkd2FRZENQZEE5amtLYTYzejlpN3NNc254eUNPUQ?oc=5",
+   "source": "airpress.kz",
+   "country": "RU",
+   "published": "2026-12-09T08:26:27.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "日 국방부 \"북한, 탄도미사일 최소 2발 발사\""
+  },
+  {
+   "id": "состороныкндрвяпонскоеморебылзапущеннеопознанныйснаряд",
+   "title": "Со стороны КНДР в Японское море был запущен неопознанный снаряд",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY25OSThYYmJ3MzhkZ3RacHpTTFZJVF9iTVlsM0ZtM0NmaDA2Q3BFYl82VWNOMWhqcHpwS0MtOWJEdGdxclVfeFdNNUpCVUtTMXIwckxMd3huYUt3MlpfaW51eFUxSEFhYU4wSEFIY3ZzQkJpR1E1ekJzMEptT3lzMHZTRmpZaGpyMXZNRk1LLUN6ZjJPWkFOdVlzalhrZUJ3M3VULU5NQURiUEZ5a0k0Ml9aMA?oc=5",
+   "source": "Сахалин-Курилы",
+   "country": "RU",
+   "published": "2026-12-09T08:22:41.000Z",
+   "fields": [],
+   "summary": "조선민주주의인민공화국에서 정체불명의 발사체가 일본해로 발사됐다."
+  },
+  {
+   "id": "southkoreaalertsofanunidentifiedprojectilefiredbynorthkoreatowardtheseaofjapan",
+   "title": "South Korea alerts of an unidentified projectile fired by North Korea toward the Sea of Japan",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc013SWJfRzNTbkZ5dFFwaGlmTmFyazU4ZDlfOHQ2WHpJbWdON205VmpXX1JnR29USWl4a0FZaDJFUXRnbldoekVudGVLbG8yMkZZRFZHSC1nalBWNlBJM0JXTC1WbU9jRC0yNHhwemhlcnVjbHBZLWR4aWtMRDc3eUpzRWg5RDhDZVo0R0g4TmxsdEEwTHNoTW12S1dPUGVoMjV3a1JsbjNVT3lfT25xNnNyaUNtTXNDMEcxcmxqOFdtaXllLWN3NDJPMnlCd0tkZUHSAdcBQVVfeXFMTkphV0VqWlRkcXZ1bHFvNm12Wk1VbnRvZm5aQVk3V2hMUUNpZkhlcmgzUGRnQmVvejNFUll1MjJ0RlE3SF9IZExFVExFLUhEblRDbUVOdWZhQUFfald5MjRIdldWS2d5MlpxTXRFSGs5X0hPeWsxVmREZGg3eUFGeFVReFN6bFhfTXhpZXA0LVUxNXY3cU5PaU02cThVcW05Y2JSbmhMVkJzNjJ6eExORERmVU5INjNjejc1Wm9rTjUtcDlQaDlLTnl3NER0N2dOcGZSYnFTbWs?oc=5",
+   "source": "Demócrata",
+   "country": "GB",
+   "published": "2026-12-09T08:21:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 동해 방향으로 발사한 미확인 발사체에 대한 한국의 경보가 발령됐다."
+  },
+  {
+   "id": "afteralullanotherlaunch39dayslaterjcsnorthkoreafiresanunidentifiedprojectileinto",
+   "title": "After a Lull, Another Launch 39 Days Later? JCS: “North Korea Fires an Unidentified Projectile Into the East Sea”",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10RzIwRlJQc05jUFVRbTdyeTdydHU4VFlOLU0wdUFZVGRQaUVNS0dOV2t6anBySHhkUk5lWlgwdElxOHNQWnJHZmVacDdRdWF4alRF?oc=5",
+   "source": "매일경제",
+   "country": "GB",
+   "published": "2026-12-09T08:16:08.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "잠잠했다가 39일 만에 또 발사? 합참 \"북, 동해상으로 미확인 발사체 발사\""
+  },
+  {
+   "id": "кндрзапустиланеопознанныйснарядсообщилсеул",
+   "title": "КНДР запустила неопознанный снаряд, сообщил Сеул",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdGdTV0VWTWhyWW9qVmhJTk9PZUl5Zy1WMGs3ZWR2Ym9xQW1icWpIdXFVMlFRYnZDb3UzTVhwMDBiaWZPOTRIVDVtUGRucElZNHNtZDV5cnpWZXp2dTdHWEJhdE9NRWNLSy01N0J3ZXdEXzRmNE5RcXVvNnpqLUdNMmJsaEJ3SHlUMG1Cb2loRHBnRkZBLXB1SEctVENzeTdsMG9rMEVLbkxmakh1Zm81X2pubWFVY05yMk9GZzdSS1YxSmtTN0J0YUFoNTJoTE9CZzBtNTFkQUJuM0U?oc=5",
+   "source": "Cyprus Inform",
+   "country": "RU",
+   "published": "2026-12-09T08:16:05.000Z",
+   "fields": [],
+   "summary": "북한이 정체불명의 미사일을 발사했다고 정부가 밝혔습니다."
+  },
+  {
+   "id": "кндрзапустилакакминимумдвевероятныебаллистическиеракетыthejapantimes",
+   "title": "КНДР запустила как минимум две вероятные баллистические ракеты — The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVThxRnFnaGJabFVwd3p1U0RXdmZCejE1ZGVDRzJHYTRIMjRnNWJlV1BBVlJRTEpybXB5ZnlEaWRITjJOdkdCOHNmSGlycTdYZkNCUXB3aEtvcXRvMkc3ZldlajVZWUhwU19Xb0dmVU4xMlUxbkxVZTBsNzFJZ3p4S25ERWtqeGdUa0k0YWZBdElJcUlYR1JHYm90YzNWWWFlS0I5QkJER2dJaUlQTURZ?oc=5",
+   "source": "UA.NEWS",
+   "country": "RU",
+   "published": "2026-12-09T08:15:26.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 최소 2발의 탄도미사일 발사 가능성 - 매일경제"
+  },
+  {
+   "id": "leadoutgoingunificationministercallsonnkoreatoseizewindowforustalks",
+   "title": "(LEAD) Outgoing unification minister calls on N. Korea to seize window for U.S. talks",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkMDh5QmhWdDZHYTBlMlByUk5TVE5XYWpFMjFHM0VZelRSLWdaemx5WTNwdlV0bUVFNUtQQXpZd3NQbEFwTEpBMzd6VXRXSWx1UTlPMDYzVFVGSzc2c2VZdDJDbFVjS0xKVkQ5RQ?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "GB",
+   "published": "2026-12-09T08:11:05.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "(LEAD) 퇴임하는 통일부 장관, 북한에 미국 회담 창구 확보 촉구"
+  },
+  {
+   "id": "日本指朝鲜发射了至少一枚疑似弹道导弹",
+   "title": "日本指朝鲜发射了至少一枚疑似弹道导弹",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT213MmRaQzFIM2JHWm8yV3U4ZnltY0lkM2YxVU50VFZZUGQ0Zzk2UzNSdmpIYVVmb2l2VElwVm5UVUFna1h0UUJ2b096QXdia2M2U0xjX1c5eHRNZEtIY3hGMVRHQThjaXEwMG04aWdhWl9QRzk1cGRJbThaRmdDeU43cE5FNFJYR0dlWHpoalBXSUZZQy0tVFlWMUtlbjdRTUVr?oc=5",
+   "source": "香港電台",
+   "country": "CN",
+   "published": "2026-12-09T08:10:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본, 북한이 탄도미사일로 의심되는 최소 1발 이상 발사했다고 주장"
+  },
+  {
+   "id": "northkoreafiresballisticmissiletowardsseaoffeastcoastreport",
+   "title": "North Korea fires ballistic missile towards sea off east coast: Report",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVEM5UWFaeGt6OHZ3TWVHb2M0dTdQekdTUlA1a1UyVHgyQUVnTXJXRVQ0RU1rUjRZWndvbDZyX0Z2dk0wc3FfdHFvRl9iMjl3SWVIS0EzN2N5WWVaTHo2ck1JSzl4Y2xJbmQwV1BZREtYa1E1YjZwTk8wVk90d2dmMHVfRWk3LUM3dmRSTlFtazlpZ0xZV0l6bHhqLTViNHhwc1hvdWdJak9nNHRyUk11aGx6RzlTZkVBR0FLenp0eXJDTUlwX3VHMjhLcXlEclIxdkVQOW5UNzZETE84ZUNmNTdKVzlhQdIB6wFBVV95cUxPMVNfMm5NUWQ4eUlTeVlCQm5xUjRISDVNVS1scEFQSFdKZ1NvNmZKRVJUaXJPbDE3UGRZaFZaa1dNQU5kOVY3cU91OE1veDBaaTFyR3RFUVVKRERjWm9oUEhGcnNPeDZnZ2JPRS1RN25wNTlGYWR1MjcxOW1ncG5KX2lRY0tQZW1OcFVsd2NseDJBOEF6V3pLSV9VYlZvMlBVNXp5Ykp5RmFwY1dHUzVBbzVuX1NfTDZqYzRzOVBZNFdacEtuNHBfbnpjUDRscnZZTUJrMnlsMkhmWERkNTdCelFIQUVIVHEtR1Zz?oc=5",
+   "source": "The Times of India",
+   "country": "GB",
+   "published": "2026-12-09T08:09:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 동해상으로 탄도미사일 발사 : 보도"
+  },
+  {
+   "id": "кндрзапустиланеопознанныйснарядвсторонуяпонскогоморяосн",
+   "title": "КНДР запустила неопознанный снаряд в сторону Японского моря – ОСН",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTkxLTctd2tWMW93WHJaMjFsenZIUEY2V1dHc0lDdXVkZGExSkxoYUtlZXJZamI0YmRZSlBzWWNIVUY5andzRDE4ZEFZUUZpX252d0dLbWFISE5BUTFpS3JxTDJYS2RoUUs0X2o5T3l6ZWNCbUluRUFrT2htWF9rSFRpZUE0bUdRY3lKd1RhQ1NEd2c2anJOWlIxRG1MT2Q4?oc=5",
+   "source": "Общественная служба новостей",
+   "country": "RU",
+   "published": "2026-12-09T08:07:13.000Z",
+   "fields": [],
+   "summary": "북한, 동해 방향으로 미확인 발사체 발사 - OSN"
+  },
+  {
+   "id": "всеулезаявилиозапускекндрнеопознанногоснарядавсторонуяпонскогоморя",
+   "title": "В Сеуле заявили о запуске КНДР неопознанного снаряда в сторону Японского моря",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ocUN5NVU0Nnc1ZFJ6bkh3VWNoODVQMkNwSWl1N2RpVmFkWWVWVVVmWF9hX1MwTk1xZDU1bDROZlRKenNGRmIwektfRdIBS0FVX3lxTE9ocUN5NVU0Nnc1ZFJ6bkh3VWNoODVQMkNwSWl1N2RpVmFkWWVWVVVmWF9hX1MwTk1xZDU1bDROZlRKenNGRmIwektfRQ?oc=5",
+   "source": "Интерфакс",
+   "country": "RU",
+   "published": "2026-12-09T08:04:00.000Z",
+   "fields": [],
+   "summary": "정부, 북한이 동해 방향으로 미확인 발사체를 발사했다고 발표"
+  },
+  {
+   "id": "ракетавсторонуяпонскогоморя",
+   "title": "Ракета в сторону Японского моря",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EMU8zbXpvcVE3WXNCOUtJMzlodTVMdi1mYWNMZUpTeXJyX1lFNF9kSWNEbVdBbVlELU5HVDFaWmlKWTA1QTdzS2NiaDgyZ3ktYkFrX2RoaEpuU3dIdW1vRXFaQXE4SzBi?oc=5",
+   "source": "Caliber.Az",
+   "country": "RU",
+   "published": "2026-12-09T08:03:48.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본해를 향한 로켓"
+  },
+  {
+   "id": "whatanunusualdissertationrevealsaboutkimjongunssecretslushfund",
+   "title": "What an unusual dissertation reveals about Kim Jong Un’s secret slush fund",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXBTUldzUzZwYW1LQmlRMk1CRGpDOVFWc2lHdi1iV2RaVUJ2dEZVVDVmVU9BTEhTZ1gteWVlNXpzZFJNOGo1RlgyNlM4UFB4WnpjcmExSTNMQU5hZnNTcG1UQnRmZk5oRTdYckc4a3BoYzVZd3BOUmFCZEZJS3p5RjJka1d5QU85aUhoN3JwZm9IZnp6WlFQc3lwMEVFVDlnc004?oc=5",
+   "source": "NK News",
+   "country": "GB",
+   "published": "2026-12-09T08:03:45.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 비밀 비자금에 관한 특이한 논문이 밝혀낸 것"
+  },
+  {
+   "id": "награницескитаемрастетгрузопотоканаграницескндрготовятсяприниматьпассажиров",
+   "title": "На границе с Китаем растет грузопоток, а на границе с КНДР готовятся принимать пассажиров",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdmEyX1dXNy1rLWZudUt3YkdWc3hCUFVQMEZYMnpMQVV1Rk5ZX20yWk9mZExxcEVhaTJIS1JrMnpuZnpFZEE5dnV5bXVKWC15ZzJlWnNzSS1XblZpZDFaWXdmemxDYktjSDQ5VVFfSnlfcld0azNzV0l0dm5VaEZEbTYtZ1N3YUVUYlVrU1pxaGtxNVpqZmhPOU1qSDhTLWZRWjk0QXBRTGxQSW52UEp6X0Z4ckNwZkdZbkNXcnV1VXNNVVROcVhMcklwd1ZuNXl5dkw0dg?oc=5",
+   "source": "TKS.RU",
+   "country": "RU",
+   "published": "2026-12-09T08:00:41.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "중국 국경에서 화물 운송이 증가하고 있으며 북한 국경에서 승객을 맞이할 준비를하고 있습니다."
+  },
+  {
+   "id": "yonhapnewssummary",
+   "title": "Yonhap News Summary",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KX3hJU19zWnhxQ0I4TldfZG1NOGQ2RUdRWndpS3VpX0FCaEN0UktmellfaUlaenhta1EzRzdsaWxBajZpTHBldXFGbjB6MVJQTWpDZkhia3Vmc0xsU1BFeU9wWGhESUdzYkd2SjhISkpIY0xT?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "GB",
+   "published": "2026-12-09T08:00:00.000Z",
+   "fields": [],
+   "summary": "연합뉴스 요약"
+  },
+  {
+   "id": "northkoreafiresatleastoneunidentifiedprojectileseoulsays",
+   "title": "North Korea fires at least one unidentified projectile, Seoul says",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT2F2UUktV3RmeDVEd2daWmJjbEVNSWI3ZWtUQm9tLWcxWmxLRXptX1l0NThTWXZkWUhFaUJKXzJwX2p0bWxwaEZIekYxQVZmMm1CZTRSVUtfQUJ1VEw4ZFNwLXpTdTB2ZXJDaXhQcjBWQWtkV21TYlZpY2E3WXBkYXFmc2tWaXRmWEN5MkFjc2xyejhxbXY4LXBpX2RSd01meGlXZmZ0Z2NBay04Y1g5N1VqVGIxOW05eXpv?oc=5",
+   "source": "Euronews.com",
+   "country": "GB",
+   "published": "2026-12-09T07:59:57.000Z",
+   "fields": [],
+   "summary": "북한, 미확인 발사체 최소 1발 발사했다고 정부 발표"
+  },
+  {
+   "id": "неопознанныйснаряднадморемвюжнойкореесообщилионовомзапускесостороныкндр",
+   "title": "Неопознанный снаряд над морем: В Южной Корее сообщили о новом запуске со стороны КНДР",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeWd4cUc5Z21MZE9TeW1jZXJIaVRoRVhYOTh6Z2loMlM0X1Y3RmpvYTEtMzJwRmpoZm40Mzh0TXVPMVNXZGpDbUVySGNORVh1aXNaQXFBV0RpTHhVdF9Pc2NIZEhGS1pkdWl6Y2VIaVpwZmRRRlZCcVFDaHptUi1LbXpfemZVeXBmMHdXaThySHBHOWFCcXR2Q093?oc=5",
+   "source": "Life.ru",
+   "country": "RU",
+   "published": "2026-12-09T07:59:29.000Z",
+   "fields": [],
+   "summary": "바다 위의 미확인 발사체 : 한국은 북한에서 새로운 발사를보고했습니다"
+  },
+  {
+   "id": "northkoreafiresatleastoneunidentifiedprojectileintoseaofjapanseoulsays",
+   "title": "North Korea fires at least one unidentified projectile into Sea of Japan, Seoul says",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxU2d4MXpUQzh1Q2hwNGl4MEhxX2g3OUYxNnFHdV9WMTNPNEU3dlA3bElnYUxtVFhRTk5aWWxVWGNadTdSWjNFeVRZU3VCU1lLX3hyR2wtT29FdU9pRXUtc1pQSFprREtQZHpOQlQwb3lhUXZkWmpENW0tcldoUQ?oc=5",
+   "source": "AOL.co.uk",
+   "country": "GB",
+   "published": "2026-12-09T07:59:00.000Z",
+   "fields": [],
+   "summary": "북한, 동해상으로 미확인 발사체 1발 이상 발사"
+  },
+  {
+   "id": "начальникдвтупроверилработупунктовпропусканаграницескитаемикндрвприморье",
+   "title": "Начальник ДВТУ проверил работу пунктов пропуска на границе с Китаем и КНДР в Приморье",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vUy1tbXdQcDBJNC0yMHRjNTloV0lCcjhJWi1YbGM1ZjN0bVdtMEUxRl9WS3NHbjBwRFZETXhHZ2xyXzl6RWVaelZkRQ?oc=5",
+   "source": "UssurMedia",
+   "country": "RU",
+   "published": "2026-12-09T07:58:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "극동공업대학 총장, 연해주에서 중국, 조선민주주의인민공화국 국경 검문소 운영을 점검"
+  },
+  {
+   "id": "简讯朝鲜向东部海域发射不明飞行器",
+   "title": "简讯：朝鲜向东部海域发射不明飞行器",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMc1VVVFk0c0ZnT21UVVcydUtHMnZTeDQ4UmFiRS0zbUlMNTVuRmhSSGIwT19DVWVtaDcwWFQ5ZkNFbnZ5SDBFejVuMzduWmR1R3JjTGNNblhCQQ?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-09T07:57:14.000Z",
+   "fields": [],
+   "summary": "요약: 북한, 미확인 항공기를 동해상으로 발사"
+  },
+  {
+   "id": "northkorealaunchessuspectedmissileoffitseasterncoast",
+   "title": "North Korea launches suspected missile off its eastern coast",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRlRPODNaT0ZTN0xrQm1sclVjTHVha0VIMDBwTFByRGYtM2tvU0hyd2FSOUtyeUZkWFFUQ1RIU3ZwSkUwMmxJY3BhbTJfODdKOUp0UWdyM1VOLTcwTlNib0hlWll3ajZiNGk3RjBISmpoRnI0UWtVbGQ0dl8xMkg0Q0tuUUx0cElYVXhaQnlXUkx2RnhNQ0VUemRMQ0VQZw?oc=5",
+   "source": "Stars and Stripes",
+   "country": "GB",
+   "published": "2026-12-09T07:55:35.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 동해상으로 미사일 의심 발사 발사"
+  },
+  {
+   "id": "northkoreafiresunidentifiedprojectiletowardeastseajcs",
+   "title": "North Korea fires unidentified projectile toward East Sea: JCS",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYm9oQktHMFhhbE11bzI5bU16NW9ybXBfMDA3T2F3b3lpYkVnR2ZNaGpQMUg5UXhVWHA3UUtZTWVzMkRqWWVhOXU4bUM3TzRMX1NtWWxIT2pHajVpWFdEZURJblUzRnRDTENubUMzNlRvam4ybTlFYzhqVkdHV3J2Qmc5SWVySG9ZMFh3WC0wNU5Id2JRa1NzYUVtSmRRNDlySTE0VXJCY1JXOHk4d3ZwMw?oc=5",
+   "source": "Korea JoongAng Daily",
+   "country": "GB",
+   "published": "2026-12-09T07:55:05.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 동해상으로 미확인 발사체 발사 : 합참"
+  },
+  {
+   "id": "jcsconfirmsthatnorthkoreafiredballisticmissiletowardeastsea",
+   "title": "JCS confirms that North Korea fired ballistic missile toward East Sea",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanZtZVR3NzVuV3VGeGRNOENlbU8xYVVlLW05TDg5M3M3V2Y1VDY5b0VSNXNjaGJyQTRMVXNtSzUteUxkRTNQYjgyV3RjWWZKUGpxckF1NEY1VXZCSTZwZkRRTHpnaDJ2dWUyY3NGdEhEVERGSGQ5V1JET0JpLU1UNlhTcDJ0a1VOTUM4NGV4MkttSlhRQ1JNOENXNHIwYWYwZTRTLWREdmxwTjFtanZHSDBQazBPbGhabTdJ?oc=5",
+   "source": "Korea JoongAng Daily",
+   "country": "GB",
+   "published": "2026-12-09T07:55:05.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "합동참모본부, 북한이 동해상으로 탄도미사일을 발사한 사실을 확인"
+  },
+  {
+   "id": "кндрзапустиланеопознанныйснаряд",
+   "title": "КНДР запустила неопознанный снаряд",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUHowREpCazVEWV9DV2hKLXZqM3Q5WnlfcVFabWZqOFlfNE1VVTBXOG9FSXZ1a3pxc3ppTWJacmxvcF9VYm92QXMwSHNRUmRoQzFCR3UxaTlkQzdxRDd5M3M5YzBXUDd6YjFZVXlmZW9GWXpMLVdzZXJHZkhySHY2S0t5QzhHM2RBVnJGcE9B0gGTAUFVX3lxTE9zNXZmek1EX21oYXA2UGYxVmVIV1E0aE1GREs4NmpRd0gzNVZxakdZYkk5ek44d0Q4X3ZWY3EzTDBGb3ZZSGlIOGo1V29vbWFTdDdBeV80R0QwRGhlV3FscEczWkp4TXFNLXJGNF9JT09OZVFUeUdjWXNkODJObHo0UUt3eFp0QzdZZWtkczc3Z0VaSQ?oc=5",
+   "source": "NEWS.ru",
+   "country": "RU",
+   "published": "2026-12-09T07:52:00.000Z",
+   "fields": [],
+   "summary": "북한이 정체불명의 미사일을 발사했다."
+  },
+  {
+   "id": "社论dmz地雷惨案当真与朝鲜近期动向无关",
+   "title": "[社论]DMZ地雷惨案，当真与朝鲜近期动向无关？",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0pYNnAwVUpkWHk2Z3FLVWhTVllfdHdzSVgtbmhMbWZacGRSVVFIeEhlU0toYThDdWpmVjRMcFItODBfeF9ndm1iOTc5VHVwNEpOUmVxTldfcFRZU3F2LXNKS1B6bm53dUdNVjN5MEFvb0lDXzJpQ1ZhWmxmekN6NG42bHpVcUdpSTZ4TDBRUDdRbUliX3VWSGZNWGxuTDlY?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-09T07:49:57.000Z",
+   "fields": [],
+   "summary": "[사설] DMZ 지뢰 참사는 과연 북한의 최근 동향과 관련이 없는 것인가."
+  },
+  {
+   "id": "快讯日防卫省称朝鲜疑似发射弹道导弹",
+   "title": "快讯：日防卫省称朝鲜疑似发射弹道导弹",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4wNmJ3N2Q1ZnFDMGFPSWYtM1RKZzViTEwxeXpHQjdLaE8xOGU3UVdGT1daeUtmazg2S20wdDFWeGUyRlVVYk9zek9aQ3k0eHctdW1ZY25rYw?oc=5",
+   "source": "共同网",
+   "country": "CN",
+   "published": "2026-12-09T07:44:53.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "속보: 일본 국방부는 북한이 탄도미사일을 발사했을 수도 있다고 밝혔습니다."
+  },
+  {
+   "id": "快讯韩国联合参谋本部朝鲜向东海发射不明飞行物",
+   "title": "[快讯] 韩国联合参谋本部：“朝鲜向东海发射不明飞行物”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pd1pYTWtDVnNIMTB1RUNFV2gxNHNiUFFpbjlObGZKOHpjTU40TXlnaExYNDlRZmdfUlZOcW9za1RvVUNTdjkzV0Y4WktCRHFwUlJURjhZWHFLZXlmN25pRzZUWjc?oc=5",
+   "source": "아시아경제",
+   "country": "CN",
+   "published": "2026-12-09T07:39:08.000Z",
+   "fields": [],
+   "summary": "[플래시뉴스] 합동참모본부 \"북, 동중국해에 UFO 발사했다\""
+  },
+  {
+   "id": "快讯韩联参称朝鲜向半岛东部海域发射不明飞行器",
+   "title": "快讯：韩联参称朝鲜向半岛东部海域发射不明飞行器",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBac3dBSnRBSF91clJNYjByYi1rcWY4eGdGdTRLMzRraFdEVU5nOXZ4dllicjZ1UEJCS0RyTjN3bFdhWmRrZnJsMUY1blBuMjBpaDNSdzlCR1BkQQ?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-09T07:38:24.000Z",
+   "fields": [],
+   "summary": "속보: 한국 합동참모본부는 북한이 미확인 항공기를 한반도 동쪽 해역으로 발사했다고 밝혔습니다."
+  },
+  {
+   "id": "沉寂一阵后时隔39天又来了韩国联合参谋本部朝鲜向东海发射不明发射体",
+   "title": "沉寂一阵后，时隔39天又来了？……韩国联合参谋本部：“朝鲜向东海发射不明发射体”",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Nd0pXY0dIQV9SWlMxTVktcnBiUkFFNWxMdHlmZHpray1rblZZWWFXX2VzVWFkVWlFcjBMZDlFUGhIS1FQV1RmMW5BVFRvYlNJRjRF?oc=5",
+   "source": "매일경제",
+   "country": "CN",
+   "published": "2026-12-09T07:36:00.000Z",
+   "fields": [],
+   "summary": "한동안 침묵하다가 39일 뒤에 다시 오나요? … 합동참모본부 “북, 동해상으로 미확인 발사체 발사”"
+  },
+  {
+   "id": "정동영북한입장에서트럼프는기회의창닫히기전에활용해야",
+   "title": "정동영 \"북한 입장에서 트럼프는 기회의 창‥닫히기 전에 활용해야\"",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rU1RXSlc3OVVBZjNhSmViLTN6TGhsMGk5Q3lRRHNucnFZcGNMLXliT1lEQnZEbHFiMWhzV2gtbEFGdEdYbng3UmxiQTdteW9pRkdkVGo3Q1p2X1FGM0cyRkRGZ3ZfZzVYYlZ0alVYY2FwLUk4Nk1icNIBeEFVX3lxTFBqdWZLcTZoZzZZMk9PemNOR0YtaUNRSkk0bmEzTG4yMXZuLXRrdEdiMV9RcHhpU1M2eG5TR1pGdFI3amprWk0yUWdIM1Y4dExkckI1U0tNNmNRd3VyaEhwZHZyS2xac2E3aFFRNWV3ZmR4QlRZWHg4Sw?oc=5",
+   "source": "MBC 뉴스",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-12-09T06:44:33.000Z",
+   "fields": [],
+   "summary": "정동영 \"북한 입장에서 트럼프는 기회의 창‥닫히기 전에 활용해야\""
+  },
+  {
+   "id": "изгойнакраснойдорожкепереигрываетликимченынмировыхлидеров",
+   "title": "Изгой на красной дорожке. Переигрывает ли Ким Чен Ын мировых лидеров",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWRqbmp0RDd3cDc4eHRMblJCYmlfUWduNVlWWEFhR3NqbFBJRlhtbWp2TGstX25kc0M1NEZfcG1rT1ZxMUNuTmczRGVEMHdOdWVZMW85YnlaNFZEWVZiM1RWd0VhanFaVWo4VmRpYXVla3hzOFVZRGJsUHJQX3JhbW1Qc1FEakNZb2I1Q0x4M1R4Q3VRczBjZHRwOWQ4RG9jc3hKdHZndWhua2kta3fSAbABQVVfeXFMT0UxSUpxek0zZ0tUWWpVNFdsOFpHcDRiYXZnVE5sTTJMUDljR3lqWEtHV2NiT2lGMks2eXk2SWlJSGVQNGJNRnMxaG9hbURTVTZPWU1SZ3RuamxvWkdWODd0dUFpOEU1Z2ZPSmNzcUYydFZMUEN5bWYyeVQzMzlPdWQ0azVuZGZWXzdKaV8zc1NtUGltWWk2dlgyS056S0h1ZUxBWi1SM25YWVhtR1JDZW4?oc=5",
+   "source": "Радио Свобода",
+   "country": "RU",
+   "published": "2026-12-09T06:43:46.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "레드 카펫에서 버림받은 사람. 김정은은 세계 지도자들을 능가하고 있는가?"
+  },
+  {
+   "id": "австралияподтвердилаиспытаниеамериканскойгиперзвуковойракеты",
+   "title": "Австралия подтвердила испытание американской гиперзвуковой ракеты",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeERsR0NoMG1FNnhYVGNtdzZDXzdvSGt3VUpFV2llVXk2RlNRNWI5TlpfYWVMcW4wbnhkMjFJUGpqTGR3UmxRcktxeEJFN21tNmZDdWZnbFJKUUs2eWFqTV9NMWJkVEFPY0NBbXRJWmxIMTVlcVVaOWtJVTdmNnFtQ21jMl9BUHBZN0dReVI3VUtPanAzYlNRTEVVc3VIcWVWaUkzMzVLNlVfOWJ3?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-09T06:03:41.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "호주, 미국 극초음속 미사일 시험 발사 확인"
+  },
+  {
    "id": "강금실北김주애후계내정단계남북관계당장개선어려워",
    "title": "강금실 \"北 김주애, 후계 내정 단계…남북관계 당장 개선 어려워\"",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4UW9NUWl3aEp2M2RKNmhqeW41RDV5WTI2UHEwTmhONEh1MEpfR1ZNWGJGUlNOX0FtUDhHS1JEY3k1aHU0cjJxM0k3QkNzZkpTQmZrb2pNYVNRMGdqTDlvRVVNUFlqVndqWlE?oc=5",
@@ -49,6 +1384,18 @@
    "summary": "미국이 대북 정보 공유 제한을 대폭 완화… 한국 안보실장이 방미, 원잠협의 재개"
   },
   {
+   "id": "вхабаровскомкраесоздадутмуралосовместныхбоевыхдействияхвоенныхроссииикндр",
+   "title": "В Хабаровском крае создадут мурал о совместных боевых действиях военных России и КНДР",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa19VTmFtNlNnVmtXWms0TkJiSFF3emxZbEtCWnA4b29OcE4xMkRHZF9iSHVsSmJZNHp2T1ROSGt2Q3ZVTHdhWXhVREZUcUxlak1HMWsxcWpabHd4VzN5cEpIZFlqREZDcFRtNks5SFJLTHc2dWlRV20tWHNSQWxpajhrZTlLNDZDX1JMZC0teGxVaW9NaDVWaTNMQzdRcWplSjJ5OHJRUTFBOV9neFpteA?oc=5",
+   "source": "Ветеранские вести",
+   "country": "RU",
+   "published": "2026-12-09T05:31:52.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "하바롭스크 령도에 러·조선군 합동군사작전 벽화 그려질 예정"
+  },
+  {
    "id": "외교통일장관후보자도북미북일수교거론대북정책수정기류",
    "title": "외교·통일장관 후보자도 북미·북일 수교 거론…대북정책 수정 기류",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56OGZoenZmUW1ZUkFTYWRWd3RkVDMxQ1loUnExZGg0S2VQYlc4cmFOZ09tMTJqVnhSZE9hUWpabkFBTGh1T2NRcG91RW1DbjdzQTVzREUtNmpiMW1sUWRr?oc=5",
@@ -71,6 +1418,18 @@
     "security"
    ],
    "summary": "영국과 러시아, 서울에서 북한 군사관계 문제로 충돌"
+  },
+  {
+   "id": "коалициясообщилаоперехватебаллистическихракетнадэрриядом",
+   "title": "Коалиция сообщила о перехвате баллистических ракет над Эр-Риядом",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeUxoaG5sclQ2OUFMTDUtUGdCbi1NSzFXbzFnQlNINnRuUnEtRWc5UVpXaE81U2xhbHVaQUtUWHZnd1otMnJhdmlVZ1hqTExJVzZyN1B4R1dSZ184c0lVNktlb2w0cnFzbnJWNmFtX0dyc1BnVEV1NlFhZ0IzTGQ0anltV1N5NTFXTXpvbVlvaHl4SVJYRklId3NINXFqVXpzM1RyNnNoU0VOWFF4bzVlWQ?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-09T05:23:26.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "연합군, 리야드 상공에서 탄도미사일 요격 보고"
   },
   {
    "id": "southkoreasforeignministernomineebacksindependentsanctionsonnorthkoreafordenucle",
@@ -342,7 +1701,8 @@
    "fields": [
     "economy"
    ],
-   "summary": "김치, 북한서 ‘반년 식량’ 불릴 만큼 주요 먹거리"
+   "summary": "김치, 북한서 ‘반년 식량’ 불릴 만큼 주요 먹거리",
+   "via": "broadcast"
   },
   {
    "id": "이지혜경기의회국가보안법폐지추진에북한기념일학습논란까지안보교육바로세워야",
@@ -669,6 +2029,18 @@
    "published": "2026-12-09T02:35:12.000Z",
    "fields": [],
    "summary": "김정수호, U-20 아시안컵서 북한과 맞대결…8강 한일전 가능성도"
+  },
+  {
+   "id": "북한김일성종합대학인공지능학부각분야인공지능시스템구축지원",
+   "title": "북한 김일성종합대학 인공지능학부, 각 분야 인공지능 시스템 구축 지원",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14ZVNSODdpZ19HcTVzaGRBV1ZZczVLYXE5eHRGUGJiMVJCMVo4eV8ySENVN2ktTVNkSXptcmlKaVZmOWgyX2RFLTNkMWUySVFkUVpac3RGX3M5OVpNQ1VxM0R6RGN2U0FQZVpB0gFuQVVfeXFMTW4yVk5UOTJsTEtwTzdFSGFNQ2xsUjRwWFdwTFlDZ3BpWURlVTRiR3h1eklmOXduVGlKbXZNbEZyODljaUJIcWtoNzEzaDVwZWx3RW4xY3VrNkFjY1ZET1NKVnZUNVN2M3JUNEpnNGc?oc=5",
+   "source": "NK경제",
+   "country": "KR",
+   "published": "2026-12-09T02:33:00.000Z",
+   "fields": [
+    "education"
+   ],
+   "summary": "북한 김일성종합대학 인공지능학부, 각 분야 인공지능 시스템 구축 지원"
   },
   {
    "id": "강금실北김주애후계공식화시간걸릴듯남북관계개선어려워",
@@ -1607,6 +2979,18 @@
     "youth"
    ],
    "summary": "러시아 어린이들을 보호하기 위한 '김의 사자'. 영국과 스위스는 이미 비용을 지불했습니다."
+  },
+  {
+   "id": "зеленскийроссияхочетпривлечьеще50000военныхизсевернойкореиранее10тысячвернулисьн",
+   "title": "Зеленский: Россия хочет привлечь еще 50 000 военных из Северной Кореи, ранее 10 тысяч вернулись на родину",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2ZSclFoakF0cXhKOExlUmlqRUxGTzhNVFJ1ZkU4MEloSGRuLW1OeVdEMzRwLV81WDF0RUN5aEc5c0N2aWkwMVFHdlo4LU1RRElNLXd4UzhoMHJEVFdIdnVfYUZoZGluMFoyOTg5dmM5bDB2VExVeWRRalF2SWFITU5qWTJhbjUySWZXb0xKY0ZaZTZQRloxUDRXUnlSdTBoSVHSAaIBQVVfeXFMTlJVdFF3bnJIdG5WZWhxZ2VQMllPb1hjS0JDVDljb3JNSTlyTVhpTDdTcFU1RkNWNm1Ld3BBRTVOdENZdWRXY0VWUUNYOC1uT1IwQlpLUk9uMWtQdmNWMkpmWE0yWVpkZmhLZ0xoVVk4RExBM3NGdm1Kd3BCTHZLNW5lMlhXaTVXMDB4WjJ6ZUVQSldOVzF5M1BBNjZpWjZSTmd3?oc=5",
+   "source": "DW.com",
+   "country": "RU",
+   "published": "2026-12-08T21:47:43.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "젤렌스키: 러시아는 북한에서 5만명의 병력을 추가로 유치하길 원하고 있으며, 이전에 1만명이 고국으로 귀국했다."
   },
   {
    "id": "美한반도전문가들누가정권잡든미국내北관심떨어져",
