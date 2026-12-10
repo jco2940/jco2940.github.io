@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -237,6 +237,30 @@
    "source": "openalex",
    "added": "2026-12-06",
    "titleKo": "한국 근현대사에서 남북 태권도 거버넌스의 차이"
+  },
+  {
+   "id": "doi:10.51652/ksmca.2026.25.4.3",
+   "title": "분단 이후의 거짓말 : 남한 주민과 북한이탈주민의 거짓말 메시지 판단과 말할 의도",
+   "authors": [
+    "이선민",
+    "Junhyung Han",
+    "Hee Sun Park"
+   ],
+   "date": "2026-11-30",
+   "venue": "Journal of Speech, Media and Communication Research",
+   "countries": [
+    "JP",
+    "US"
+   ],
+   "lang": "en",
+   "topics": [
+    "diaspora",
+    "education"
+   ],
+   "url": "https://doi.org/10.51652/ksmca.2026.25.4.3",
+   "source": "openalex",
+   "added": "2026-12-10",
+   "titleKo": "분단 이후의 거짓말 : 남한 주민과 북한이탈주민의 거짓말 메시지 판단과 말할 의도"
   },
   {
    "id": "doi:10.5281/zenodo.24624913",
