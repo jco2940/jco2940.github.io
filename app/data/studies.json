@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-12",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,34 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.2105/ajph.2026.308822",
+   "title": "Active Tuberculosis Incidence Before and After a National Latent Tuberculosis Screening and Treatment Program Among North Korean Refugees in South Korea, 2008-2023.",
+   "authors": [
+    "Yerin Yu",
+    "Jakyung Lee",
+    "Daseul Moon",
+    "Eunah Kim",
+    "Jeungeun Seo",
+    "외"
+   ],
+   "date": "2026-12-10",
+   "venue": "PubMed",
+   "countries": [
+    "KR",
+    "US"
+   ],
+   "lang": "en",
+   "topics": [
+    "diaspora",
+    "elderly",
+    "health"
+   ],
+   "url": "https://doi.org/10.2105/ajph.2026.308822",
+   "source": "openalex",
+   "added": "2026-12-12",
+   "titleKo": "한국에 거주하는 북한 난민의 국가 잠복결핵 검사 및 치료 프로그램 전후의 활동성 결핵 발생, 2008-2023."
   },
   {
    "id": "doi:10.3390/su182312477",
@@ -119,6 +147,26 @@
    "titleKo": "비교 관점에서 본 전술핵무기: 냉전 시기 NATO, 파키스탄, 북한, 우크라이나의 러시아"
   },
   {
+   "id": "doi:10.1093/ahr/rhag537",
+   "title": "Thomas Stock. North Korean Ideology: A Cold War History",
+   "authors": [
+    "Joe Pateman"
+   ],
+   "date": "2026-12-01",
+   "venue": "The American Historical Review",
+   "countries": [
+    "CA"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.1093/ahr/rhag537",
+   "source": "openalex",
+   "added": "2026-12-12",
+   "titleKo": "토마스 스톡. 북한 이데올로기: 냉전의 역사"
+  },
+  {
    "id": "doi:10.19170/eebs.2026.50.4.61",
    "title": "A Comparative Study of “Wooden Language” under Communist Regimes: The Cases of Romanian and North Korean",
    "authors": [
@@ -198,6 +246,54 @@
    "titleKo": "남한의 대안학교에 다니는 탈북 학생들의 미디어 표현: 비판적 담론 분석에 대한 사회 행위자 네트워크 모델 접근"
   },
   {
+   "id": "doi:10.52946/jfp.2026.6.2.117",
+   "title": "Parenting School-Aged Children in South Korea: Experiences of North Korean Refugee Parents",
+   "authors": [
+    "Society for the Study of Family Policy",
+    "Hara Kang",
+    "Tae-Woo Kim",
+    "HyunHee Kim",
+    "SooYin Kim",
+    "외"
+   ],
+   "date": "2026-11-30",
+   "venue": "Society for the Study of Family Policy",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "diaspora",
+    "education",
+    "elderly",
+    "youth"
+   ],
+   "url": "https://doi.org/10.52946/jfp.2026.6.2.117",
+   "source": "openalex",
+   "added": "2026-12-12",
+   "titleKo": "한국의 학령기 아동 양육: 탈북민 부모의 경험"
+  },
+  {
+   "id": "doi:10.18338/kojmee.2026..93.55",
+   "title": "Rereading Rawls’s The Law of Peoples through an Ethics of Peace and Coexistence: Perceptions of the DPRK and Implications for Moral Education",
+   "authors": [
+    "Suehyun Jung"
+   ],
+   "date": "2026-11-30",
+   "venue": "Journal of Moral & Ethics Education",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "education",
+    "humanrights",
+    "politics"
+   ],
+   "url": "https://doi.org/10.18338/kojmee.2026..93.55",
+   "source": "openalex",
+   "added": "2026-12-12",
+   "titleKo": "롤스의 『인민법』을 평화와 공존의 윤리로 다시 읽기: 공화국에 대한 인식과 도덕교육에 대한 함의"
+  },
+  {
    "id": "doi:10.34243/jcas.13.4.243",
    "title": "Structural Reconfiguration of the China–North Korea Food Industry after COVID-19 - An Analysis Based on the Production–Consumption Nexus -",
    "authors": [
@@ -237,6 +333,27 @@
    "source": "openalex",
    "added": "2026-12-06",
    "titleKo": "한국 근현대사에서 남북 태권도 거버넌스의 차이"
+  },
+  {
+   "id": "doi:10.20970/kasw.2026.78.4.004",
+   "title": "The Relationship between Posttraumatic Stress Response and Posttraumatic Growth among North Korean Defectors - The Moderated Dual Mediation Effect of Self-Disclosure through Intrusive and Deliberate Rumination -",
+   "authors": [
+    "Hyeona Seo",
+    "Jungmin Kim"
+   ],
+   "date": "2026-11-30",
+   "venue": "Korean Journal of Social Welfare",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "diaspora"
+   ],
+   "url": "https://doi.org/10.20970/kasw.2026.78.4.004",
+   "source": "openalex",
+   "added": "2026-12-12",
+   "titleKo": "탈북민의 외상후 스트레스 반응과 외상후 성장의 관계 - 침해적이고 고의적인 반추를 통한 자기공개의 조절된 이중매개효과 -"
   },
   {
    "id": "doi:10.51652/ksmca.2026.25.4.3",
