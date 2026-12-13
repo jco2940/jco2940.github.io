@@ -2,6 +2,600 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "northkoreathreatenstotargetjapanslongrangemissilesites",
+   "title": "North Korea threatens to target Japan’s long-range missile sites",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmF3enptcXFlVExUVkxGdndIWnZXdzFxU1J6OGFtb2lSanMwNXdqdnR1WmtTT1gzcGc3MG9zZWFBVGpEcmJuaWxZTTNZQVNkeDJOcUVHN29qV3dzSkhZMjRxMThMSmQ0R0oyaHd4ek9DanQyQldjSDg1WnZSSnpNdFN6am1lcUlTLWsyUnJOWXMtN2E3MlNKMWZzMGNBTnFP?oc=5",
+   "source": "Minute Mirror",
+   "country": "US",
+   "published": "2026-12-13T09:01:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본의 장거리 미사일 기지를 표적으로 삼겠다고 위협"
+  },
+  {
+   "id": "nkoreathreatenstotargetjapanesemilitarysites",
+   "title": "N Korea threatens to target Japanese Military sites",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4YlFWZGd0ejlQNkRVRlVLR2tTT05IRlU2Z05TSFp4X0hzeWVZdFZMOGZxWGh5ZXl5LXgwZXpwZWFlblJ5aFhlWlNtS0tPS1U?oc=5",
+   "source": "وكالة سبأ",
+   "country": "US",
+   "published": "2026-12-13T09:00:28.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본군 기지 공격 위협"
+  },
+  {
+   "id": "кндробозначилагиперзвуковыеракетыяпонииключевойцелью",
+   "title": "КНДР обозначила гиперзвуковые ракеты Японии ключевой целью",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXpfaFVxZ3hKQ0JfRWtLY0JUaTZDdjE4MDdWR2Qyaks5SGdjbnN6N2lLOHFzSi05T3YyazhkYkVkU3ZRcDd6RkcwYmxOdUM2QnB1Uy13SktoYkxwWW40Zm5aQ2ZRUllRVDlJTmJWM2U3VGJVRG5DU2Z1cHh1d2xWNVRKUzhfTHlTR2lkREZWQlJWVGdibjBvVGtvaWRGNms3QzU3c0ZUTEw?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-13T08:54:31.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본 극초음속 미사일을 핵심 목표로 지목"
+  },
+  {
+   "id": "buckinghampalacealertedluxembourgpmtoandrewsbankersnkoreaties",
+   "title": "Buckingham Palace alerted Luxembourg PM to Andrew’s bankers’ N. Korea ties",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHFSOWs0TV94QlR1d3hFLVBzQlpHSm5hR0lTal82MGtwR09UeVpqeUprel9welR5UnNidW53a1UyOWRodTYxVFNhT25zQkhGdHF2bDhtMTFwS05CTWwwblhxVTBLQTk2NUoxc1JRV0t0SUJDd0Nla292MnZObVNjSnRrU1VJWlEyU2xaci1CM2NFdDczT0Q2Vm1hUUVNUnM?oc=5",
+   "source": "FlipItMoney",
+   "country": "US",
+   "published": "2026-12-13T08:49:02.000Z",
+   "fields": [],
+   "summary": "버킹엄 궁, 룩셈부르크 총리에 앤드루 은행가의 북한 관계 경고"
+  },
+  {
+   "id": "bbcбукингемскийдворецпредупреждаллюксембургосвязяхпринцаэндрюсбизнесменамиблизки",
+   "title": "BBC: Букингемский дворец предупреждал Люксембург о связях принца Эндрю с бизнесменами, близкими элите КНДР",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5ZWTRTZ0IxSGE0cElPX0tmM0ktZFhaUnFhcERzQlYtNUt6SDFlSW5td05RT29IZDFIdEZRYkN4QnJOZzRYREE?oc=5",
+   "source": "NEWS.am",
+   "country": "RU",
+   "published": "2026-12-13T08:49:00.000Z",
+   "fields": [],
+   "summary": "BBC: 버킹엄 궁전은 앤드루 왕자와 북한 엘리트와 가까운 사업가들과의 관계에 대해 룩셈부르크에 경고했습니다."
+  },
+  {
+   "id": "nkoreathreatensjapantotargetitsnewmissilecenters",
+   "title": "N Korea threatens Japan to target its new missile centers",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV3pzUnFVdkRISzJMQlI2azhNWFBJSFo2TEtxNHRTZ3ZlN2RxVEltX2JFVUZXbmVVZV9GUnUxUjlic25RbFVlMWhpLUJxdUQxSEx6RmNKSUdTN1lXRW5DSnhpSGNQOVNXTEctRk0xRkVyWXNBa1czOHlGYUZ5emxKemJBQllYcDdsREZjbllJNkg4cXVxc3lEdg?oc=5",
+   "source": "Mehr News Agency",
+   "country": "US",
+   "published": "2026-12-13T08:44:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본이 새로운 미사일 기지를 목표로 삼을 것이라고 위협"
+  },
+  {
+   "id": "bbcbuckinghampalaceknewaboutandreasbusinessdealingswithnorthkorea",
+   "title": "BBC: “Buckingham Palace Knew About Andrea’s Business Dealings with North Korea”",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHdlWUM1cmxFUkRaS1JQWmxlYmRwUkRWdDgxemJfb0ZRRTN2dXFLZXRHSE5IRUlUMnZhdDE2ZlBtc0RWSWgyY1VndWVvWjl3Nk5OaDNMbnFqYnpNWkFIeUMxZWQtY3l6SF91OHVBRmJsRFB6UmVRWVpGMzFjYTRpNEg3WG4?oc=5",
+   "source": "jiji press",
+   "country": "US",
+   "published": "2026-12-13T08:34:19.000Z",
+   "fields": [],
+   "summary": "BBC: “버킹엄 궁은 안드레아의 북한과의 사업 거래를 알고 있었습니다”"
+  },
+  {
+   "id": "金正恩惊传有神秘长子金主爱接班有变数",
+   "title": "金正恩惊传有神秘长子 金主爱接班有变数",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mZkNZR0YwN04yQVMzSVRiUkxjYXBsLWU5eUdpZGVfU3Y4dWk3RnFOWlNaVzQ1U2JyS3FnZHBndXRQeUpGclBjX08xOTVBemQzWlh4QXBNaTZxZW1ndGc?oc=5",
+   "source": "阿波罗新闻网",
+   "country": "CN",
+   "published": "2026-12-13T08:30:53.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은에게 신비한 장남이 있다는 소문이 돌고 있다. 재계의 왕위 계승 계획에 변화가 생겼다."
+  },
+  {
+   "id": "northkoreasaysitwilltargetjapansnewmissilesites",
+   "title": "North Korea says it will target Japan’s new missile sites",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqTl9uX2JEa1ZRS2ZVQWg0TmFERWlRWVNMVkdENHFsbTVzRHlsakI5c1dRT21pMlNSTUlFbmhkUkJEdi1ObnhvZ2RLLWZqUlZiN1dlRFZENmx5RGRZQ1QwVk1kV2xRNUNNMVBibmJn?oc=5",
+   "source": "Khaama Press",
+   "country": "US",
+   "published": "2026-12-13T08:18:41.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 일본의 새로운 미사일 기지를 표적으로 삼을 것이라고 밝혔습니다."
+  },
+  {
+   "id": "whoisreallycashingamericastechpaychecksbyfransiscusnangaroka",
+   "title": "Who Is Really Cashing America’s Tech Paychecks? -By Fransiscus Nanga Roka",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdWtoRDdFU0dlU0NQZWdvRDJTRHAtLWRvUGNVYXI1bmtnd1NuaEdLSTJ0OUl5ZUVrcjRCblBEYVNHSWlLWkpaUmpsOVp5UWxPVVhxd0dPTGFaY0xjbUdEZ2JUc2JpNDc0MG95MktXeU4zUG8tVThZU1pQaGZ1S1Vob1pWLXNNQWVmbnVXQ3ZPb0k1OG9qOVNNNDJldDZqbk1rWktrdA?oc=5",
+   "source": "Opinion Nigeria",
+   "country": "US",
+   "published": "2026-12-13T08:17:57.000Z",
+   "fields": [],
+   "summary": "실제로 미국의 기술 급여를 현금화하는 사람은 누구입니까? -프란시스쿠스 낭가 로카(Fransiscus Nanga Roka)"
+  },
+  {
+   "id": "вкндрназвалиключевойцельюяпонскиеракетыtype25развёрнутыенахоккайдо",
+   "title": "В КНДР назвали ключевой целью японские ракеты Type 25, развёрнутые на Хоккайдо",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON0NKTlB2T3kwSWFwV3k3OFlHbDVBSkNJMkdONGpORGNVZW5kOV9YRV8xSFdFUDJFSk9RdHFJQ1BDN05LQVVLYlYyZzZjdWZsajUyRXl0cmZma0d3WkE3UFE4UkpQQ1Q2ekpoVjBlRlRyNFF6ZFB3dDVCcDR0UUZ2b0lKOTNXSTA?oc=5",
+   "source": "AmalNews",
+   "country": "RU",
+   "published": "2026-12-13T08:13:44.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본 홋카이도에 배치된 25형 미사일을 핵심 목표로 지정"
+  },
+  {
+   "id": "北朝鮮は国内開発を促進するため装備品の国産化を強化している",
+   "title": "北朝鮮は、国内開発を促進するため、装備品の国産化を強化している。",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMDVpb0FiRzM3d0IzSFBXV0FMTTR4a2ttSUdJWXpzTk5PWTJFV2ZQbC12YzQ1NGdGd1RldGw3T19ZNDVzR3pHWGdUX1MtTUZWdVpGZXR2VXNyTG0xVTJFdzlBaUlaZXpSNUhwOENCbHl4UlVTZEEzVWJNd3FXZFd6ZFR5UTVyMGNVLTFjSGhiMUVwbk5kYjAxM1JYaHA5bXJ2VFRYYg?oc=5",
+   "source": "Vietnam.vn",
+   "country": "JP",
+   "published": "2026-12-13T08:10:04.000Z",
+   "fields": [],
+   "summary": "북한은 국내 개발을 촉진하기 위해 장비품의 국산화를 강화하고 있다."
+  },
+  {
+   "id": "北朝鮮は日本のミサイルシステムを標的にすると警告した",
+   "title": "北朝鮮は日本のミサイルシステムを標的にすると警告した。",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0NHcXBKOXFPeHJ1aWxRTU0xN2dMUFpseFB1UW50WWxoVTVCdVRfYUU0UXdMNnhNRnJiYk14QlZlZnNmQVB2R0NGRkh2MnBuMDN4ZmxRdkR5dlBmS0xuSFJTbi03aUFlbHZWRDZFQXd6NVVwdDVLVENBVEU0a2ZnbXdTRlUyNHNkY1d3V2Z4UHF6OWNfaGpMdXZjQ1o?oc=5",
+   "source": "Vietnam.vn",
+   "country": "JP",
+   "published": "2026-12-13T08:10:03.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한은 일본의 미사일 시스템을 표적으로 한다고 경고했다."
+  },
+  {
+   "id": "北朝鮮北海道への長射程ミサイル配備に反発自衛隊の配備先を重要標的に",
+   "title": "北朝鮮、北海道への長射程ミサイル配備に反発…自衛隊の配備先を「重要標的に」",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sbDh4cUdseDlTZFFLaUxkdEdWM2d4Wm9YTHZwcFctTHQwSHR1MXp2THdQZjRGZmM4b05WV1VOTUFkeTlXZUhHSE9GTjgwTjhSTmc3NjRlUkE2Q01WN3RJYXA5ZlFPSzN1VUJncmdQWl93UdIBVEFVX3lxTFBycy1HNW1nRktlWjZCbGFabGt5UE5USXNxTzJob3pCWVFHekczVHJhWGs3MTRHWkp2OTk4X0NVT0hFUFliV29UUWpzbmhvRm9aSW9zSQ?oc=5",
+   "source": "AFPBB News",
+   "country": "JP",
+   "published": "2026-12-13T08:05:52.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 홋카이도에의 장사정 미사일 배치에 반발… 자위대의 배치처를 「중요 표적으로」"
+  },
+  {
+   "id": "nkoreaslamsjapanslongrangemissiledeploymentkcna",
+   "title": "N. Korea Slams Japan’s Long-Range Missile Deployment: KCNA",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTWC0xZ3ZaYWRvN2tYX0Z4T3ByWmwtdXFzd0dLdy1JTlVSQ1dPRDZsXzlBYk9yQTZKUHM1UlZlcnZFODlSSHZWLXhCZFJja3BFWnFmUjZ4NW5feDM3aWsw?oc=5",
+   "source": "jiji press",
+   "country": "US",
+   "published": "2026-12-13T08:04:15.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본의 장거리 미사일 배치 비난 : KCNA"
+  },
+  {
+   "id": "北朝鮮の指導者は製造設備の国産化率の引き上げを要求した",
+   "title": "北朝鮮の指導者は、製造設備の国産化率の引き上げを要求した。",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEZ0Umg2cVhkaGIxZ2Y5M1RVam1rNVkxNWUxamNFS0RTTmJjWkZiOXA0M3NwR0RXeE9malVpOVRmYXktUE1xdGlnSW1oMVY2RjZKS2VOaDh6UlZmVlo5Z3oxMkhkZl9wbWV3VlVNUkJpcmwtdnItdVdfbjU5M2hRR0xHY293dTd5WTY4aG5jWEdfUGhreUYydS1R?oc=5",
+   "source": "Vietnam.vn",
+   "country": "JP",
+   "published": "2026-12-13T08:00:00.000Z",
+   "fields": [],
+   "summary": "북한 지도자들은 제조설비의 국산화율 인상을 요구했다."
+  },
+  {
+   "id": "普京会失去平壤后援吗",
+   "title": "普京会失去平壤后援吗？",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEJCX2J2T0JLYjFxUGUtSm1CcVZGNm5MNW0zQllsSEUxdW5ZckZjM2FQaFk5cUpTNURTcDI1cXp0Qk5Tel9pejhTWTZOYzVORHJYX1FtYmU4bFl0NkVXQUptcnVlUUhOQzVKM2pmSlg4cEkyVnEyb0lDUTNQcEU1VWF4TnAzOG0xWG1SZ0hKV3Z3YUJ3WHdINTBhSGhpYl9Va0swYWZ0OEp1Zjl1Tk9sMXBpb0l3UjlCQ0pkNk55VXhpV2VPV1pXY0gxTThvTkdZaGZNYlZ0aFprRFdteXh2TkhIZ3I1YTNvZG0xYXgwMHlod9IB8gFBVV95cUxOX3Z0MnpDSl9iSWZPSkRKMHZZcV9sdVFCNjRTS1E2R2JiRzc2Tk9Od0p4Z0FFbEk0SGRKeFRRelRHeVJuWUtrREY2bHVYbkYwa3cxa1F5M2t3RXZLekdIQlJzaEtpRFdkSFlDa3hVajU2RnNfM3N1VjRac0x2aThOX21NXzdSU1oxc1BRUUJyYVpUbnNGaHVxYU9WWUQtTlkybzNscDN1NnJtZGw3NzFkWjRZbEpJeVBrSEx2STdNTDkwOVZjaVRxdVp0RlJpTzk3VExZQ3ZNMHhCdDJlVVNtb0o2TEVKSThubTZiRUY1clBhdw?oc=5",
+   "source": "DW.com",
+   "country": "CN",
+   "published": "2026-12-13T07:56:29.000Z",
+   "fields": [],
+   "summary": "푸틴 대통령은 평양에서 지지를 잃을 것인가?"
+  },
+  {
+   "id": "northkoreasdualaistrategyforeigncryptotheftanddomesticewalletcontrol",
+   "title": "North Korea's Dual AI Strategy: Foreign Crypto Theft and Domestic E-Wallet Control",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVDk1NEpITGxoc2VXNEtZSERRQ3RueHFNSUdIcVNfMERyV2VRaEJWQ05XRS13UDUwYkV6NnVWSVVyYkZTOG9IOElUOWJ5U3RGMW5IT2JYTTBwRmhkeEpQcXVzWU1POUpxQ0hOVTdXemFDMmNrM2NxZHZYYWZTVTN6dkx1TDZ4Y2dIQUVpWg?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-13T07:55:37.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "북한의 이중 AI 전략: 외국 암호화폐 도용과 국내 전자지갑 통제"
+  },
+  {
+   "id": "japanplansrecord410billiondefensebudgetamidsecuritythreatsfromchinaandnorthkorea",
+   "title": "Japan Plans Record $410 Billion Defense Budget Amid Security Threats from China and North Korea",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR01tN3E2ZzFEWVFjVTIzdDlyd1ZOZVRmMHEzZnBjUGpnQ2VPRmxvamNkTkJoUk5yT0hfZkpuQ3ppSUdSd0Njci00R25oZk5GRE9tblRZZG1sTVQ0U0Q4QktuVnoyQ0VKaF82OGJaZlJhcUdVZUxfV3JsVDFIZzNRUVg1a2VnX1QyM0VqSnlQV3JNYXdObHpQLU9IM281VS1aTVIxUXBWQmdDZGFGNDlmM01Idk1DbWRzeDZRRVh4NEJrVE8y?oc=5",
+   "source": "Мілітарний",
+   "country": "US",
+   "published": "2026-12-13T07:55:33.000Z",
+   "fields": [],
+   "summary": "일본, 중국과 북한의 안보 위협 속에서 4,100억 달러의 국방 예산 기록 계획"
+  },
+  {
+   "id": "судвернулделозампредавэбрфдовлатовавпрокуратуру",
+   "title": "Суд вернул дело зампреда ВЭБ.РФ Довлатова в прокуратуру",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPazNjOVZGV09oZ19mcFNDZUd0N1BYdTZYTVU0WjJmcXdrX0xEQ1NSeXZRZ3FBaEp2X1FTeVV2NWJBYkJZc0hXM2NkNmM1UXUwSU1TT21LNEsyMkM2cmdHQjlDbmJqSzlVdjFvemtoNEhzdFRBaFJlRkRqVmlLVEgyejZpTUNaOEhNNzJWNUFZSE1VSW13Wm4yVUgwaTc?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-13T07:54:38.000Z",
+   "fields": [],
+   "summary": "법원은 VEB.RF 부회장 Dovlatov의 사건을 검찰에 반환했습니다."
+  },
+  {
+   "id": "northkoreabuildsfactoriesin60regionsbutfacespowerandequipmentchallenges",
+   "title": "North Korea Builds Factories in 60 Regions but Faces Power and Equipment Challenges",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMk1mY1VrclAxUHFnUGJfZFR4cV9IRG1JZDgwbXdyWnRJVEVCOUFJX1FKS1YzQXBjZ2I4TWN4LUt2ekUtOTRRdDd1RXdSZnZESjVVREE5b1BRWHJwU2NpNHJkNXVPRjNHNVdQUUM3YVF5NzVOSmI0SDBKY1lRZmpBbjFzYkN4LXROSGdwWQ?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-13T07:51:34.000Z",
+   "fields": [],
+   "summary": "북한, 60개 지역에 공장 건설했지만 전력 및 장비 문제에 직면"
+  },
+  {
+   "id": "海外で暗号資産窃取国内で住民電子ウォレット管理北朝鮮aiの二つの顔",
+   "title": "海外で暗号資産窃取、国内で住民電子ウォレット管理…北朝鮮AIの二つの顔",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1lnVXJBR1JTUXZhZzBxUHZVdVc2bUhlWWRCZzlKV0lFdHZLeFZ4MUZITGEzaE94UUJuTVNOY3dBUktObmhGOTdXS3Q4ZGtUcjZsN2UwOU1fR2UwUGJBQTloaTctTEQtS0JveVNTLWUxWFBWbDRxUlpVYV81ZnNkOF80YVJUdw?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-12-13T07:51:00.000Z",
+   "fields": [],
+   "summary": "해외에서 암호화 자산 절취, 국내에서 주민 전자 지갑 관리… 북한 AI의 두 얼굴"
+  },
+  {
+   "id": "hongikpyonationalsecurityactspraiseandincitementoffenseneedsfurtherdiscussionrep",
+   "title": "Hong Ik-pyo: ‘National Security Act’s Praise-and-Incitement Offense Needs Further Discussion’ ... Repatriation of Unconverted Long-Term Prisoners to North Korea Under Review",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5RXk0WW90cDdqRmZCcmoxTW52eEt4d3NJOTQyV3J5elMzajNmUDVZdkNRZzlZTEhyUnVOeW1ZdmY1RFhGYkdXaHk5SDVXdjFCWUxNUXpab2w?oc=5",
+   "source": "파이낸셜뉴스",
+   "country": "US",
+   "published": "2026-12-13T07:43:40.000Z",
+   "fields": [],
+   "summary": "홍익표 “국가보안법 찬양선동죄 추가 논의 필요”…미전환 장기수 북한 송환 검토"
+  },
+  {
+   "id": "кндробъявиларайоныразмещенияяпонскихгиперзвуковыхракетнахоккайдоцельюсвоегострат",
+   "title": "КНДР объявила районы размещения японских гиперзвуковых ракет на Хоккайдо целью своего стратегического оружия",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc0J2YlpNR1ZlVkpVa0pZVllYYkVaZnhYVE40RkV1ZzVFYV9aUm5ZRjZMTC12VVJvQlB2R3dGa2dDWXZDNTNoVzEwUHBiNVFOTEU0N2ltek44cUlqc01XelY5M0d0cm5yeWtxcXBjLXNrNHFSb25obUhDSUxBVTF1ZldZR3l1cmRxclp1ZUp0empVVXpWNmhFTHhXS2ROZzBkRXpZdGJTcndxT2ZKcFcxZXA2a01EaWczUHZ2UjJPRHBFMUVVakhJWnhGUXAtckNpZXh5c19VdzctX05iOHFGLWEyYjU?oc=5",
+   "source": "Портал РЕПОСТ",
+   "country": "RU",
+   "published": "2026-12-13T07:34:21.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 일본의 홋카이도 극초음속 미사일 배치지역을 전략무기 공격 대상으로 선포했다."
+  },
+  {
+   "id": "buckinghampalacewarnedluxembourgpmaboutandrewsbankersnorthkorealinksreport",
+   "title": "Buckingham Palace warned Luxembourg PM about Andrew's bankers' North Korea links: Report",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOHhIVEZrV25wZkF5b0d0dzAwTExBTXBuLWwwU0JYME5VRGdINFp0Uy1XRDNCeUx0dGkxRXpzT0N4Z0gwZmdSYXFsYzhndWt0eTlwNGxJRGlHYXFjRGYtZ0ZXRUF5LXdGZGkxY1ZUSEtMZ285LWpzLW1qdzlsVzE2OS03YWtQMmJCeGFEY2pwNnZpREJybnBSYkdpRHcwNm53VktYN1pmcXlSaDBlbzV0SVdMeWxNNU85cjl3NWhXSDg1TFdLWEVpeTVXeFY2bUJEdlBZUlVZYXRDMjBjUGRiMi1JWlBwLTJKRVB1WdIB8gFBVV95cUxOdGpHQ0hPWHRWMUlISF9YenBxb3J2SnFKenV0eHBxY2JuMXV0NXFCT0V2clV1c1lSaC1iTkFDQmRsVGFFWG1FYnlETUZWYTN0R0RBcjAzMGFFUFZ1RzYxTlJfSWpFZk1sQTRZQ1ZBUVVaRFBxMnp6M1lHWG5hbU8xc0h6R0NfTkIwOW8wek5FVmhlV2QtcjhyRHllbkJsbUx5d3hZV2V6Q0YyV3Fob19VaHFlck5PT0pSWjN0RHBnbl9obDRPc0puUVhndHJuZV9KbkxBVmhqV1JBWFg4RXFZNjFJcWo5a09SaktKODAzcHZDZw?oc=5",
+   "source": "The Times of India",
+   "country": "US",
+   "published": "2026-12-13T07:27:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "버킹엄 궁전은 룩셈부르크 총리에게 앤드류 은행가의 북한 연계에 대해 경고했습니다."
+  },
+  {
+   "id": "北朝鮮北海道への長射程ミサイル配備に反発自衛隊の配備先を重要標的にkoreawave",
+   "title": "北朝鮮、北海道への長射程ミサイル配備に反発…自衛隊の配備先を「重要標的に」（KOREA WAVE）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtTlBHVGhBVDJJQkk5LWZVc2d0SjdKNkUxN3JKNGljdjFnMGM3M0xwZFFsVjRzTko3dm1YejZXVTNHb3pnVkVBVEw4Q2s5TWtTTHlwVWR3b05mMk03VVhwRzUzbTBuX0RFOHVMM3pYUnk4Zkp2X3dpTktOZmFuR2s?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-13T07:21:19.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 홋카이도에의 장사정 미사일 배치에 반발… 자위대의 배치처를 「중요 표적으로」(KOREA WAVE)"
+  },
+  {
+   "id": "долинаприступилакработенадавтобиографией",
+   "title": "Долина приступила к работе над автобиографией",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc0h0U2lxTVBnS2otVjJ3bjJFSldsSElmWFZRcm4xX3JDdEdKY0NwcnptckRkSXpwdFF0UmQ4QzZEV0RUU1QtQUlDNUdLYnhZTU45WE9FMkZudFR2Y1hDT05XLWY3cDZJUUVNV1lVcW9GUkI4RjAzNTVudDg4MmJva281S2lMT0NvRTNKckY3UDU?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-13T07:14:29.000Z",
+   "fields": [],
+   "summary": "Dolina는 자서전 작업을 시작했습니다."
+  },
+  {
+   "id": "крупнейшаяавиакомпанияприостановиласервисыпослекибератаки",
+   "title": "Крупнейшая авиакомпания приостановила сервисы после кибератаки",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczBQNEpmbkw3NnlPVjRwZkVybTFnbzNaeTNlVGI1dFhaQ1UxYUhLdU9PdmtINng1SmNtNVhHN2ktaENaMV9YU0o5Uy0zYXpWS0RJblB4cVlLZDgyQ3ctVV9ENFFaMm00XzB6akpMVjJ2T3N5aU9xeTlVRE5wSFZadmJLV1V6SnhEcldPa2RsZ9IBlAFBVV95cUxOODR3N2JWeXlCcHJvR1VrRG1pOVhCNXpVcjZ1Tk1DdVE0VVlXUmpDb3NSSGk2TDhDZ3BDZFBYSklHWTlBdEVHMkN4Y3dYVUVXeEtBLTlQWHlnSkl1andUVFdvUFlOQ05IekdrdTJIWEdBcDZEMmZkeWV6Q0x4SHdkd2ZHb3lMV2thRVFqREFRWmhWSnA4?oc=5",
+   "source": "NEWS.ru",
+   "country": "RU",
+   "published": "2026-12-13T07:12:00.000Z",
+   "fields": [],
+   "summary": "사이버 공격으로 최대 항공사 서비스 중단"
+  },
+  {
+   "id": "японияисевернаякореятеперьопасноблизкидругдругу",
+   "title": "Япония и Северная Корея теперь опасно «близки» друг другу",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeTBvTGVvQlJCVTFKQlNOTzlfTkRmWVZlS1FUQXJZZjhQNmN2cF91aGg0ek42ZG9taElkWmxMdzk1NGJ1djdpSTB5MTNwWU4zV285bzBWMm94blBmM0tKUFlXR3dncVdLQ2NxaUdmbmsydHM5NmU0UThCQzF3alBZeVNBVmVYSFljbi03eGtrY3ByWWd5VnE4TkdZY0djb3hk?oc=5",
+   "source": "newizv.ru",
+   "country": "RU",
+   "published": "2026-12-13T07:08:48.000Z",
+   "fields": [],
+   "summary": "일본과 북한은 이제 위험할 정도로 서로 '가까워졌다'."
+  },
+  {
+   "id": "日本在北海道部署远程导弹朝鲜严厉谴责战略武器将锁定日本部署武器地区丨c视频",
+   "title": "日本在北海道部署远程导弹，朝鲜严厉谴责：战略武器将锁定日本部署武器地区丨C视频",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qR1Fqak00el94dHU1dFQ1R0daUks2Rk1oWUtjb2ZDR1pSVlhRdzNjMFdUekotRnVpdUtRYXZBNWhpdmxhUjVDTlA2R0lvOWwzRV9kNzVVaW4tclRoaVlFdVo2WQ?oc=5",
+   "source": "四川新闻",
+   "country": "CN",
+   "published": "2026-12-13T07:04:25.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본, 홋카이도에 장거리 미사일 배치, 북한 강력 비난: 일본이 무기 배치한 지역을 전략 무기가 목표로 삼을 것임丨C 비디오"
+  },
+  {
+   "id": "北朝鮮を観光してみたい中国人は６８５日本人は関心がなく１０以下韓国統一研究院の調査結果",
+   "title": "「北朝鮮を観光してみたい」中国人は６８．５％、日本人は関心がなく１０％以下 韓国統一研究院の調査結果",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWNha0ZCaGR0Uk1qMUUzVEpNTDh0VzNVVXc0YndXNzJqRURHMDhEdVNKcU9KYXVEUnlNWDJQZ0R0Qk1JTHRUVWtyNUppb3hXWnNRb0d0Nk5VT3ZwT0g4aFdqLWNwQTVQQUNOaUxwRG5xRWlJLXJnZXVFUTIyWTNfNWRSRTlWTC0z?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-13T07:01:18.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "‘북한을 관광하고 싶다’ 중국인은 68.5%, 일본인은 관심이 없고 10% 이하 한국통일연구원 조사 결과"
+  },
+  {
+   "id": "militaryescalationineastasiapyongyangthreatenstostrikelongrangeweaponssitesinjap",
+   "title": "Military escalation in East Asia: Pyongyang threatens to strike long-range weapons sites in Japan",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcFg4OUQwZGJJRzkyTlRHOERac0VuQnJFNUVPNmtxc2FQR3ZYSzI3TDN6R2g3RzQ3ZG51bk5rWU8zYWo5SjZ4d2JfNjFTZlFUdjl4NEltMHpVWmY5SVRRRlJhczJLNnM2YTdQaUt2bTl2UEV2eTBYY291Z3JfQTBGb04wcTFLSExOSHBQTmNHX3phd1Vmc2RKb3ppVVJYckc4Rk1mVVNvNXhFektQOFJGa2hoZGRIMnRNN2NUcnNlX1pOd29zUjE5M2FZdkZnNDQxeHU1OWpBTDRqc1M1Q3VyQUln?oc=5",
+   "source": "صوت الإمارات",
+   "country": "US",
+   "published": "2026-12-13T06:44:58.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "동아시아의 군사적 고조: 북한, 일본의 장거리 무기 기지를 공격하겠다고 위협"
+  },
+  {
+   "id": "японияготовитсякзатяжнойвойнесми",
+   "title": "Япония готовится к затяжной войне - СМИ",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbFlUcmNTUEtldXN3UEkxY3BSNmd0ZWxNZHdROXkxOEZkOUtXZDVMVzd1cDFGRE1wUWZHdnF4Q3ZiNHVoSTYySHJnb1dSWGd3djVac094OEJ1cl9acnRhWnBPSGlzSWU0ZTY0N1hLV3UyancxbUxXOE55b0pTNXN6RWo3MFYyZGVyN2fSAYcBQVVfeXFMUEQ5ZXJLUkZadXVUNUQ5MUlSYUh1bUtjZWdvZzlwMnNsaHRZV0ZRNklHQW5FV25CTzhxZXRhdTJ1dnRCNWNOZ0xCOC1vel9ndlB1ck8xU1VBQmhaNW9DVXBMZzFFcWpnelpLTlIzejVJZWYtdkg4MjB3VTRvSTctSEpwMlZ3WUpj?oc=5",
+   "source": "Korrespondent.net",
+   "country": "RU",
+   "published": "2026-12-13T06:36:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본은 장기전을 준비하고 있다 - 언론"
+  },
+  {
+   "id": "朝鲜高官批评日本在北海道部署长射程导弹",
+   "title": "朝鲜高官批评日本在北海道部署长射程导弹",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mc1dwU0VxNnV4YlhsOWY1NDMzbG56NndKQjFaTll3d0NXZElFUWxHTFAzOGtXcXRGZUQ2VFJGcmZqMkkxSDV4TjJtX3JuWlVHZzZ3bnB1WQ?oc=5",
+   "source": "共同网",
+   "country": "CN",
+   "published": "2026-12-13T06:31:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한 고위당국자가 일본의 홋카이도에 장거리미사일 배치를 비난했다."
+  },
+  {
+   "id": "pедкоепосвоейжёсткостипредупреждениекндpяпониибазытокиовключенывнашсписокцелей",
+   "title": "Pедкое по своей жёсткости предупреждение КНДP Японии: базы Токио включены в наш список целей",
+   "url": "https://news.google.com/rss/articles/CBMi6gVBVV95cUxOQ3ZSaDZpTlU1Y2NoczgzaVRYRzdmZHl2UlZjMExkZGJWWGJTTXFfY053MFU0UGoySDRaY3VqRnRXc1lGU0ZXTGstRU5yTXRmNEZQc2U4MFFrdEFfeGVGRnNCczliaGdMVDA0R0hnM2JBU2c5MmRXNXZuX0FLWVliWG00UXBBbWRSSWtLb0F6eDJfYm5tMFdNWVQwRnNsM0M3UnFNdnp3a3hMUFZ6ZkNDc1hFMUVILTc4MXJ1azNELWZhemd4enU5X0ZWRS1NWHNDaXRBMk1NcWg4TnN3Mkpoak5sUU9xWlpLVFhDYlMyV2E1cHpWQ3V6UXVCelZIYnU2N0hPQkczVzh1RnpqM2kyVWVkcmE4b1kxTU5saFczb1NGUTRVQ3pIblBMRUY5RVd1bl8xaEtQcjZXTERuR2RIUnluY3Q2T0VGd25hamFPeFlIYXh3VWMtaGlFYV90Qjl1TGdZc0dEalc1Q2xJQnV6TDdoMjBEeVRzMkM0Qm90amc4M0JRQUduR2ttTFJnaGhJUnFBejVNUFdhSXFnZjc2b0NGTFB4cU1uQ2NOXzFock9yQnRsRWc1M2lkNE5SMHFWOU1KVVYxZDFNNnVJNlhuazViVUVDZVNRMWsyTlQyc3VnbFllM2hkOGtUUU5xRXBQNnloV2p5NHJzZHVIOUw0Z1RhVk9ZTzlvdGNpcnNJejBERFJIbEp3Vk9qR2ZEc0FzcXlmWEoxek54Ymdhcm5yVDNfLXRYT3RsdHZpVUVOS3hkY1ZrM2tzNXZHaFlEVTNtbWNHaWdXaWdablZpMGtCSUxoRktfd0hzQ3BkZTVLUy1lRHI0bmdmZkVBQlFpOFBCNXczYnI3dDZMN2NRbWllZXdQQk5LSnktMXN4MFBRRkNwcHVCdGRRcmxWMXhfWlIydFcxRWJqN0VOcVNkakdrSzk5TkxxQnUydmZ4MTIwdG4tNHF4aFVEWWVlRTAzWUlXdUpDMjRXZFU4QdIB6gVBVV95cUxOQ3ZSaDZpTlU1Y2NoczgzaVRYRzdmZHl2UlZjMExkZGJWWGJTTXFfY053MFU0UGoySDRaY3VqRnRXc1lGU0ZXTGstRU5yTXRmNEZQc2U4MFFrdEFfeGVGRnNCczliaGdMVDA0R0hnM2JBU2c5MmRXNXZuX0FLWVliWG00UXBBbWRSSWtLb0F6eDJfYm5tMFdNWVQwRnNsM0M3UnFNdnp3a3hMUFZ6ZkNDc1hFMUVILTc4MXJ1azNELWZhemd4enU5X0ZWRS1NWHNDaXRBMk1NcWg4TnN3Mkpoak5sUU9xWlpLVFhDYlMyV2E1cHpWQ3V6UXVCelZIYnU2N0hPQkczVzh1RnpqM2kyVWVkcmE4b1kxTU5saFczb1NGUTRVQ3pIblBMRUY5RVd1bl8xaEtQcjZXTERuR2RIUnluY3Q2T0VGd25hamFPeFlIYXh3VWMtaGlFYV90Qjl1TGdZc0dEalc1Q2xJQnV6TDdoMjBEeVRzMkM0Qm90amc4M0JRQUduR2ttTFJnaGhJUnFBejVNUFdhSXFnZjc2b0NGTFB4cU1uQ2NOXzFock9yQnRsRWc1M2lkNE5SMHFWOU1KVVYxZDFNNnVJNlhuazViVUVDZVNRMWsyTlQyc3VnbFllM2hkOGtUUU5xRXBQNnloV2p5NHJzZHVIOUw0Z1RhVk9ZTzlvdGNpcnNJejBERFJIbEp3Vk9qR2ZEc0FzcXlmWEoxek54Ymdhcm5yVDNfLXRYT3RsdHZpVUVOS3hkY1ZrM2tzNXZHaFlEVTNtbWNHaWdXaWdablZpMGtCSUxoRktfd0hzQ3BkZTVLUy1lRHI0bmdmZkVBQlFpOFBCNXczYnI3dDZMN2NRbWllZXdQQk5LSnktMXN4MFBRRkNwcHVCdGRRcmxWMXhfWlIydFcxRWJqN0VOcVNkakdrSzk5TkxxQnUydmZ4MTIwdG4tNHF4aFVEWWVlRTAzWUlXdUpDMjRXZFU4QQ?oc=5",
+   "source": "Tasnim",
+   "country": "RU",
+   "published": "2026-12-13T06:27:54.000Z",
+   "fields": [],
+   "summary": "일본 북한으로부터 드물게 심각한 경고: 도쿄 기지가 우리의 목표 목록에 포함되어 있습니다"
+  },
+  {
+   "id": "北朝鮮3年で60市郡に工場建設電力設備難なら空っぽに",
+   "title": "北朝鮮、3年で60市・郡に工場建設…電力・設備難なら「空っぽ」に",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVUxNMW9IUk8ydkJ2d1dXXzg2OW1ablBJTWpYdUJJZTZkdENNVXpnWlFtLS1SWWxNWkpiUFVWNUVYWGg5cjhvYUdrQWM0bFJteC1ocjVWMXFJaUhobnBVSmQ5SXJSamVveFRUeW9jOGZCaWdIVDUzYkpLU0FPRHlmUnhHVUU3UQ?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-12-13T06:27:00.000Z",
+   "fields": [],
+   "summary": "북한, 3년 만에 60시·군에 공장 건설...전력·설비난이라면 '하늘'"
+  },
+  {
+   "id": "朝鲜金与正地位上升晋升长官级党部长",
+   "title": "朝鲜金与正地位上升，晋升长官级“党部长”",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGY1UkxKeno5bXg1ZjIzRllGUWV4bmwxNlZjT2htTXdNdXhENWExVmxCa2pTX0F3RGw1VmhucElIbU1nUFVSZHFfei0zUmJkTktMbDZ1VmFTMTU1eHVQMnEybTAyX1lfSFZmZnU3d3BJY1JtZXUtTnVEaDFMcldBMThBVHdmeHpSSmpkTnczalh5ZEhpb0xnUA?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-13T06:10:49.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 김여정, 고위급 '당상'으로 승진"
+  },
+  {
+   "id": "кндрпригрозилавзятьракетныебазыяпониинаприцел",
+   "title": "КНДР пригрозила взять ракетные базы Японии на прицел",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3AtMnJoTXQ2YVd2WFBLb19HRlJqU0NfNVlRTkFGRTJCaF9IX1hTci1aTVl6R1RxSWVXeFF1alRKZUN6SDh6R21sUTJHcmF6Umg2MmdNYUMzaXpxc2hxUDdmZ2N3ZDBxNzZVSnNGaFJjclczcmJDQUZXc2lYajRhUHo3WGZJMnlTT3J4LTAtcWI?oc=5",
+   "source": "Радио Мир в Беларуси",
+   "country": "RU",
+   "published": "2026-12-13T06:04:30.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본 미사일기지 공격 위협"
+  },
+  {
+   "id": "palacewarningoverandrewbankersnorthkorealinks",
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BWkRucDlveF9LY1NyamZuZHpYYW03LXpmV2lQYzZnbTJ4bjNiTzk4YUhrVjgzeXFXRkI3dTVPS0hBT3BQTTdHY1dlMTVBclRPdGhZTUpuWTd3Q1E?oc=5",
+   "source": "BBC",
+   "country": "US",
+   "published": "2026-12-13T06:01:25.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "앤드루 은행가의 북한 관련에 대해 궁전 경고"
+  },
+  {
+   "id": "北朝鮮系の偽採用攻撃日本でもマルウェア感染の疑いnadanews",
+   "title": "北朝鮮系の偽採用攻撃、日本でもマルウェア感染の疑い（NADA NEWS）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yYlEwSzZ1N3I3ZUJXamFKUG9lQXNrNWR1REc1TUdJV1o1YWtsRVloWFZjLWtVa29CbTR5QmdraUJCWUF4OUdFamtPN0JVVDBLX2l6SnhQMnhCb3EzMjRsc0d2d0swbUZFb3JsNkFaZVFkZnROTDdVYkpRbkNHUVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-13T06:00:00.000Z",
+   "fields": [],
+   "summary": "북한계의 위채용 공격, 일본에서도 악성코드 감염의 의심(NADA NEWS)"
+  },
+  {
+   "id": "севернаякореяпригрозилаответитьнаусилениеракетногопотенциалаяпонии",
+   "title": "Северная Корея пригрозила ответить на усиление ракетного потенциала Японии",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FLWZFSGhYQXUtVm56bDI0MUxieVk5dEZ0Y2RhNng3OG5IYXk1T3hzWFkxT3pRWWJ2Z0wwZWZvQUs4N2YtZU10UXBYT1JnclhzeWgwTUR3?oc=5",
+   "source": "Устинка",
+   "country": "RU",
+   "published": "2026-12-13T05:44:35.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본의 미사일 능력 강화에 대응하겠다고 위협"
+  },
+  {
+   "id": "chinacouldbackusnorthkoreatalkstocounterrussianinfluencesaysvictorcha",
+   "title": "China could back US-North Korea talks to counter Russian influence, says Victor Cha",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdWIyYWhXaVVsclNhV3ozSS1TYWlrRDlJN3l0OE9iaDV1ZDlXS1I3Tkl4YnVZZHpzOExRRmtJNW9qUEdYaGhHWVVqRDQ0QjZGRGhZRDExRlJXeTZRZEgwVWFHZVExUnFXN2NObUxWVVRCVmdMY2NPT3NGRWFHeTNHWUFTcm82QTlVbmgyM0wwcWQwQzhnTXlWbjlISmZ5WnlVSl9Ga1BjOFhrckg1a0xoWlBtZll0R2c3TVhVSktoSV81UEFaU2t2UEV0bElYVzRLVEtnRTdSWUoxV3R4OGc?oc=5",
+   "source": "The Star",
+   "country": "US",
+   "published": "2026-12-13T05:33:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "빅터 차 \"중국, 러시아 영향력에 맞서기 위해 북미 회담 지지할 수도 있다\""
+  },
+  {
+   "id": "中外长王毅访韩时的南北两国表述政府严正抗议",
+   "title": "中外长王毅访韩时的“南北两国”表述…政府“严正抗议”",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVjZaUGNzaDlZLTRYSnRRV3RYb25Uc2kxRmxRcXFNY2wzSkRzSml6YVVMWi1QLWJhb0FYeFJrVTRNb05kN2R5dnlGVUdUWElUdzgtOUVhRWlTUWFBc01yYWFmQ3pFdkpSMklEZGtIdkFENGZvNTFpMUViTzA3MDBQQUFLMnppMld6R0dHc2x3?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-13T05:30:57.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "왕이 中 외교부장 방한 중 “북남” 발언…정부 “엄중히 항의”"
+  },
+  {
+   "id": "хуситызаявилиобударахпогазовомузаводуифинцентрувэррияде",
+   "title": "Хуситы заявили об ударах по газовому заводу и финцентру в Эр-Рияде",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFd6WmFDX0JxQ2VpOTYxZThpc1M0QWlYR3BBWlhycTRfdXZkdGNiU29Kc1R4dlZPS01pZnBFUnFSQlRhYk5EUlNlUnJ6cjRxejRJVTlJR2lUdEZCWGh1MWlLNmtxYXpOTldkVFNXY0x5ZUx2NWlnZzNpbDEwd3lRWGVCZ0tFZ3ptS29HZEVwdTg3LXNHLTlLV0FvQUpFMDgtR0E?oc=5",
+   "source": "Мировое обозрение",
+   "country": "RU",
+   "published": "2026-12-13T05:30:45.000Z",
+   "fields": [],
+   "summary": "후티 반군은 리야드의 가스 공장과 금융 센터에 대한 파업을 발표했습니다."
+  },
+  {
+   "id": "hongihkpyocallsforrealisticstepstoresumenorthkoreadialogue",
+   "title": "Hong Ihk-pyo Calls for Realistic Steps to Resume North Korea Dialogue",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FU3BuNUpHcUtZQ3daQ2tWb0l6cjYwMk9SdzJLX0tOdjBULU4zMjRfWUdsZy1KS2NuOXZfdUNEelVtZmZ1VG5EMVpvZUxCRTBINDJz?oc=5",
+   "source": "매일경제",
+   "country": "US",
+   "published": "2026-12-13T05:30:02.000Z",
+   "fields": [],
+   "summary": "홍익표 \"북한 대화 재개 위한 현실적인 조치 촉구\""
+  },
+  {
+   "id": "洪翼杓与其一味制裁施压不如积极寻找重启与朝鲜对话的现实方案",
+   "title": "洪翼杓：“与其一味制裁、施压，不如积极寻找重启与朝鲜对话的现实方案”",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xaWtrS1ZVc0VaaC1ZRzNSNy1mN1BQRkJFMkdUdjhIX0FHQnVnS0Z2anJRUEt2RW96cDNrYml3Vm5JdkdINXh2a3JWWW5Vc3FRV0RF?oc=5",
+   "source": "매일경제",
+   "country": "CN",
+   "published": "2026-12-13T05:30:02.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "홍이표 “무작정 제재·압박하기보다는 적극적으로 현실적인 해법을 찾아 북한과 대화 재개하는 게 낫다”"
+  },
+  {
+   "id": "ホンイクピョ制裁圧力より北朝鮮との対話再開に向けた現実的な方策が必要",
+   "title": "ホン・イクピョ「制裁・圧力より北朝鮮との対話再開に向けた現実的な方策が必要」",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vZ1BrYVZMNXdKUmc5bEZrZ01ldWlBYVAzVW1abEdEd2hXekcxZU0yQV9xLXZUd3FRNzctSGJxdWtDaXpSdDJfNC1BaUdxQTJoeGNv?oc=5",
+   "source": "매일경제",
+   "country": "JP",
+   "published": "2026-12-13T05:30:02.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "홍익표 “제재·압력보다 북한과의 대화 재개를 위한 현실적인 방책이 필요”"
+  },
+  {
+   "id": "northkoreasaysjapanshokkaidoglidemissilesiteswillbetargets",
+   "title": "North Korea says Japan's Hokkaido glide missile sites will be targets",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVgyMXBERTZkRFMtVUZqemZ0VGp1M2dxejY0ejg2WVd1cXZlRXJMUWdGcEVZREktQWxEUVNsWFV0VzQ4MTNmU3dReHVWVWFaVHNmNUUtbGJJZ3pTT2ktOVU0ZFlmTjFPR3UyVGY1bmdia01ZODlYbWJ6WDduOVV4ZHdKYkdiQ1psaWUtaFhhYWVWbzg?oc=5",
+   "source": "MLQ.ai",
+   "country": "US",
+   "published": "2026-12-13T05:22:38.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본 홋카이도 활공 미사일 기지가 표적이 될 것이라고 밝혔습니다."
+  },
+  {
+   "id": "朝鲜警告将日本远程武器驻地列打击目标国际即时国际",
+   "title": "朝鲜警告：将日本远程武器驻地列打击目标 - 国际 - 即时国际",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wWFhFVkNfaW8zN3A1QWFxOE1SeksxaWI3bGpxX213TWxwVDJndWtDcWJoLXo1NjktaXdzeHpvaXNiMDhaME1CVnYtcUxVbGhUV3BmMEFUWVU0cHd0S0pmcXBvOHdxcUZ0cEhQRmdBQQ?oc=5",
+   "source": "Sin Chew Daily",
+   "country": "CN",
+   "published": "2026-12-13T05:08:13.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본 장거리 무기 기지를 표적으로 지정할 것이라고 경고 - 국제 - Real-time International"
+  },
+  {
+   "id": "北朝鮮が日本の長射程ミサイル配備地域を標的と警告北海道配備に反発スマートニュース",
+   "title": "北朝鮮が日本の長射程ミサイル配備地域を「標的」と警告 北海道配備に反発 | スマートニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxORW9Ob1haa0h4SVFXU0hJbmtfOWJ1MkxZQjFYV05kcDQzcHdyM0NVWWhQZXJKNTQ5Q2x5TURGR3MwLXJzUjV4Mi1DZDBPQUxuel9CdzJKdUgyZzJBd1lMX1FFSkk1WFQtVnhnZUpZY1dkQXdXY3ZEcXhWWkpBQnZOc0t1X0NhSFRKeVEzV3ZtUXBBR0ZlMnRUUjF6bHY3LWctZW9fLU13TEhMVjJwRkVHU1U5Q1JuNV83RG9OcTBOZkcwTXd2eDlsMmtBOE1WYXhweHZTdE9fb3JTWlltRnZKMlNyWFZUZzd0LXhLbkttMVhUNGt5QnpRdmwwdFhPZWdTSm9BdW1DMVlUZFVUOGpCMFdJVmpIT3Z3UnhJQTFUdTBPbWRocEpCcW4yRklScWV2Z1RuR3pfd2I2VHVySVpFdHRwZDJBd2h6S2RrUTNteUlFbmdHLXNYanZud0tjX0llZWRvY2dVLWJOaW02YmxaOFhDb21xVllmbEROenNkV2hhc2lQRjBmTC1QZGdnWFlReFNSdFF4S2VSTXdrSnl3UHZRWENlME5NRmpEWFpmNFEweVlSaDQ1Y05mallJaWRraVZWSVVrNWdoakZULXZZVm9oZ19RUlpTLTRWcjMtUWhtVVN6X2t5Y2RHZmxzOVFLSmpIYVF4ZG9jSHFSM0FnZ2txNElIbFNoSTdZ?oc=5",
+   "source": "SmartNews",
+   "country": "JP",
+   "published": "2026-12-13T05:07:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 일본의 장사정 미사일 배치 지역을 「표적」이라고 경고 홋카이도 배치에 반발 | 스마트 뉴스"
+  },
+  {
+   "id": "chineseambassadortonorthkoreavisitschineseveteransgravesfollowingkimjongunschina",
+   "title": "Chinese Ambassador to North Korea Visits Chinese Veterans' Graves Following Kim Jong-un's China Trip",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Da0hHSU9tbVJDMWNnRHB4ZGxYU0oyZXNnRDV5aTRzNTM1QVA3ejhfWnRZSXZnS1FOeDY3TlNKeWZUUHVQT3FBMHRtRHNScXdTMXFBV3FnZlVEakljdXdyb0ZnOEMtMUE3VmdXaWpn?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "GB",
+   "published": "2026-12-13T05:02:17.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한 주재 중국대사, 김정은 방중 후 중국 참전용사의 묘 방문"
+  },
+  {
+   "id": "вроссииобсуждаютсубсидиюгрчцнаблокировкуvpn",
+   "title": "В России обсуждают субсидию ГРЧЦ на блокировку VPN",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzY1VlVSTnZqSGJjM2RVMjQ3TzAwdUxSQW9xQU8tc29QR2o5dkwta2RqNWRDOE9uS2N3UFBCQUUxUDJ1SVhNdFprdDhqQzNIcW1iQTRYNW9wU0YyM3BiNTZLMlh3WnFzcy1pSDRTYzVXN1phVmVzZzg0OUJXakhyWg?oc=5",
+   "source": "Techora.ru",
+   "country": "RU",
+   "published": "2026-12-13T05:00:14.000Z",
+   "fields": [],
+   "summary": "러시아, VPN 차단에 대한 GRCHTS 보조금 논의 중"
+  },
+  {
+   "id": "中国外长王毅明日访朝美中峰会前访问引关注",
+   "title": "中国外长王毅明日访朝…美中峰会前访问引关注",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenMyYjhlNGJuTjRNZFp4NHdDS29kcGVvYXB2b3RiSUNTOTVPei0yRFhtdG4wZmhYUWZCeDJCNGtlOTJ5VU9PbmkweldLSDhkNlAza0dyRkUxZFkzMTlQVGxVZHNlTEYxLUVBUE00Unp3Y0s3TFlhaHhRdTRGbUNRRDFtQzBodWt1c1htdzZB?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-13T04:59:10.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "왕이 中 외교부장 내일 방북…미·중 정상회담 전 방북 관심"
+  },
+  {
    "id": "김재섭당이헌법위에서는나라북한과중국민주당이원하는국회인가",
    "title": "김재섭 “당이 헌법 위에 서는 나라, 북한과 중국… 민주당이 원하는 국회인가”",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04bXdseGlLVW9xTVFLRTZqanFUeTZhNFBxV3ZrQ3pmUVRvdWd6bk4yMEJ3RmxndVNHZFE0UjBEWUhIdFo3NWIwQXBESGk4NUI2bV9WRTlpdTZiemg3a2l4aGRvcktMaFh6eEE?oc=5",
@@ -33,7 +627,20 @@
    "published": "2026-12-13T04:33:02.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "육자의 장사정 미사일 홋카이도 배치에 북한이 반발 '표적으로 지정'"
+  },
+  {
+   "id": "社论俄罗斯只在韩国蛮横不是无原则外交的错吗",
+   "title": "[社论]俄罗斯只在韩国蛮横，不是无原则外交的错吗？",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeEY4WkFyWlo5T3VHMWVMUnpVWEdOWjh4ZktlSlg4VXFyOTJ0UGdmenBGZm9KZXk1RzVaenZXNFc4SVRuaFQtcUhWeU1TdG53aE1GU3lGNUMtek5PXzZBMkdEdk90UG8ydWdCOHNqankyQTNtUXRYMnFxX1VVNnBwU3BaUWJidUFadUpDZUF1SDQ3QQ?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-13T04:29:52.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "[사설] 러시아는 한국에서만 오만하다. 무원칙한 외교의 탓이 아닌가?"
   },
   {
    "id": "왕야쥔주북중국대사북중우호상징묘역찾아헌화",
@@ -46,6 +653,18 @@
     "politics"
    ],
    "summary": "왕야쥔 주북 중국대사, 북중 우호 상징 묘역 찾아 헌화"
+  },
+  {
+   "id": "northkoreathreatenstotargetjapaneselongrangemissiledeploymentsites",
+   "title": "North Korea threatens to target Japanese long-range missile deployment sites",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa0RUa2hSMV9wRFI2NGZkM242X2pzcWVSQmRzdFZKZGlSeTlXNjJGU20zTzF0WkhwbHpMbUxlMnJWMDZNV25KaS1jLTEtZ2c1aVE2cmdBZl9rVVc4ZzRDMlpHN1AySkZsMng5TDRwa2k2cm93MjBjemNNcmw1X2lyM1ZRQUx3Z29RMUlJSXoxOEt0eF9rdXp6elVIak1sZw?oc=5",
+   "source": "www.razonysaber.com",
+   "country": "US",
+   "published": "2026-12-13T04:25:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 일본의 장거리 미사일 배치 장소를 표적으로 삼을 것이라고 위협했다."
   },
   {
    "id": "북한주재중국대사김정은방중후중국군묘역잇따라참배",
@@ -66,7 +685,8 @@
    "source": "DEITA.RU",
    "country": "RU",
    "published": "2026-12-13T04:15:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북한에 명시된 우선 목표"
   },
   {
    "id": "朝鲜战略武器系统将把日本部署远程攻击武器的地区锁定为重要目标",
@@ -77,7 +697,8 @@
    "published": "2026-12-13T04:12:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한의 전략무기체계는 일본이 장거리 공격무기를 배치하는 지역을 주요 목표로 삼을 예정이다."
   },
   {
    "id": "couldtheg20summitprovideanopeningfornorthkoreaustalksviewsdiffer",
@@ -88,7 +709,8 @@
    "published": "2026-12-13T04:11:43.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "G20 정상회담이 북-미 회담의 계기가 될 수 있을까? 회담? 견해가 다르다"
   },
   {
    "id": "трампзеленскийтеряетстрануилюдей",
@@ -97,7 +719,8 @@
    "source": "Ведомости",
    "country": "RU",
    "published": "2026-12-13T04:08:24.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "트럼프 “젤렌스키는 나라와 국민을 잃고 있다”"
   },
   {
    "id": "주북中대사김정은방중후北중국군묘역잇따라참배",
@@ -108,7 +731,8 @@
    "published": "2026-12-13T04:05:53.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "주북 中대사, 김정은 방중 후 北중국군 묘역 잇따라 참배"
   },
   {
    "id": "태권도종주국은진정남북한한뿌리인가북태권도의유네스코문화유산등재를두고",
@@ -119,7 +743,8 @@
    "published": "2026-12-13T03:55:58.000Z",
    "fields": [
     "society"
-   ]
+   ],
+   "summary": "태권도 종주국은 진정 남·북한 한 뿌리인가- 북 태권도의 ‘유네스코 문화유산’ 등재를 두고"
   },
   {
    "id": "2000년언론사사장단방북이남긴것",
@@ -128,7 +753,18 @@
    "source": "자유일보",
    "country": "KR",
    "published": "2026-12-13T03:52:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "2000년 언론사 사장단 방북이 남긴 것"
+  },
+  {
+   "id": "韩五党联合就曹喜大弹劾案表态",
+   "title": "韩五党联合就曹喜大弹劾案表态",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fcjZiOEVjbnhyaHdjWlJ6cEUtUTg0SkllTzNKZWJzT3B2TWFLSUhBY3N0bXpMbXBjSjk0Ri1xYzlqdzljdnM4ajl6S0t3VmlvWGRqanNPMlZ5aExHcDF4dFY3dkFua0w2SnprMGwwQkFsbUhiUEE?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-13T03:50:10.000Z",
+   "fields": [],
+   "summary": "조시다 탄핵 사건에 대한 한국 5당 공동 입장 표명"
   },
   {
    "id": "北朝鮮北海道への長射程ミサイル配備に反発日本の配備地域を重要な標的に指定と警告",
@@ -139,7 +775,33 @@
    "published": "2026-12-13T03:48:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 홋카이도에의 장사정 미사일 배치에 반발 일본의 배치 지역을 「중요한 표적으로 지정」이라고 경고"
+  },
+  {
+   "id": "对俄派兵加武器出口朝经济增长率连续3年破3",
+   "title": "对俄派兵加武器出口…朝经济增长率连续3年破3%",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEczQ2RaRDBRZWJDYmhZQ0ZhTjlySGpvZ3k3cVdic2xKMFp3SFMxSEE2d2RuZndmcHhUY1NkOEVGLXY0T0xyU3RrRjJoS3dGVmtpU3hvT3hYV1luU2trVFo5NlRXYndmNTltMU5hVzZmRU80aFBnNmVyVkxrTEVOelpTR3NSdk9NZ2pMNnQzX054T2VZVkVTdGlfNFlXR0ZE?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-13T03:38:09.000Z",
+   "fields": [
+    "security",
+    "economy"
+   ],
+   "summary": "러시아 파병·무기수출 늘려…북 경제성장률 3년 연속 3% 돌파"
+  },
+  {
+   "id": "northkoreawarnsjapanesemilitarybasescouldbecomestrategictargets",
+   "title": "North Korea warns Japanese military bases could become strategic targets",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU0xoQi14YVJJd1dpeWRPVVRuMUNtalZFVmpkbTJZdHkwZGtVMk9vcUx6QmUwRUtXTldSbHhFUm1BTEowSWNiTHIxc0dqNlo5ZjlXZUdKeGZmX3BEZVpoOUhJS2ZpWm80OGRpYWs3eFMxWHVHNWZjeUtaZ3hBc2U2QTM2UDU0MHpwMTlGSFdZLThNYThJN1M1ZGdCN0xhZG1KQVRBLXExdzltQ08yc3c?oc=5",
+   "source": "امید رادیو",
+   "country": "US",
+   "published": "2026-12-13T03:34:46.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 일본군 기지가 전략적 목표가 될 수 있다고 경고"
   },
   {
    "id": "김정은강남군지방공장준공식참석올해첫대상",
@@ -151,7 +813,32 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 강남군 지방공장 준공식 참석…올해 첫 대상"
+  },
+  {
+   "id": "特朗普推动年内会见朝鲜金正恩11月apec会面可能性",
+   "title": "“特朗普，推动年内会见朝鲜金正恩…11月APEC会面可能性”",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmc2anlGdEVZV01YY1ktQWV5ZktrVWQybGlsRHVPTlY0M2xsVkZVZ1UzX3M0T0VpMzBydlRpTjE0c1d5ZlJuMWg1SU9JNzRxS2ItX2xIMDdxVGExQjhKQ2lXY1Uxd0xmSWNJdHNoVkJsSkllOHpTZEViVFNvWUFzZXpVWDBYOE9wUkNYRHA3cFpyZkJuTGlWc294Vl9SalBR?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-13T03:32:42.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "“트럼프, 연내 북 김정은 회담 추진…11월 APEC 회의 가능성”"
+  },
+  {
+   "id": "nkoreatodesignatejapanslongrangeweaponssitesasmajortargets",
+   "title": "N. Korea to designate Japan’s long-range weapons sites as ‘major targets’",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkNXdmx3TlFkU0gyYllRNmxGM0FtT0VEek16Q2FnczVlX21MV09yNEpWb1d2OHpXRnpGdFI0STVGZDVMdXZQSWI5U1JPbHlyRDZaSG91QzhjNGZuMlhaTVBTRFZ1MnFkTlVYUG1PTDltRTNQTVlPODRjWGxBWmRHdGZ2enlxWmhPMHFDbXBtM05zN2YwM3BFUmJ6ZHh0cVA2a1I4N2xQem1PY2w1bjlIa0YyYjg5dE9OTVFlNHN5NEFpUdIBxwFBVV95cUxOV21Nc1ZYMFBCRlZudklTd1NTUWEzUnBfelpXd1o1VmNBRlpVZ21nVnV2aUl2djA4cEJTM2kyeFl3ZnI0NktUTkRITjk5b3E1SnVna3Ezcjg0dVdEemFfZmpDRHlFazJHWW8zWFlwem9jX2lLVjUzZHE2SFg0OWdRbld3TEpiQ29GT3RCOFJ1cDU2dldJMjN1Vkc2OGFKZTRaU0IxZ29XUTU5OUJrT2x1N21TSnp0U1V2V3ZVUHZLSVZPZTZoZ1Rz?oc=5",
+   "source": "Malay Mail",
+   "country": "US",
+   "published": "2026-12-13T03:31:19.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북, 日 장거리무기기지 '주요 목표지정'"
   },
   {
    "id": "кндрпригрозиланацелитьстратегическоеоружиенаракетыяпонии",
@@ -162,7 +849,8 @@
    "published": "2026-12-13T03:25:34.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본 미사일에 전략무기 겨누겠다 위협"
   },
   {
    "id": "трамповоеннойоперациипротивкубымыпокаобэтомнедумаем",
@@ -173,7 +861,20 @@
    "published": "2026-12-13T03:25:32.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "트럼프, 쿠바 군사작전에 \"아직 생각하고 있지 않다\""
+  },
+  {
+   "id": "путинподключитсяксаммитуg20вмайамипоzoomтрамп",
+   "title": "Путин подключится к саммиту G20 в Майами по Zoom — Трамп",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BUWJTYUZObEZQdkRSR1hBakpSZFlJVS01cGhsTUpnNWI0THlGamtscW11OWVaai1vcENWTEZOdWw3TGVaUzZFUG15S3BSOHNydk1FSVBiNEZkbU1nR0RUNWo1R2RMWnZO?oc=5",
+   "source": "airpress.kz",
+   "country": "RU",
+   "published": "2026-12-13T03:23:29.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "푸틴, 줌 통해 마이애미 G20 정상회담 참석 - 트럼프"
   },
   {
    "id": "시진핑g20참석차미국행무역휴전북한문제주목",
@@ -184,7 +885,8 @@
    "published": "2026-12-13T03:22:00.000Z",
    "fields": [
     "economy"
-   ]
+   ],
+   "summary": "시진핑, G20 참석차 미국행…무역휴전·북한 문제 주목"
   },
   {
    "id": "김정은방중뒤연이틀경제행보설비국산화비중늘려야",
@@ -196,7 +898,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은 방중 뒤 연이틀 경제 행보…“설비 국산화 비중 늘려야”"
   },
   {
    "id": "김정은이틀연속경제행보식료설비종합공장시찰",
@@ -208,7 +911,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 이틀 연속 경제행보… 식료설비종합공장 시찰"
   },
   {
    "id": "홍익표비전향장기수송환인도주의적차원서추진해야",
@@ -217,7 +921,8 @@
    "source": "연합뉴스 한민족센터",
    "country": "KR",
    "published": "2026-12-13T03:15:47.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "홍익표 \"비전향장기수 송환, 인도주의적 차원서 추진해야\""
   },
   {
    "id": "北朝鮮は日本のミサイル配備拠点を攻撃目標リストに追加すると警告した",
@@ -228,7 +933,8 @@
    "published": "2026-12-13T03:13:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한은 일본의 미사일 배치 거점을 공격 목표 목록에 추가하겠다고 경고했다."
   },
   {
    "id": "김정은지방공장등필요설비종합생산공장시찰",
@@ -240,7 +946,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 지방 공장등 필요설비 종합생산 공장 시찰"
   },
   {
    "id": "北朝鮮の拉致を啓発する舞台で横田めぐみさん役同じ中1でどれだけ怖かったか伝えたい想いを込めて",
@@ -251,7 +958,8 @@
    "published": "2026-12-13T03:10:37.000Z",
    "fields": [
     "humanRights"
-   ]
+   ],
+   "summary": "북한의 납치를 계발하는 무대에서 요코다 메구미 씨 역 \"같은 중 1에서 얼마나 무서웠는지\" 전하고 싶은 마음을 담아"
   },
   {
    "id": "金総書記地方経済の近代化を強調中国訪問後次々と地方視察設備の国産化も推進",
@@ -262,7 +970,8 @@
    "published": "2026-12-13T03:08:15.000Z",
    "fields": [
     "economy"
-   ]
+   ],
+   "summary": "김 총서기 지방경제의 근대화를 강조 중국 방문 후 차례차례로 지방시찰 설비의 국산화도 추진"
   },
   {
    "id": "chineseambassadortonorthkoreapaystributeatwarcemeterynearshangganling",
@@ -273,7 +982,8 @@
    "published": "2026-12-13T03:06:34.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "주북 중국대사, 상간링 인근 전쟁묘지 참배"
   },
   {
    "id": "국방부예비전력혁신추진민간첨단기술활용모색",
@@ -282,7 +992,8 @@
    "source": "신아일보",
    "country": "KR",
    "published": "2026-12-13T03:01:47.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "국방부, 예비전력 혁신 추진…민간 첨단기술 활용 모색"
   },
   {
    "id": "진영승합참의장서해nll동계경계태세점검",
@@ -291,7 +1002,8 @@
    "source": "신아일보",
    "country": "KR",
    "published": "2026-12-13T03:00:40.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "진영승 합참의장, 서해 NLL 동계 경계태세 점검"
   },
   {
    "id": "日本遠程武器部署地點朝鮮警告列為打擊目標",
@@ -302,7 +1014,20 @@
    "published": "2026-12-13T03:00:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "일본의 장거리 무기 배치 장소 북한이 표적으로 지정 경고"
+  },
+  {
+   "id": "japansremoteweapondeploymentlocationswarnedbynorthkoreaasstriketargets",
+   "title": "Japan's Remote Weapon Deployment Locations Warned by North Korea as Strike Targets",
+   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNbkYxYzZMRHlkakpiUGNNUjl4WXhkM3NWeWNQcm5IVzlOdXdwa3M2bkttdnI5cnBYaWozZ1lBbEJMclhZRnh1djEySUZjTWhKdlVrMnA5Y0YyeG0yNU5TQVBONmZQQWVNTVA1dU5sSTIxVmZzVTNyQ0pTZktFVnppTi1kblNNQlNNRFFlT091OVJNcUNGMWZqbk93cjBkeWhLMldmNmV0MDg3WjVaWDlDLVJEM3M5N09Bc2Q0M05mX3ZEc1pvd3paQzdlOU92aXE5VlRmWUh6YTVadDBfZGlVdGJrUTJySU5MYV9ITUFfTWoyamZzY2laOGJjRVlUZ2VkeThmNlE0WVRBdHEtdlVGdlFEazBzTDJuUlZPT1pGOUxlRnZNVXhsZktLSXZiM1ZsczVIT2JHLWZYc0tUd3NBOUlveWQ5WUZmMGtLcXRzcEhNZE1xVXhwVkp5UkQza1dB?oc=5",
+   "source": "联合日报",
+   "country": "US",
+   "published": "2026-12-13T03:00:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본의 원격 무기 배치 위치, 북한이 공격 목표로 경고"
   },
   {
    "id": "japangovernmentdeterminedtoresolveabductionissuespokesperson",
@@ -313,7 +1038,8 @@
    "published": "2026-12-13T02:56:00.000Z",
    "fields": [
     "humanRights"
-   ]
+   ],
+   "summary": "일본 정부는 납치 문제 해결을 결의했다: 대변인"
   },
   {
    "id": "홍익표남북확성기재개바람직하지않아919선제적복원검토해야",
@@ -325,7 +1051,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "홍익표 “남북 확성기 재개 바람직하지 않아…9·19 선제적 복원 검토해야”"
   },
   {
    "id": "김정은中국빈방문후연이틀경제행보식료설비공장서국산화비중늘려야",
@@ -337,7 +1064,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 中 국빈방문 후 연이틀 경제행보… 식료설비공장서 “국산화비중 늘려야”"
   },
   {
    "id": "northkoreawarnsitwilltargetjapanslongrangeweaponssites",
@@ -348,7 +1076,18 @@
    "published": "2026-12-13T02:51:08.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장거리 무기 기지를 표적으로 삼을 것이라고 경고"
+  },
+  {
+   "id": "汽车人美国发汽车禁令限制中国包括俄罗斯朝鲜和伊朗",
+   "title": "【汽车人】美国发汽车禁令：限制中国，包括俄罗斯、朝鲜和伊朗",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41czdPMVVod0lXbUstZGx1TW9DRU94UzNSMDBsVDFRdC1sUXFVTDd3YlFHMWt2N1ZkRVhTT2VXenUyT2xXRlFJMmZMeU5LNF9QZVE?oc=5",
+   "source": "Sohu",
+   "country": "CN",
+   "published": "2026-12-13T02:49:21.000Z",
+   "fields": [],
+   "summary": "[카맨] 미국이 자동차 금지령을 내렸다: 러시아, 북한, 이란 등 중국을 제한"
   },
   {
    "id": "日本远程武器部署地点朝鲜警告列为打击目标",
@@ -359,7 +1098,21 @@
    "published": "2026-12-13T02:48:45.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "일본의 장거리 무기 배치 장소 북한이 표적으로 지정 경고"
+  },
+  {
+   "id": "张国清在上海查李强彭丽媛挺老公三细节翻车习近平经济会议出大丑现场官员表演朝鲜行为艺术勇士街头喊你代表不了我老北京茶馆第1830集20261212",
+   "title": "张国清在上海查李强？彭丽媛挺老公，三细节翻车！习近平经济会议出大丑：现场官员表演朝鲜行为艺术；勇士街头喊：“你代表不了我！” （老北京茶馆/第1830集/2026/12/12）",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yWGpaeUNnNnV5RVVlRkt2OE1TSnQ2SlBaT2pRUDdCWUhoUzRUYnBDSi1kN3NpY294dS11LVpROHFTVDNvMmpHVkhrb0ExSldGemRUaTZRbXNjdHZKdV95alhwcW1rVzZtOFRhV0dwUdIBdEFVX3lxTE5FSmZfLUJjd1R6Y2JVenU0R2Z6VEx6MGdfQjdGN1VWZTN6QkhOZ3lrWlNHWmZaWjFiUkZUdE5TY0pTVldCOHVHLXpvNzFqakNKYW1WUnpZZW1HSldNZHd1eWJ0SXBFNzBfU01mMmNUNHZXVHEx?oc=5",
+   "source": "禁闻网",
+   "country": "CN",
+   "published": "2026-12-13T02:47:00.000Z",
+   "fields": [
+    "politics",
+    "economy"
+   ],
+   "summary": "Zhang Guoqing이 상하이에서 Li Qiang을 조사하고 있습니까? Peng Liyuan은 남편을 지지하지만 세 가지 세부 사항이 그녀를 뒤집습니다! 시진핑 경제회의는 큰 스캔들을 불러일으켰다. 현장에 있던 관리들은 북한 공연예술을 공연했다. 전사들은 거리에서 \"당신은 나를 대표할 수 없습니다!\"라고 외쳤습니다. (옛 베이징 찻집/1830/2026/12/12화)"
   },
   {
    "id": "김정은식료설비종합공장시찰검덕지구엔새살림집1000여세대데일리북한",
@@ -371,7 +1124,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 식료설비종합공장 시찰…검덕지구엔 새 살림집 1000여 세대[데일리 북한]"
   },
   {
    "id": "방중이후첫행보는민생미사일발사에도침묵한김정은",
@@ -383,7 +1137,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "방중 이후 첫 행보는 민생…미사일 발사에도 침묵한 김정은"
   },
   {
    "id": "中国驻朝鲜使馆祭扫中国人民志愿军烈士陵园国际",
@@ -394,7 +1149,8 @@
    "published": "2026-12-13T02:40:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "주북 중국대사관, 중국인민지원군 열사릉에 경의를 표하다--국제"
   },
   {
    "id": "북한은일본의미사일배치기지를자국의사정권내에넣었다고주장한다",
@@ -406,7 +1162,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "북한은 일본의 미사일 배치 기지를 자국의 사정권 내에 넣었다고 주장한다."
   },
   {
    "id": "кндрвнесетвоенныебазыяпониивсписокприоритетныхцелейдляудара",
@@ -417,7 +1174,8 @@
    "published": "2026-12-13T02:35:38.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 우선 공격대상에 일본군 기지 추가"
   },
   {
    "id": "북한은일본의미사일배치시설을공격목표목록에추가할것이라고경고했다",
@@ -428,7 +1186,8 @@
    "published": "2026-12-13T02:34:44.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한은 일본의 미사일 배치 시설을 공격 목표 목록에 추가할 것이라고 경고했다."
   },
   {
    "id": "kimjonguninbeijingstrengtheningthecommunistallianceandpokingamericaintheeyeanaly",
@@ -439,7 +1198,8 @@
    "published": "2026-12-13T02:32:39.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "베이징의 김정은: 공산주의 동맹을 강화하고 미국의 눈을 찌르다 - 분석"
   },
   {
    "id": "일본홋카이도장거리미사일배치에북한반발중요표적지정",
@@ -450,7 +1210,8 @@
    "published": "2026-12-13T02:21:01.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "일본 홋카이도 장거리 미사일 배치에 북한 반발…“중요 표적 지정”"
   },
   {
    "id": "북치료용목침개발뇌수의피흐름개선",
@@ -459,7 +1220,8 @@
    "source": "통일뉴스",
    "country": "KR",
    "published": "2026-12-13T02:20:43.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북, 치료용 목침 개발.. 뇌수의 피흐름 개선"
   },
   {
    "id": "金正恩氏食品生産設備を視察工場経営の効率化評価",
@@ -470,7 +1232,8 @@
    "published": "2026-12-13T02:20:07.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은씨, 식품생산설비를 시찰 공장경영의 효율화 평가"
   },
   {
    "id": "北朝鮮日本を重要標的に長射程ミサイル配備で警告共同通信",
@@ -481,7 +1244,8 @@
    "published": "2026-12-13T02:17:17.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 「일본을 중요 표적으로」 장사정 미사일 배치로 경고 (공동 통신)"
   },
   {
    "id": "김정은지방경제설비국산화주문전국수요겨냥생산확대",
@@ -493,7 +1257,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 지방경제 ‘설비 국산화’ 주문…전국 수요 겨냥 생산 확대"
   },
   {
    "id": "北朝鮮高官北海道の長射程ミサイル配備を批判重要な標的に指定するしかないと警告tbsnewsdig",
@@ -504,7 +1269,8 @@
    "published": "2026-12-13T02:12:21.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 고관 홋카이도의 장사정 미사일 배치를 비판 \"중요한 표적으로 지정할 수밖에 없다\"고 경고 | TBS NEWS DIG"
   },
   {
    "id": "북김일성전집증보판제41권출판",
@@ -513,7 +1279,18 @@
    "source": "통일뉴스",
    "country": "KR",
    "published": "2026-12-13T01:57:52.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북, 《김일성전집》 증보판 제41권 출판"
+  },
+  {
+   "id": "北朝鲜绑架事件受害者家属指出不应放任异常状况持续下去nhkworldjapannews",
+   "title": "北朝鲜绑架事件受害者家属指出不应放任异常状况持续下去| NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05TzlfRG5jRjZyR1FNRVo0WDFZOHFCa0JIdEZTNTZyR2xKWmt1N1hhOE8yZ2xVRmpZVUJmNVIxS05TcnBMZnoxcVUwN2dwOHFTVWtldFdVVHltR1pOZU9GRWJ3SXRhNmc?oc=5",
+   "source": "NHKニュース",
+   "country": "CN",
+   "published": "2026-12-13T01:55:29.000Z",
+   "fields": [],
+   "summary": "납북피해자 가족들 “이상 상황 더 이상 방치해선 안 된다” | NHK WORLD-JAPAN 뉴스"
   },
   {
    "id": "朝鲜边境小城长啥样转了一圈回来后都闭嘴了",
@@ -524,7 +1301,8 @@
    "published": "2026-12-13T01:54:23.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 국경의 작은 마을은 어떤 모습일까요? 한참을 돌아다니다 돌아오면 다들 입을 다물었다."
   },
   {
    "id": "калибровкаplanckснизиласигналдвулучепреломлениядо27σ",
@@ -533,7 +1311,8 @@
    "source": "Мировое обозрение",
    "country": "RU",
    "published": "2026-12-13T01:52:15.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "플랑크 교정은 복굴절 신호를 2.7σ로 줄였습니다."
   },
   {
    "id": "кндрназвалабазыяпониинахоккайдоприоритетнымицелями",
@@ -542,7 +1321,18 @@
    "source": "Мировое обозрение",
    "country": "RU",
    "published": "2026-12-13T01:51:28.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북한, 홋카이도 내 일본 기지를 우선 타깃으로 지정"
+  },
+  {
+   "id": "кндрпригрозиласделатьяпонскиебазынахоккайдоприоритетнымицелями",
+   "title": "КНДР пригрозила сделать японские базы на Хоккайдо приоритетными целями",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHU1ZlhXeUQ2d3F4Q09wQjNabWlHclFWUTBoUlc1ZWdUWEQwbER0TXJ5SEV3bDRYY2FZWFByWUpIVTRfLTdoLVBwV2gzd05sM19wdHF1UjF4UERKdmxqRXR5SW1qMks0eHMxQkROVVVtaW9lS3NBRWU1bmRaTjNLVkdfekhYc0xJcXNxeUZzdTdVZ2dLUDJhMmdtOXdHQlFxWlVSWDdFSQ?oc=5",
+   "source": "Мировое обозрение",
+   "country": "RU",
+   "published": "2026-12-13T01:51:28.000Z",
+   "fields": [],
+   "summary": "북한, 홋카이도 내 일본 기지를 우선 목표로 삼겠다고 위협"
   },
   {
    "id": "朝鲜警告将日本远程武器部署地点列为打击目标",
@@ -553,7 +1343,8 @@
    "published": "2026-12-13T01:47:14.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장거리 무기 배치 장소를 표적으로 삼을 것이라고 경고"
   },
   {
    "id": "southkoreashareswhatitsuspectsaboutkimskids",
@@ -562,7 +1353,8 @@
    "source": "Newser",
    "country": "US",
    "published": "2026-12-13T01:47:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "한국, 김 위원장 자녀에 대한 의혹 공유"
   },
   {
    "id": "кндробъявилаяпониюприоритетнойвоеннойцелью",
@@ -573,7 +1365,8 @@
    "published": "2026-12-13T01:45:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본을 최우선 군사목표로 선언"
   },
   {
    "id": "拉致被害者パネル展16日まで家族残された時間わずか兵庫兵庫県日本人拉致問題",
@@ -584,7 +1377,8 @@
    "published": "2026-12-13T01:45:00.000Z",
    "fields": [
     "humanRights"
-   ]
+   ],
+   "summary": "납치 피해자 패널전, 16일까지 가족 「남은 시간 불과」 효고 [효고현] [일본인 납치 문제]"
   },
   {
    "id": "김정은방중뒤경제시찰행보본격화설비생산국산화비중늘려야",
@@ -596,7 +1390,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 방중 뒤 경제시찰 행보 본격화 “설비생산 국산화 비중 늘려야”"
   },
   {
    "id": "김정은비핵화선긋고연이틀경제행보연말성과부각",
@@ -609,7 +1404,8 @@
     "politics",
     "security",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 비핵화 선 긋고 연이틀 경제 행보…연말 성과 부각"
   },
   {
    "id": "中国驻朝鲜使馆祭扫新修缮的志愿军烈士陵园",
@@ -620,7 +1416,8 @@
    "published": "2026-12-13T01:43:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 주재 중국대사관이 새롭게 단장한 의용군 순교자묘지에 경의를 표합니다."
   },
   {
    "id": "北朝鮮長射程ミサイルの北海道配備に反発重要な標的に",
@@ -631,7 +1428,8 @@
    "published": "2026-12-13T01:42:27.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 장사정 미사일의 홋카이도 배치에 반발=「중요한 표적에」"
   },
   {
    "id": "北海道を核ミサイルの標的に北朝鮮が日本を威嚇ロシアの主張を側面支援金賢へのコメント",
@@ -642,7 +1440,8 @@
    "published": "2026-12-13T01:42:22.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "‘홋카이도를 핵미사일의 표적으로’ 북한이 일본을 위협… 러시아의 주장을 측면지원"
   },
   {
    "id": "북고려약재로만든정향흡연봉호흡기질병에특효",
@@ -651,7 +1450,8 @@
    "source": "통일뉴스",
    "country": "KR",
    "published": "2026-12-13T01:41:02.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북, 고려약재로 만든 정향흡연봉.. 호흡기 질병에 특효"
   },
   {
    "id": "金正恩视察设备专业生产厂",
@@ -662,7 +1462,8 @@
    "published": "2026-12-13T01:35:41.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은 검사장비 전문생산공장"
   },
   {
    "id": "김정은식료설비종합공장현지지도방중후연이틀경제행보",
@@ -674,7 +1475,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 식료설비종합공장 현지지도…방중 후 연이틀 경제 행보"
   },
   {
    "id": "朝鲜官员严厉谴责日本扩军活动冲击地区安全形势",
@@ -685,7 +1487,8 @@
    "published": "2026-12-13T01:23:23.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 관리들은 일본의 군사 확장 활동이 지역 안보 상황에 미치는 영향을 심각하게 비난합니다."
   },
   {
    "id": "김정은연이틀경제행보식료설비공장현지지도",
@@ -697,7 +1500,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 연이틀 경제 행보…식료설비공장 현지 지도"
   },
   {
    "id": "北朝鮮は日本のミサイル配備拠点を射程圏内に収めたと主張している",
@@ -708,7 +1512,8 @@
    "published": "2026-12-13T01:14:54.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한은 일본 미사일 배치 거점을 사정권 내에 담았다고 주장하고 있다."
   },
   {
    "id": "northkoreaskimjongunconductsonsiteguidanceatacomprehensivefoodfacilitiesplantthe",
@@ -720,7 +1525,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "북 김정은, 종합식료공장 현지지도…\"장비제조 부문 국산화 비중 높여야\""
   },
   {
    "id": "김정은식료설비공장찾아국산화촉구연이틀경제행보",
@@ -732,7 +1538,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 식료설비공장 찾아 “국산화” 촉구…연이틀 경제행보"
   },
   {
    "id": "nkorealeadertoutsregionaldevelopmentprogressduringvisittonewindustrialcomplex",
@@ -741,7 +1548,8 @@
    "source": "The Korea Herald",
    "country": "US",
    "published": "2026-12-13T01:08:21.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북 지도자, 신산업단지 방문서 지역발전 진전 선전"
   },
   {
    "id": "金正恩韩国推进拥有核潜艇军事演习极端恶化局势最敌对国家",
@@ -753,7 +1561,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "김정은 “남조선 핵잠수함 보유 추진, 군사훈련으로 상황 극도로 악화…가장 적대국”"
   },
   {
    "id": "北일본장사정미사일반발무력목표추가",
@@ -764,7 +1573,8 @@
    "published": "2026-12-13T01:04:52.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "北, 일본 장사정 미사일 반발…\"무력 목표 추가\""
   },
   {
    "id": "김정은연이틀경제행보식료설비공장찾아국산화비중늘려야",
@@ -776,7 +1586,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\""
   },
   {
    "id": "台海与朝韩同时开战美国先救谁智库曝美民调惊人结果",
@@ -785,7 +1596,8 @@
    "source": "China Press",
    "country": "CN",
    "published": "2026-12-13T01:01:29.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "대만해협과 남북한 사이에 동시에 전쟁이 일어나면 미국은 누구를 먼저 구할 것인가? 싱크탱크, 충격적인 미국 여론조사 결과 공개"
   },
   {
    "id": "중국인10명중7명북한가볼래일본인은10명중1명도안돼",
@@ -794,7 +1606,8 @@
    "source": "세계일보",
    "country": "KR",
    "published": "2026-12-13T01:00:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "중국인 10명 중 7명 ‘북한 가볼래’…일본인은 10명 중 1명도 안 돼"
   },
   {
    "id": "北海道を核ミサイルの標的に北朝鮮が示唆日本の長射程ミサイル配備に反発",
@@ -805,7 +1618,8 @@
    "published": "2026-12-13T00:57:19.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "‘홋카이도를 핵미사일의 표적으로’ 북한이 시사… 일본의 장사정 미사일 배치에 반발"
   },
   {
    "id": "북한국적자24명美fbi공개수배가상화폐탈취it위장취업시애틀뉴스핫이슈",
@@ -816,7 +1630,8 @@
    "published": "2026-12-13T00:51:09.000Z",
    "fields": [
     "economy"
-   ]
+   ],
+   "summary": "북한 국적자 24명 美 FBI 공개수배…가상화폐 탈취·IT 위장 취업 > 시애틀 뉴스/핫이슈"
   },
   {
    "id": "美와대화엔선긋고연일경제행보집중하는北김정은",
@@ -828,7 +1643,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "美와 대화엔 선 긋고…연일 '경제행보' 집중하는 北 김정은"
   },
   {
    "id": "northkoreasetsasitsobjectivesthejapanesebaseswithlongrangemissiles",
@@ -839,7 +1655,8 @@
    "published": "2026-12-13T00:44:27.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 장거리 미사일을 보유한 일본 기지를 목표로 설정"
   },
   {
    "id": "北朝鮮が弾道ミサイル発射日本海に数発２日連続",
@@ -850,7 +1667,8 @@
    "published": "2026-12-13T00:43:34.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한이 탄도미사일 발사 일본해에 몇 발, 2일 연속"
   },
   {
    "id": "北朝鮮日本の長射程兵器配備先を主要な軍事目標に指定へａｆｐ時事",
@@ -861,7 +1679,8 @@
    "published": "2026-12-13T00:40:32.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장사정 무기 배치처를 주요한 군사 목표로 지정에(AFP=시사)"
   },
   {
    "id": "북한김정은식료설비종합공장현지지도",
@@ -873,7 +1692,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "북한 김정은, 식료설비종합공장 현지지도"
   },
   {
    "id": "北朝鮮日本の長射程兵器配備先を主要な軍事目標に指定へ",
@@ -884,7 +1704,8 @@
    "published": "2026-12-13T00:37:43.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장사정 무기 배치처를 주요 군사 목표로 지정"
   },
   {
    "id": "国防军事早报朝鲜官员严厉谴责日本扩军活动",
@@ -895,7 +1716,8 @@
    "published": "2026-12-13T00:36:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "[국방군아닝뉴스]북, 일본 군사력 확장 활동 강력 규탄"
   },
   {
    "id": "eastasiasstrategicdivideoped",
@@ -904,7 +1726,8 @@
    "source": "Eurasia Review",
    "country": "US",
    "published": "2026-12-13T00:32:04.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "동아시아의 전략적 격차 – OpEd"
   },
   {
    "id": "кндрпригрозилаяпонскимвоеннымбазам",
@@ -915,7 +1738,8 @@
    "published": "2026-12-13T00:23:45.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본군 기지 위협"
   },
   {
    "id": "朝鲜批日本北海道部署远程导弹系统将相关地区锁定为重要目标",
@@ -926,7 +1750,8 @@
    "published": "2026-12-13T00:23:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본 홋카이도에 장거리 미사일 체계 배치 승인, 관련 지역을 중요 목표로 삼아"
   },
   {
    "id": "王亚军参观金化郡地方工业工厂",
@@ -937,7 +1762,8 @@
    "published": "2026-12-13T00:19:25.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "Wang Yajun은 Jinhua County의 현지 산업 공장을 방문했습니다."
   },
   {
    "id": "кндрпригрозилананестиударыстратегическиморужиемпояпонии",
@@ -948,7 +1774,8 @@
    "published": "2026-12-13T00:19:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 전략무기로 일본 공격 위협"
   },
   {
    "id": "北海道を核ミサイルの標的に北朝鮮が日本を威嚇ロシアの主張を側面支援金賢エキスパート",
@@ -959,7 +1786,8 @@
    "published": "2026-12-13T00:18:33.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "‘홋카이도를 핵미사일의 표적으로’ 북한이 일본을 위협… 러시아의 주장을 측면 지원(김현)"
   },
   {
    "id": "kimjongunfocusesoneconomyforsecondstraightdayurgingincreasedlocalizationatfoodma",
@@ -971,7 +1799,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 이틀 연속 경제에 집중…식품기계공장 현지화 강화 촉구"
   },
   {
    "id": "食品を生産するための設備の工場を視察する北朝鮮の金正恩朝鮮労働党総書記手前12日朝鮮中央通信共同金正恩氏食品生産設備を視察工場経営の効率化評価写真画像11",
@@ -982,7 +1811,8 @@
    "published": "2026-12-13T00:04:16.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "식품을 생산하기 위한 설비의 공장을 시찰하는 북한의 김정은 조선노동당 총서기(앞)=12일(조선중앙통신=공동) - 김정은씨, 식품생산설비를 시찰 공장경영의 효율화 평가 - 사진·이미지"
   },
   {
    "id": "44년만의국빈방문에전용열차와北대사관고수김정은의방중동선살펴보니특파원토크특톡",
@@ -993,7 +1823,8 @@
    "published": "2026-12-13T00:00:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "44년 만의 국빈 방문에 전용열차와 北 대사관 고수? 김정은의 방중 동선 살펴보니 [특파원 토크, 특톡]"
   },
   {
    "id": "518왜곡그신문사찾아가북한군선동설근거따져묻자",
@@ -1002,7 +1833,8 @@
    "source": "JTBC",
    "country": "KR",
    "published": "2026-12-12T23:59:03.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "5·18 왜곡 ‘그 신문사’ 찾아가 ‘북한군 선동설’ 근거 따져 묻자…"
   },
   {
    "id": "방중후경제행보집중하는김정은설비국산화비중늘려라",
@@ -1014,7 +1846,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "방중 후 경제행보 집중하는 김정은…“설비 국산화 비중 늘려라”"
   },
   {
    "id": "새보금자리마련한북한검덕지구주민들",
@@ -1025,7 +1858,8 @@
    "published": "2026-12-12T23:55:58.000Z",
    "fields": [
     "society"
-   ]
+   ],
+   "summary": "새 보금자리 마련한 북한 검덕지구 주민들"
   },
   {
    "id": "새살림집에입주하는北검덕지구주민들",
@@ -1036,7 +1870,8 @@
    "published": "2026-12-12T23:55:57.000Z",
    "fields": [
     "society"
-   ]
+   ],
+   "summary": "새 살림집에 입주하는 北 검덕지구 주민들"
   },
   {
    "id": "북한강남군준공식계기로지방발전정책성과선전",
@@ -1045,7 +1880,8 @@
    "source": "뉴스1",
    "country": "KR",
    "published": "2026-12-12T23:55:52.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북한, 강남군 준공식 계기로 지방발전정책 성과 선전"
   },
   {
    "id": "北김일성전집증보판제41권출판",
@@ -1054,7 +1890,8 @@
    "source": "뉴스1",
    "country": "KR",
    "published": "2026-12-12T23:55:45.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "北, '김일성전집' 증보판 제41권 출판"
   },
   {
    "id": "김정은식료설비종합공장장기발전방향제시",
@@ -1066,7 +1903,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 식료설비종합공장 장기 발전 방향 제시"
   },
   {
    "id": "공장관계자들과설비생산현황살펴보는김정은",
@@ -1078,7 +1916,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "공장 관계자들과 설비 생산 현황 살펴보는 김정은"
   },
   {
    "id": "毎日新聞北朝鮮日本を重要標的に12月の重要会議で決定と表明1213newseveryday",
@@ -1087,7 +1926,8 @@
    "source": "Howl.Link",
    "country": "JP",
    "published": "2026-12-12T23:51:33.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "[매일 신문] 북한, 일본을 '중요 표적'으로 12월 중요한 ​​회의에서 결정과 표명 [12/13] | News Everyday"
   },
   {
    "id": "朝鲜囚犯承接中企订单每周强制劳动7天作为中国制造销往全球",
@@ -1096,7 +1936,8 @@
    "source": "朝鮮日報中文版",
    "country": "CN",
    "published": "2026-12-12T23:48:38.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "\"북한 포로들은 중국 기업의 지시를 받아 일주일 내내 강제 노동을 하고...중국산으로 전 세계에 판매되고 있습니다.\""
   },
   {
    "id": "北김정은식료설비공장현지지도국산화비중늘려야",
@@ -1108,7 +1949,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "北 김정은, 식료설비공장 현지지도…\"국산화 비중 늘려야\""
   },
   {
    "id": "北朝鮮日本を重要標的に12月の重要会議で決定と表明毎日新聞",
@@ -1117,7 +1959,8 @@
    "source": "選挙ドットコム",
    "country": "JP",
    "published": "2026-12-12T23:37:46.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북한, 일본을 '중요 표적'으로 12월 중요한 ​​회의에서 결정과 표명 매일 신문"
   },
   {
    "id": "金正恩氏食品生産設備を視察",
@@ -1128,7 +1971,8 @@
    "published": "2026-12-12T23:29:56.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은씨, 식품생산설비를 시찰"
   },
   {
    "id": "金正恩氏食品生産設備を視察工場経営の効率化評価共同通信",
@@ -1139,7 +1983,8 @@
    "published": "2026-12-12T23:29:51.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은씨, 식품생산설비를 시찰 공장경영의 효율화 평가(공동통신)"
   },
   {
    "id": "写真金正恩氏食品生産設備を視察工場経営の効率化評価",
@@ -1150,7 +1995,8 @@
    "published": "2026-12-12T23:29:51.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "【사진】김정은씨, 식품생산설비를 시찰 공장경영의 효율화 평가"
   },
   {
    "id": "北朝鮮年末の党総会を前に自主自立強調対外路線を維持するとの見方",
@@ -1159,7 +2005,8 @@
    "source": "AFPBB News",
    "country": "JP",
    "published": "2026-12-12T23:21:13.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북한 연말 당총회를 앞두고 ‘자주·자립’ 강조… 대외노선을 유지하겠다는 견해"
   },
   {
    "id": "こんなのおかしい金正恩の公開処刑に国民から抗議の声",
@@ -1170,7 +2017,8 @@
    "published": "2026-12-12T23:09:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "'이런 이상한' 김정은의 '공개처형'에 국민으로부터 항의의 목소리"
   },
   {
    "id": "朝鲜警告日本远程武器部署地将成战略武器主要目标北海道部署高速滑翔弹翌日发声明短记事",
@@ -1181,7 +2029,8 @@
    "published": "2026-12-12T23:06:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한은 일본의 장거리 무기 배치가 전략무기의 주요 표적이 될 것이라고 경고했고, 홋카이도는 고속 활공폭탄 배치 다음날 성명을 발표했다."
   },
   {
    "id": "кндробъявилаключевойцельюгиперзвуковыеракетыяпониинахоккайдо",
@@ -1192,7 +2041,8 @@
    "published": "2026-12-12T23:06:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 홋카이도 극초음속 미사일을 핵심 목표로 발표"
   },
   {
    "id": "김정은연이틀경제행보식료설비공장찾아국산화비중늘려야종합",
@@ -1204,7 +2054,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"(종합)"
   },
   {
    "id": "리뷰베트남북한군참전기억계승국방소통채널주목",
@@ -1213,7 +2064,8 @@
    "source": "SPN 서울평양뉴스",
    "country": "KR",
    "published": "2026-12-12T22:55:45.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "[리뷰] 베트남, 북한군 참전 기억 계승…국방 소통 채널 주목"
   },
   {
    "id": "北朝鮮日本のミサイル配備に警告",
@@ -1224,7 +2076,8 @@
    "published": "2026-12-12T22:48:18.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 일본 미사일 배치에 경고"
   },
   {
    "id": "김정은연이틀경제행보식료설비공장서국산화비중늘려야",
@@ -1236,7 +2089,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 연이틀 경제 행보…식료설비공장서 \"국산화비중 늘려야\""
   },
   {
    "id": "вэнсзаявилозавершенииэпохиглобализмапередсаммитомg20",
@@ -1245,7 +2099,8 @@
    "source": "Life.ru",
    "country": "RU",
    "published": "2026-12-12T22:46:38.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "밴스는 G20 정상회담을 앞두고 글로벌리즘 시대의 종말을 선언했다."
   },
   {
    "id": "김정은식료설비생산확대주문국산화비중제고강조",
@@ -1256,7 +2111,8 @@
    "published": "2026-12-12T22:43:03.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은, 식료설비 생산 확대 주문…국산화 비중 제고 강조"
   },
   {
    "id": "北전국370여개농장에기술학교개교",
@@ -1267,7 +2123,8 @@
    "published": "2026-12-12T22:27:25.000Z",
    "fields": [
     "education"
-   ]
+   ],
+   "summary": "北, 전국 370여 개 농장에 '기술학교' 개교"
   },
   {
    "id": "北포토백두산을배경으로한삼지연",
@@ -1276,7 +2133,8 @@
    "source": "SPN 서울평양뉴스",
    "country": "KR",
    "published": "2026-12-12T22:21:39.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "[北 포토] 백두산을 배경으로 한 삼지연"
   },
   {
    "id": "김정은식료설비종합공장현지지도설비국산화비중높여라",
@@ -1288,7 +2146,8 @@
    "fields": [
     "politics",
     "economy"
-   ]
+   ],
+   "summary": "김정은, 식료설비종합공장 현지지도...\"설비 국산화 비중 높여라\""
   },
   {
    "id": "북한날씨전지역대체로흐림함경남도곳에따라비눈",
@@ -1297,7 +2156,8 @@
    "source": "연합뉴스",
    "country": "KR",
    "published": "2026-12-12T22:17:29.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "[북한날씨] 전 지역 대체로 흐림…함경남도 곳에 따라 비·눈"
   },
   {
    "id": "남북문화교류협회북한이탈주민대학생후원행사",
@@ -1310,7 +2170,8 @@
     "politics",
     "society",
     "education"
-   ]
+   ],
+   "summary": "남북문화교류협회, 북한이탈주민 대학생 후원행사"
   },
   {
    "id": "北朝鮮高官北海道の長射程ミサイル配備を批判重要な標的に指定するしかないと警告",
@@ -1321,7 +2182,8 @@
    "published": "2026-12-12T22:16:11.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 고관 홋카이도의 장사정 미사일 배치를 비판 “중요한 표적으로 지정할 수밖에 없다”고 경고"
   },
   {
    "id": "金正恩驚傳有神祕長子金主愛接班有變數",
@@ -1332,7 +2194,8 @@
    "published": "2026-12-12T22:08:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은에게 신비한 장남이 있다는 소문이 돌고 있다. 재계의 왕위 계승 계획에 변화가 생겼다."
   },
   {
    "id": "北朝鮮高官北海道の長射程ミサイル配備を批判重要な標的に指定するしかないと警告tbsnewsdigpoweredbyjnn",
@@ -1343,7 +2206,8 @@
    "published": "2026-12-12T22:07:58.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 고관 홋카이도의 장사정 미사일 배치를 비판 「중요한 표적으로 지정할 수밖에 없다」라고 경고(TBS NEWS DIG Powered by JNN)"
   },
   {
    "id": "britishambassadorcolincrookswarnsrussiacanneverbekoreasfriend",
@@ -1354,7 +2218,8 @@
    "published": "2026-12-12T22:04:01.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "콜린 크룩 영국대사, 러시아는 결코 한국의 친구가 될 수 없다고 경고"
   },
   {
    "id": "김정섭세종연구소장북핵되돌리기어려운수준됐다인터뷰",
@@ -1363,7 +2228,8 @@
    "source": "주간조선",
    "country": "KR",
    "published": "2026-12-12T22:00:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "김정섭 세종연구소장 “북핵, 되돌리기 어려운 수준됐다” [인터뷰]"
   },
   {
    "id": "北朝鮮日本重要標的に長射程ミサイル25式高速滑空弾の北海道配備で警告",
@@ -1374,7 +2240,8 @@
    "published": "2026-12-12T21:59:13.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 「일본 중요 표적에」 장사정 미사일 「25식 고속 활공탄」의 홋카이도 배치로 경고"
   },
   {
    "id": "戦術弾道ミサイル発射実験の視察に同行する北朝鮮の金正植朝鮮労働党軍需工業部副部長右から2人目肩書きは当時2024年5月朝鮮中央通信共同",
@@ -1386,7 +2253,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "「전술탄도미사일」발사 실험의 시찰에 동행하는 북한의 김정식·조선노동당 군수공업부 부부장(오른쪽으로부터 2명째, 직함은 당시)=2024년 5월(조선중앙통신=공동)"
   },
   {
    "id": "北海道の陸上自衛隊上富良野駐屯地に配備された25式高速滑空弾の発射車両6月静岡県の東富士演習場",
@@ -1397,7 +2265,8 @@
    "published": "2026-12-12T21:59:13.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "홋카이도의 육상 자위대 카미 후라노 주둔지에 배치된 「25식 고속 활공탄」의 발사 차량=6월, 시즈오카현의 히가시후지 연습장"
   },
   {
    "id": "北평양양말공장올해생산목표조기달성",
@@ -1408,7 +2277,8 @@
    "published": "2026-12-12T21:55:19.000Z",
    "fields": [
     "economy"
-   ]
+   ],
+   "summary": "北 \"평양양말공장, 올해 생산 목표 조기 달성\""
   },
   {
    "id": "北朝鮮日本のミサイル拠点標的北海道配備に反発",
@@ -1419,7 +2289,8 @@
    "published": "2026-12-12T21:53:43.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본 미사일 거점 '표적' 홋카이도 배치에 반발"
   },
   {
    "id": "北함남단천시검덕지구에1000여세대주택완공입주행사개최",
@@ -1428,7 +2299,8 @@
    "source": "SPN 서울평양뉴스",
    "country": "KR",
    "published": "2026-12-12T21:53:13.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "北 함남 단천시 검덕지구에 1,000여 세대 주택 완공...입주 행사 개최"
   },
   {
    "id": "北朝鮮日本のミサイル拠点標的北海道配備に反発ロイター",
@@ -1439,7 +2311,8 @@
    "published": "2026-12-12T21:52:51.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 미사일 거점 「표적」 홋카이도 배치에 반발(로이터)"
   },
   {
    "id": "北朝鮮日本のミサイル拠点標的北海道配備に反発infoseekニュース",
@@ -1450,7 +2323,8 @@
    "published": "2026-12-12T21:52:51.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 미사일 거점 「표적」 홋카이도 배치에 반발 | Infoseek 뉴스"
   },
   {
    "id": "北朝鮮日本を重要標的長射程ミサイル配備反発四国新聞web朝刊",
@@ -1461,7 +2335,8 @@
    "published": "2026-12-12T21:52:27.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 「일본을 중요 표적」 긴 사거리 미사일 배치 반발 | 시코쿠 신문 WEB 조간"
   },
   {
    "id": "조선신보고려약재로만든정향흡연봉호흡기질환등에효과",
@@ -1470,7 +2345,8 @@
    "source": "SPN 서울평양뉴스",
    "country": "KR",
    "published": "2026-12-12T21:52:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "조선신보 \"고려약재로 만든 '정향흡연봉', 호흡기 질환 등에 효과\""
   },
   {
    "id": "受阻12年的新鸭绿江大桥15日开通朝中最大物流通道",
@@ -1479,7 +2355,8 @@
    "source": "朝鮮日報中文版",
    "country": "CN",
    "published": "2026-12-12T21:50:12.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "12년 동안 막혀 있던 신압록강대교, 15일 개통…북-중 최대 물류통로"
   },
   {
    "id": "northkoreawarnsjapansmissiledeploymentswillbecometargetsforitsstrategicweapons",
@@ -1490,7 +2367,8 @@
    "published": "2026-12-12T21:49:04.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 미사일 배치가 전략무기의 표적이 될 것이라고 경고"
   },
   {
    "id": "北朝鮮日本を重要標的に指定するしかない富良野駐屯地への長射程ミサイルで警告写真画像11",
@@ -1501,7 +2379,8 @@
    "published": "2026-12-12T21:48:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 「일본을 중요 표적으로 지정할 수밖에 없다」 후라노 주둔지에의 장사정 미사일로 경고(사진·이미지 1/1)"
   },
   {
    "id": "人命がかかっている北朝鮮拉致問題の解決急ぐ高市総理政権が描く道筋とは国際社会の協力は必要だが日本も主体的な取り組みをtbsnewsdigpoweredbyjnn",
@@ -1513,7 +2392,8 @@
    "fields": [
     "society",
     "humanRights"
-   ]
+   ],
+   "summary": "「인명이 걸려 있다」"
   },
   {
    "id": "北朝鮮日本を重要標的に長射程ミサイル配備で警告",
@@ -1524,7 +2404,8 @@
    "published": "2026-12-12T21:41:38.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한「일본을 중요 표적으로」 장사정 미사일 배치로 경고"
   },
   {
    "id": "кндрпригрозилавзятьнаприцеляпонскиеракетныебазы",
@@ -1535,7 +2416,20 @@
    "published": "2026-12-12T21:20:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본 미사일기지 공격 위협"
+  },
+  {
+   "id": "японияготовитсякзатяжнойвойнеивыделяетрекордныеденьгинаоборону",
+   "title": "Япония готовится к затяжной войне и выделяет рекордные деньги на оборону",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVU5fVFhsQldvdGRjQjh1eHNnMmQxVGZJRmVxMG93Z1RZUU9uN3dRbExWdzJ1VWRsSEJ5WmFtbGRoMG42SHltMzczVVBtNHJMTDU3eWNfbzloN2swQUJmZ1BfTi1JQ3dNTmRWemNMekQwTVpqbTlHOGhkdTlyVnFveTRNUm9VcWNHQjR6X0N1WmZ6cUN6d0xKa3FZX3NIbkFDSTJlVUFYNmVFN0c2U2UwY05QM3hldnd5cEt3U0xB0gHbAUFVX3lxTE5MVjNJRS1ER0JKQi05V2lYN05za3kzTTRWV1psQ0trOGZOVGN3VzJlNFhJcVNoZ2FrZHh2SlNuQzh1T253WlMyb0EyRlh3bVZwTC1GOU9jZTZaUmUzUWZ6dVk4cUxoQVFhamxsNElueWlsUkxLVXNtaXZFTnk5ZGdfeFItNjY0Zmhock5FNjlEZGdIQnZNa3F0cHYxUE5EYUJzREc4NGF5RXVOYlNkOFVYOEdGVmkwd1NTUmQ1d01WcXZCUEJib1ZhMm4yVkN1TFBzMy1DLXlwU3NsTQ?oc=5",
+   "source": "УНИАН",
+   "country": "RU",
+   "published": "2026-12-12T21:17:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본은 장기간의 전쟁을 준비하고 있으며 국방비에 기록적인 자금을 할당하고 있습니다."
   },
   {
    "id": "韩国人权委应将乌克兰的朝鲜战俘带回来",
@@ -1546,7 +2440,8 @@
    "published": "2026-12-12T21:14:52.000Z",
    "fields": [
     "humanRights"
-   ]
+   ],
+   "summary": "인권위 “우크라이나 내 북한 포로 송환돼야”"
   },
   {
    "id": "trumptohostg20inmiamihishometurftomorrowuschinameetforfourthtimethisyear",
@@ -1557,7 +2452,8 @@
    "published": "2026-12-12T21:07:02.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "트럼프는 내일 자신의 고향인 마이애미에서 G20을 개최할 예정입니다. 올해 네 번째 미·중 회담"
   },
   {
    "id": "whatdoespeacewithanucleararmednorthkoreameannewsecurityteamsdilemma",
@@ -1568,7 +2464,28 @@
    "published": "2026-12-12T21:06:56.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "'핵무장한 북한'과의 평화는 무엇을 의미하는가? 새로운 보안팀의 딜레마"
+  },
+  {
+   "id": "韓国ウクライナに猛反発北朝鮮捕虜公表で謝罪要求",
+   "title": "韓国、ウクライナに猛反発 北朝鮮捕虜公表で謝罪要求",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uNnFfOEJDZkVsd1Z5QjVXNVpvTVRLcENPUmk5ZkdCX1c0LUhyZHlWTjF6am9pbmE5V3lpOXFlVGNLd0RYMWlMNzMxNHk2XzVJRGJJY1RveHVydE5Fc2RWRzUtT0R4eTJlNWpWNlFxMHRDTWc?oc=5",
+   "source": "山陽新聞",
+   "country": "JP",
+   "published": "2026-12-12T21:03:56.000Z",
+   "fields": [],
+   "summary": "한국, 우크라이나에 맹반발 북한 포로 공표로 사과 요구"
+  },
+  {
+   "id": "北朝鮮の党代表団が訪中金成男書記関係強化か",
+   "title": "北朝鮮の党代表団が訪中 金成男書記、関係強化か",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYTJYS3RPRzlwZG9VOUhmeDBsTHJuMGlKRUw4dDdHamMzeEpiOHhaUDQxblZfdXI2SDBHUEJHTUxsdVlGcHV3Uk80V2liZ21IYVJhSFpMM25DMC11cXhseTFmcG56UW80aS1BVVZHUTUwcXFENU1pdTljLUhyc1ptT0JRYlNUeVk5QlE?oc=5",
+   "source": "山陽新聞",
+   "country": "JP",
+   "published": "2026-12-12T21:00:45.000Z",
+   "fields": [],
+   "summary": "북한의 당 대표단이 방중 김성남 서기, 관계 강화인가"
   },
   {
    "id": "なぜ北朝鮮は経済制裁を受けても生き延びられるのか10年に及ぶ潜入調査でデンマーク人元シェフが見た抜け穴",
@@ -1579,7 +2496,8 @@
    "published": "2026-12-12T21:00:00.000Z",
    "fields": [
     "economy"
-   ]
+   ],
+   "summary": "왜 북한은 경제제재를 받더라도 살아남을 수 있을지"
   },
   {
    "id": "人命がかかっている北朝鮮拉致問題の解決急ぐ高市総理政権が描く道筋とは国際社会の協力は必要だが日本も主体的な取り組みを",
@@ -1591,7 +2509,8 @@
    "fields": [
     "society",
     "humanRights"
-   ]
+   ],
+   "summary": "「인명이 걸려 있다」"
   },
   {
    "id": "судрфзарегистрировалделопротивgithubзанарушениелокализацииданных",
@@ -1600,7 +2519,8 @@
    "source": "Techora.ru",
    "country": "RU",
    "published": "2026-12-12T20:54:12.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "러시아 법원은 데이터 현지화 위반 혐의로 GitHub를 상대로 소송을 제기했습니다."
   },
   {
    "id": "геосводкаактивностьеснабалтикемилитаризацияяпонииибритании",
@@ -1609,7 +2529,8 @@
    "source": "ВФокусе Mail",
    "country": "RU",
    "published": "2026-12-12T20:50:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "지역 요약: 발트해에서의 EU 활동, 일본과 영국의 군사화"
   },
   {
    "id": "northkoreathreatenstodesignatejapansmissilebasesasmajormilitarytargets",
@@ -1620,7 +2541,8 @@
    "published": "2026-12-12T20:44:06.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본 미사일기지를 주요 군사목표물로 지정하겠다고 위협"
   },
   {
    "id": "朝鲜威胁日本称其导弹基地可能被列为重大军事目标",
@@ -1631,7 +2553,8 @@
    "published": "2026-12-12T20:44:06.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한이 일본에 미사일 기지를 주요 군사 목표로 지정할 수 있다고 위협했다."
   },
   {
    "id": "日本を重要な標的に金正恩ジュエ父娘にへばりつく男の不気味な警告高英起エキスパート",
@@ -1642,7 +2565,8 @@
    "published": "2026-12-12T20:38:34.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "일본을 '중요한 표적'으로…"
   },
   {
    "id": "thestrangedisappearanceofkimjongilsjapanesesushichef",
@@ -1653,7 +2577,8 @@
    "published": "2026-12-12T20:33:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정일의 일본인 스시 요리사의 이상한 실종"
   },
   {
    "id": "kimjongunsdeeplyheldstatesecretapotentialmaleheir",
@@ -1664,7 +2589,8 @@
    "published": "2026-12-12T20:31:40.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은의 깊은 국가 비밀: 잠재적인 남성 후계자"
   },
   {
    "id": "向谁武力示威朝鲜试验恶魔武器集束弹",
@@ -1675,7 +2601,8 @@
    "published": "2026-12-12T20:26:19.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "누구를 상대로 시위…북, '악마병기' 집속탄 시험발사"
   },
   {
    "id": "nkoreadenouncesjapansrecentdeploymentoflongrangemissiles",
@@ -1686,7 +2613,8 @@
    "published": "2026-12-12T20:25:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장거리미사일 배치 비난"
   },
   {
    "id": "приближаетсвоюгибелькндргрозитвзятьнаприцелракетныебазыяпонии",
@@ -1697,7 +2625,8 @@
    "published": "2026-12-12T20:10:35.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "“죽음이 다가오고 있다”: 북한, 일본 미사일 기지 겨냥 위협"
   },
   {
    "id": "бернемзапасаетсяводойикормомдляживотныхиззаугрозкибератак",
@@ -1706,7 +2635,8 @@
    "source": "Мировое обозрение",
    "country": "RU",
    "published": "2026-12-12T20:02:29.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "Burnham은 사이버 공격의 위협 속에서 물과 동물 사료를 비축합니다."
   },
   {
    "id": "新潟拉致早期解決へ啓発曽我さん蓮池さん署名活動や講演地域ニュース",
@@ -1717,7 +2647,8 @@
    "published": "2026-12-12T20:00:00.000Z",
    "fields": [
     "humanRights"
-   ]
+   ],
+   "summary": "니가타 : 납치 조기 해결에 계발 소가 씨, 렌지 씨 서명 활동이나 강연 : 지역 뉴스"
   },
   {
    "id": "美国新一代核心部队将部署韩国",
@@ -1728,7 +2659,20 @@
    "published": "2026-12-12T19:46:34.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "차세대 미군 핵심군이 한국에 배치될 예정이다."
+  },
+  {
+   "id": "putinthanksnorthkoreaforsupportinukraine",
+   "title": "Putin thanks North Korea for support in Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1JDRDRqX2hPS2NxNWFqb3d3Q0M2NWhxQ1R6SEhob1lOdkdORU91VVNhYnh1QkNBTDB6WnR1b1Nkai0zVm9XR0ZuSWFRanJ0azJxYkNWdUhMVHFhb1N1YzNSY2xSNzFwY2xSRl9yUmh1RVVKSVdFeDFicExzWG43WEtoMFQ1RFJVNXAxQzYzMjNJVWlRVlN2RU9NeTFOaFN3Vm53?oc=5",
+   "source": "Bota Sot",
+   "country": "US",
+   "published": "2026-12-12T19:10:27.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "푸틴 대통령은 북한의 우크라이나 지원에 감사를 표했다."
   },
   {
    "id": "northkoreathreatensjapanesemissilesitesamidrisingregionaltensions",
@@ -1739,7 +2683,8 @@
    "published": "2026-12-12T19:08:08.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 지역 긴장 고조 속에서 일본 미사일 기지 위협"
   },
   {
    "id": "北海道ミサイル配備に反発北朝鮮対抗措置を警告",
@@ -1750,7 +2695,8 @@
    "published": "2026-12-12T19:00:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "홋카이도 미사일 배치에 반발 북한, 대항조치 경고"
   },
   {
    "id": "кндрпроситгражданскинутьсянавоенныекорабли",
@@ -1761,7 +2707,8 @@
    "published": "2026-12-12T18:56:27.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 주민들에게 군함에 기부 요청"
   },
   {
    "id": "习近平为什么突然改变对朝鲜的态度王剑每日观察shortsvideoshortsviralshortsfeedshortvideo",
@@ -1772,7 +2719,8 @@
    "published": "2026-12-12T18:38:52.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "시진핑이 갑자기 북한에 대한 태도를 바꾼 이유는 무엇일까? /왕지안 일일 관찰 #shortsvideo #shortsviral #shortsfeed #shortvideo"
   },
   {
    "id": "李浩南在京会见吴怜勋朝鲜批准前切莫泄露物品支援",
@@ -1781,7 +2729,8 @@
    "source": "朝鮮日報中文版",
    "country": "CN",
    "published": "2026-12-12T18:24:36.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "리하오난은 베이징에서 우롄쉰을 만나 “북한이 승인하기 전에 물자와 지원을 유출하지 말라”고 말했다."
   },
   {
    "id": "社论dmz地雷惨案当真与朝鲜近期动向无关",
@@ -1790,7 +2739,8 @@
    "source": "朝鮮日報中文版",
    "country": "CN",
    "published": "2026-12-12T18:17:46.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "[사설] DMZ 지뢰 참사는 과연 북한의 최근 동향과 관련이 없는 것인가."
   },
   {
    "id": "特朗普金正恩回应对话要求不满韩国称着实奇怪",
@@ -1801,7 +2751,8 @@
    "published": "2026-12-12T18:05:09.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "트럼프 \"김정은, 대화요청에 응하라\"…한국 불만에 \"정말 이상하다\""
   },
   {
    "id": "特朗普访华前夕贝森特访问韩日",
@@ -1810,7 +2761,8 @@
    "source": "朝鮮日報中文版",
    "country": "CN",
    "published": "2026-12-12T17:32:04.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "트럼프 방중 전날…베센트, 한·일 방문"
   },
   {
    "id": "worldinmotionworldinmotionhqonx",
@@ -1819,7 +2771,20 @@
    "source": "Howl.Link",
    "country": "US",
    "published": "2026-12-12T17:20:56.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "X의 월드 인 모션(@WorldInMotionHQ)"
+  },
+  {
+   "id": "northkoreavowstofinallyconsolidatethecountrysstatusasanuclearpower",
+   "title": "North Korea vows to finally consolidate the country's status as a nuclear power",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2NXRmppVFYxSmZRUlRvMXVmMU5NSmVFTW9Cd0JWcDJ5b1I3eFlzRjVJdmx5MGQ0Z3Y1QkxkaUd2ek9JV2JEQXllWU1BVkhKTDQxNV91cDJHVUJSaXprUEMyWXV4bjQxZ3R5ZmVOV29nQ3VoTURqMjg3ZllfTnVCa0ZhNG9hWmhELTlWdWN3bVV6dG9tTnBCWGVFcXc3cXZ6QXVieXctSFZMZXZ2dUFrVWZidV9uSWhfeV9vUVBNQWM2M0N2b1NvenljUVhBSEE?oc=5",
+   "source": "Bota Sot",
+   "country": "US",
+   "published": "2026-12-12T17:15:12.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 최종적으로 핵보유국 지위를 확고히 하겠다고 다짐"
   },
   {
    "id": "доигралисьсракетамикндрпригрозилапревратитьяпонскиебазывприоритетныецели",
@@ -1830,7 +2795,8 @@
    "published": "2026-12-12T17:08:29.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "미사일로 마무리: 북한은 일본 기지를 우선 목표물로 삼겠다고 위협했다."
   },
   {
    "id": "вкитаепринялисьудалятьиисериалыпооднойвескойпричине",
@@ -1839,7 +2805,8 @@
    "source": "NEWS.ru",
    "country": "RU",
    "published": "2026-12-12T16:52:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "중국에서는 한 가지 이유로 AI 시리즈를 삭제하기 시작했습니다."
   },
   {
    "id": "мывынужденыкндрпригрозилавоеннымответомнавыходкияпонии",
@@ -1850,7 +2817,8 @@
    "published": "2026-12-12T16:45:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "“우리는 강요당했습니다”: 북한은 일본의 장난에 군사적 대응을 위협"
   },
   {
    "id": "вримепрошлаобщенациональнаяакцияпротестапротивправительствамелони",
@@ -1859,7 +2827,8 @@
    "source": "Ведомости",
    "country": "RU",
    "published": "2026-12-12T16:40:27.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "멜로니 정부에 반대하는 전국적인 시위가 로마에서 일어났습니다."
   },
   {
    "id": "kimjongunwasntalwaysexpectedtobetheleaderofnorthkoreanorthkoreabbcnews",
@@ -1870,7 +2839,8 @@
    "published": "2026-12-12T16:10:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은이 항상 북한의 지도자가 될 것으로 예상된 것은 아니었다. #북한 #BBC뉴스"
   },
   {
    "id": "北朝鮮重要な標的と警告北海道のミサイル配備に反発テレビ朝日系ann",
@@ -1881,7 +2851,8 @@
    "published": "2026-12-12T16:02:29.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 「중요한 표적」과 경고 홋카이도의 미사일 배치에 반발(TV 아사히계(ANN))"
   },
   {
    "id": "北朝鮮重要な標的と警告北海道のミサイル配備に反発",
@@ -1892,7 +2863,8 @@
    "published": "2026-12-12T15:59:25.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 「중요한 표적」과 경고 홋카이도의 미사일 배치에 반발"
   },
   {
    "id": "朝鲜官员严厉谴责日本扩军增兵活动强调鉴于当前形势变化朝鲜的战略武器系统将把日本部署远程攻击武器的地区锁定为重要目标",
@@ -1903,7 +2875,8 @@
    "published": "2026-12-12T15:59:20.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 당국자들은 일본의 군사력 확장 활동을 엄중히 비난하며, 현재의 정세 변화를 고려하여 북한의 전략무기체계가 일본이 장거리 공격무기를 배치하는 지역을 표적으로 삼게 될 것이라고 강조했다."
   },
   {
    "id": "northkoreassocialistparadisecitysamjiyoninpictures",
@@ -1912,7 +2885,8 @@
    "source": "DW.com",
    "country": "US",
    "published": "2026-12-12T15:40:43.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "북한의 사회주의 '낙원' 도시 삼지연 — 사진"
   },
   {
    "id": "abducteesrelativesappealforvictimsrescue",
@@ -1923,7 +2897,8 @@
    "published": "2026-12-12T15:14:40.000Z",
    "fields": [
     "humanRights"
-   ]
+   ],
+   "summary": "납치피해자 가족, 피해자 구출 호소"
   },
   {
    "id": "холаннхочетвбарселонуеслиуйдётизситиfootballinsider",
@@ -1934,7 +2909,8 @@
    "published": "2026-12-12T15:14:24.000Z",
    "fields": [
     "society"
-   ]
+   ],
+   "summary": "홀란드는 시티를 떠난다면 바르셀로나로 가고 싶어한다 - Football Insider"
   },
   {
    "id": "northkoreawilltrumpkimtalkshappenanytimesoon",
@@ -1945,7 +2921,8 @@
    "published": "2026-12-12T15:08:22.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "북한: 트럼프-김 회담이 조만간 성사될 것인가?"
   },
   {
    "id": "journalistaccusedofmakingupnorthkoreavisitinnewbook",
@@ -1954,7 +2931,8 @@
    "source": "The Independent",
    "country": "US",
    "published": "2026-12-12T15:07:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "새 책에 북한 방문을 과장한 언론인이 기소됐다"
   },
   {
    "id": "northkoreaskimjongununveilseconomicpushasnucleartensionswithusrise",
@@ -1967,7 +2945,8 @@
     "politics",
     "security",
     "economy"
-   ]
+   ],
+   "summary": "북한 김정은, 미국의 부상과 핵 긴장으로 경제 압박 공개"
   },
   {
    "id": "金主爱这次是手枪射击接连陪同金正恩出席军方活动",
@@ -1979,7 +2958,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "후원자 사랑, 이번에는 권총 사격…군사 행사 잇따라 참석하는 김정은 동행"
   },
   {
    "id": "northkoreatodesignatejapanslongrangeweaponssitesasmajortargets",
@@ -1990,7 +2970,8 @@
    "published": "2026-12-12T15:01:03.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장거리 무기기지를 '주요 목표물'로 지정할 예정"
   },
   {
    "id": "将把日本远程武器部署地朝鲜列为主要目标",
@@ -2001,7 +2982,8 @@
    "published": "2026-12-12T15:00:06.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "일본의 장거리무기가 배치된 북한이 '주요 타깃'으로 등재된다."
   }
  ]
 }

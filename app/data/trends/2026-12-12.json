@@ -10,7 +10,8 @@
    "published": "2026-12-12T14:57:39.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장거리 무기기지를 '주요 목표물'로 지정할 예정"
   },
   {
    "id": "traceactчтозначитрегистрациядляqwenиdeepseek",
@@ -19,7 +20,8 @@
    "source": "Tproger",
    "country": "RU",
    "published": "2026-12-12T14:52:13.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "TRACE Act: Qwen 및 DeepSeek에 대한 등록의 의미"
   },
   {
    "id": "日本在北海道部署远程导弹朝鲜大将警告越是忘记历史教训专注于扩大先发制人打击能力就会在我们的瞄准镜中显得越近越清晰",
@@ -30,7 +32,8 @@
    "published": "2026-12-12T14:52:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "일본이 홋카이도에 장거리미사일을 배치하자 북한 장군은 “역사의 교훈을 망각하고 선제타격 능력 확대에 주력할수록 그것이 우리 시야에 더 가깝고 뚜렷하게 나타날 것”이라고 경고했다."
   },
   {
    "id": "трутневпротивблокировоккаквкитаеикндрзаразвитиероссийскихсервисов",
@@ -39,7 +42,8 @@
    "source": "Techora.ru",
    "country": "RU",
    "published": "2026-12-12T14:50:13.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "Trutnev는 러시아 서비스 개발을 위해 중국과 북한을 차단하는 것에 반대합니다."
   },
   {
    "id": "中国驻朝鲜使馆祭扫九峰里中国人民志愿军烈士陵园朝方用鲜血凝成的朝中友谊是两国人民共同宝贵财富将竭尽所能做好维护管理工作",
@@ -50,7 +54,20 @@
    "published": "2026-12-12T14:42:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "주북 중국대사관은 구봉리에 있는 중국인민지원군 열사릉에 조의를 표했다. 북한: 피로 맺은 조중 친선은 두 나라 인민의 공동의 보물이며 이를 유지관리하기 위해 최선을 다할 것입니다."
+  },
+  {
+   "id": "majortargetsnorthkoreawarnsjapanonmissiles",
+   "title": "‘Major targets’: North Korea warns Japan on missiles",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbS1tSUt2ZUdMT0dNVnpRdjN3dE5OaXZ1UTJQU0lEZGJqcVR2VWgxM0RyRmozMzJZU2ZQRUZKNm9YbHpOWXFXMU9YYVFIbzRDeDJDcGxrQWdRNmlVbVhlbTZ4R0NQOFEwNWdjS2YtZk9qM0l3T1RWVWRrenFUaURDTmlFZFdPNWpGOFV6ZXhXSzBOZFc5VW1aTHd3NVhhd2NkaXpCZ2R4UXpsRE9RVlVSS2JFU0FxbVdYZk5wS3JIS2tLV0tCT2xNc3EwaEtjYnlpQU1OaU9aSThsOFpsN1ZPTVZzdnEwZ1pwU2ppbmRPVlh6RVV0WElLY0JxUHdsTW11VGhF?oc=5",
+   "source": "The Australian",
+   "country": "GB",
+   "published": "2026-12-12T14:36:22.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "'주요 목표': 북한, 일본에 미사일 경고"
   },
   {
    "id": "поездкажурналисткивсевернуюкореювызваласкандалвчёмеёобвиняют",
@@ -59,7 +76,8 @@
    "source": "ТСН",
    "country": "RU",
    "published": "2026-12-12T14:19:09.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "기자의 북한 여행은 스캔들을 일으켰습니다. 그녀는 무엇에 대해 비난을 받았습니까?"
   },
   {
    "id": "northkoreathreatenstotargetjapanslongrangemissilesites",
@@ -70,7 +88,8 @@
    "published": "2026-12-12T14:15:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장거리 미사일 기지를 표적으로 삼겠다고 위협"
   },
   {
    "id": "nkoreacriticizesjapansdeploymentoflongrangemissilesinhokkaido",
@@ -81,7 +100,8 @@
    "published": "2026-12-12T14:10:04.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 홋카이도 장거리미사일 배치 비난"
   },
   {
    "id": "northkoreavowstodesignatejapanslongrangeweaponssitesasmajortargets",
@@ -92,7 +112,8 @@
    "published": "2026-12-12T14:06:07.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장거리 무기기지를 '주요 목표'로 지정하겠다고 밝혔습니다."
   },
   {
    "id": "посольстворфвыразилособолезнованияблизкимпогибшихпривзрывевсербии",
@@ -103,7 +124,8 @@
    "published": "2026-12-12T14:01:50.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "러시아 대사관은 세르비아 폭발 사고로 숨진 이들의 유족들에게 애도를 표했다."
   },
   {
    "id": "kimjongunandxijinpingneglectedonekeyissuefromthelatesttalks",
@@ -114,7 +136,8 @@
    "published": "2026-12-12T14:00:00.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "김정은과 시진핑은 이번 회담에서 한 가지 핵심 쟁점을 무시했다"
   },
   {
    "id": "законопроектсшаозапретекитайскихавтореакцияпекинасрокиограниченийштрафы",
@@ -123,7 +146,8 @@
    "source": "Финансы Mail",
    "country": "RU",
    "published": "2026-12-12T13:56:35.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "중국 자동차 금지를 위한 미국 법안: 중국의 반응, 제한 조건, 벌금"
   },
   {
    "id": "朝昨天在东海试射2种潜射战略巡航导弹",
@@ -134,7 +158,8 @@
    "published": "2026-12-12T13:31:59.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한 \"어제 동중국해에서 잠수함 발사 전략순항미사일 2종 시험발사\""
   },
   {
    "id": "북한홋카이도미사일배치에중요표적삼겠다",
@@ -145,7 +170,8 @@
    "published": "2026-12-12T13:30:45.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 홋카이도 미사일 배치에 “중요 표적 삼겠다”"
   },
   {
    "id": "朝鲜战争美军兵力真相克林顿揭开的50年历史数据",
@@ -156,7 +182,8 @@
    "published": "2026-12-12T13:29:01.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "클린턴이 밝힌 한국전쟁 미군 전력의 50년 역사자료"
   },
   {
    "id": "кндропределитточкиразмещениядальнобойногооружияяпониикаксвоицели",
@@ -167,7 +194,8 @@
    "published": "2026-12-12T13:13:09.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한, 일본의 장거리 무기 배치 장소를 표적으로 지정할 예정"
   },
   {
    "id": "всунанеслиударпопроизводителюкомпонентовдляискандеров",
@@ -176,7 +204,8 @@
    "source": "5.ua",
    "country": "RU",
    "published": "2026-12-12T12:34:18.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "우크라이나군, 이스칸데르 미사일 부품 제조사 공격"
   },
   {
    "id": "中国驻朝鲜使馆祭扫九峰里中国人民志愿军烈士陵园",
@@ -187,7 +216,8 @@
    "published": "2026-12-12T12:29:32.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "주북 중국대사관이 지우퐁리 중국인민지원군 열사릉에 조의를 표하고 있다."
   },
   {
    "id": "northkoreasaysithastestednewweapons",
@@ -198,7 +228,8 @@
    "published": "2026-12-12T12:13:58.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한이 새로운 무기를 시험했다고 밝혔습니다."
   },
   {
    "id": "northkoreaiscrowdfundingitswarshipsaskingitstaxfreecitizenstopayviaapptodemonstr",
@@ -209,7 +240,8 @@
    "published": "2026-12-12T12:00:00.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북한이 '애국심을 보여달라'는 뜻으로 군함에 크라우드펀딩을 하고 있다."
   },
   {
    "id": "frenchmediawithdrawcoverageofnewnorthkoreabookoverclaimsauthormadeuptrip",
@@ -218,7 +250,8 @@
    "source": "The Independent",
    "country": "GB",
    "published": "2026-12-12T11:48:00.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "프랑스 언론은 저자가 '여행을 꾸며냈다'는 주장으로 북한 새 책에 대한 보도를 철회했습니다."
   },
   {
    "id": "итогигода2026сталисамымкороткимизсовмещенныхэфировпутина",
@@ -229,7 +262,8 @@
    "published": "2026-12-12T11:43:35.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "'올해의 결과 - 2026'은 푸틴 대통령 통합 방송 중 가장 짧은 방송이 됐다."
   },
   {
    "id": "中外长王毅访韩时的南北两国表述政府严正抗议",
@@ -240,7 +274,8 @@
    "published": "2026-12-12T11:27:21.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "왕이 中 외교부장 방한 중 “북남” 발언…정부 “엄중히 항의”"
   },
   {
    "id": "北朝鮮拉致問題の解決へ高校生が提言広島市南区でイベント",
@@ -273,7 +308,18 @@
    "source": "Ведомости",
    "country": "RU",
    "published": "2026-12-12T10:48:38.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "“헌법은 창밖의 현실을 기술하는 것이 아니라 바라는 미래의 모습을 기술한다”"
+  },
+  {
+   "id": "кравцовзаявилонедопустимостиотказоввприемев10йкласс",
+   "title": "Кравцов заявил о недопустимости отказов в приеме в 10-й класс",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EOE84MWFIYUx3RnhPbkRyNnJITG1SMHg2MXJxWXd5ZlM5TTZzRjZmR2l4Qy1YWUdKX25oZlduTlNMdGl0RThGaXJGTGpVc1p6MTF5bnZWTzdmSnVjbjlEQTY5Rkh6MzNtaEZHWWplOXlJWEtSYlhWak5NcExuUQ?oc=5",
+   "source": "Ведомости",
+   "country": "RU",
+   "published": "2026-12-12T10:47:03.000Z",
+   "fields": [],
+   "summary": "Kravtsov는 10 학년 입학 거부가 허용되지 않는다고 선언했습니다."
   },
   {
    "id": "frenchjournalistaccusedofmakingupvisittonorthkoreafornewbook",
@@ -282,7 +328,8 @@
    "source": "Hiru News",
    "country": "GB",
    "published": "2026-12-12T10:45:54.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "프랑스 언론인, 새 책을 위해 북한을 방문했다는 혐의로 기소"
   },
   {
    "id": "южнаякореяпостроитвторойкосмодромссемьюстартовымиплощадкамидлямногоразовыхракет",
@@ -316,7 +363,8 @@
    "source": "朝鮮日報中文版",
    "country": "CN",
    "published": "2026-12-12T10:37:47.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "[사설] 3개월 전에 입국했다고 발표했는데, 공개하면 무슨 위험성이 있나요?"
   },
   {
    "id": "迈阿密g20峰会习特今年将第4次会晤中美贸易休战能否延长习近平将替金正恩传信息",
@@ -351,7 +399,8 @@
    "source": "Ведомости",
    "country": "RU",
    "published": "2026-12-12T10:24:30.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "세르비아 국방부 장관은 폭발이 발생한 공장에서 방해 행위를 배제하지 않았습니다."
   },
   {
    "id": "鶴丸高校の生徒が全国で優秀賞北朝鮮による拉致作文コンクール東京で表彰式政府主催mbc南日本放送",
@@ -394,7 +443,8 @@
    "source": "Вороновская газета",
    "country": "RU",
    "published": "2026-12-12T10:06:18.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "알렉산드르 루카셴코는 조선민주주의인민공화국, 러시아, 독립국가연합(CIS), 우즈베키스탄과 국제조약 비준에 관한 법률에 서명했다."
   },
   {
    "id": "sk海力士超越三星电子韩股市值榜首时隔25年易主",
@@ -403,7 +453,8 @@
    "source": "朝鮮日報中文版",
    "country": "CN",
    "published": "2026-12-12T10:02:43.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "SK하이닉스, 삼성전자 제치고…25년 만에 국내 시가총액 1위 등극"
   },
   {
    "id": "пвосбила88дроновнадтульскойобластьюзаночь",
@@ -414,7 +465,8 @@
    "published": "2026-12-12T10:02:07.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "밤새 툴라 지역 상공에서 대공군이 드론 88대를 격추했습니다."
   },
   {
    "id": "美fbi北국적자24명공개수배",
@@ -436,7 +488,8 @@
    "published": "2026-12-12T09:49:14.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "북 전투기, 백령도 인근 남하…전술조치선 넘어, 공군 출동"
   },
   {
    "id": "putinfalënderonkorenëeveriutpërmbështetjennëukrainë",
@@ -447,7 +500,8 @@
    "published": "2026-12-12T09:46:19.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "푸틴 대통령은 북한의 우크라이나 지원에 감사를 표했다."
   },
   {
    "id": "쇼핑몰간세가족김정은주애앞에서소주시음",
@@ -461,6 +515,16 @@
     "politics"
    ],
    "summary": "쇼핑몰 간 세 가족…김정은, 주애 앞에서 소주 시음"
+  },
+  {
+   "id": "мироноввозглавилсоветпалатыдепутатовсправедливойроссии",
+   "title": "Миронов возглавил совет палаты депутатов «Справедливой России»",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0Uzellnck5WQklKQy1TSjc1T0ViMnpQSktxTy1HekhFUHJ5R0k4WWUwVUsxOUF1V1UwVVZQOUJFSHFHZjQ1RDIyM25WSV95RWttYUlkMVNqZ1YxMDNTc1RYVDY5S05QclZrRm5aTHFVdUtiRURkbk90bXpJMnRVQQ?oc=5",
+   "source": "Ведомости",
+   "country": "RU",
+   "published": "2026-12-12T09:45:58.000Z",
+   "fields": [],
+   "summary": "Mironov는 A Just Russia의 하원 회의장을 이끌었습니다."
   },
   {
    "id": "김정은올해첫지방공장준공식참석지역경제자립발전추진",
@@ -484,7 +548,8 @@
    "published": "2026-12-12T09:30:10.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "북한 지도자 김정은에게 신비한 장남이 있을 수 있고, 그의 후계 가능성은 의심스럽다"
   },
   {
    "id": "李在明泽连斯基首会晤朝鲜军俘虏尊重自由意志予以人道主义解决",
@@ -520,7 +585,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "우크라이나 외무장관 \"북군 포로 문제는 국제인도법에 따라 처리할 것\""
   },
   {
    "id": "金正恩驚傳有神祕長子金主愛接班有變數",
@@ -771,7 +837,8 @@
    "published": "2026-12-12T08:36:15.000Z",
    "fields": [
     "politics"
-   ]
+   ],
+   "summary": "약 7년 만에 시진핑, 김정은 초청으로 방북"
   },
   {
    "id": "fbi북한사이버범죄혐의자24명공개수배원격취업가상자산탈취추적",
@@ -831,7 +898,8 @@
    "fields": [
     "politics",
     "security"
-   ]
+   ],
+   "summary": "폴란드 외무부는 칼리닌그라드에 배치된 러시아의 전술무기가 위협이라고 주장"
   },
   {
    "id": "走进传统朝鲜族人家品尝传统朝鲜族美食",
@@ -840,7 +908,8 @@
    "source": "网易新闻客户端",
    "country": "CN",
    "published": "2026-12-12T08:12:43.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "한국 전통 가옥에 들어가 한국 전통 음식을 맛보세요"
   },
   {
    "id": "王亚军祭扫九峰里中国人民志愿军烈士陵园",
@@ -1124,7 +1193,8 @@
    "source": "https://jurisora.ru/",
    "country": "RU",
    "published": "2026-12-12T05:56:22.000Z",
-   "fields": []
+   "fields": [],
+   "summary": "미국은 러시아, 중국, 이란, 북한의 자동차 수입 금지를 승인했는데 상원의원이 이를 막았습니다."
   },
   {
    "id": "북이틀연속단거리탄도미사일발사약40일만한반도리뷰",
@@ -1189,7 +1259,8 @@
    "published": "2026-12-12T05:24:37.000Z",
    "fields": [
     "security"
-   ]
+   ],
+   "summary": "러시아군, 우크라이나 주유소와 에너지 시설 공격"
   },
   {
    "id": "kimjongunattendsopeningceremonyfornewfacilitiestoutsregionalindustrialtransforma",
@@ -2487,7 +2558,8 @@
    "published": "2026-12-11T23:19:00.000Z",
    "fields": [
     "society"
-   ]
+   ],
+   "summary": "[통일로 미래로] “북한 문화 엿볼 수 있어요”…20년간 모은 기록물"
   },
   {
    "id": "northkoreaskimjongunattendsyearsfirstregionalfactorycompletionceremonyaccompanie",
@@ -2511,7 +2583,8 @@
    "published": "2026-12-11T23:09:00.000Z",
    "fields": [
     "economy"
-   ]
+   ],
+   "summary": "[클로즈업 북한] 세관 통해 차량 무더기 반입…“대북제재 유명무실”"
   },
   {
    "id": "朝鲜金与正地位上升晋升长官级党部长",
