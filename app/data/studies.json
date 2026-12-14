@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,46 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.1177/0095327x261513981",
+   "title": "Are They Ideological Fanatics? North Korea’s Tactical Adaptation in the Battle of Kursk",
+   "authors": [
+    "Yang-Gyu Jang"
+   ],
+   "date": "2026-12-12",
+   "venue": "Armed Forces & Society",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.1177/0095327x261513981",
+   "source": "openalex",
+   "added": "2026-12-14",
+   "titleKo": "그들은 이데올로기적 광신자인가? 쿠르스크 전투에서 북한의 전술적 적응"
+  },
+  {
+   "id": "doi:10.1080/14672715.2026.2770150",
+   "title": "North Korean Defectors, Totalitarianism, and Imperialism",
+   "authors": [
+    "Keiran Macrae"
+   ],
+   "date": "2026-12-12",
+   "venue": "Critical Asian Studies",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "diaspora"
+   ],
+   "url": "https://doi.org/10.1080/14672715.2026.2770150",
+   "source": "openalex",
+   "added": "2026-12-14",
+   "titleKo": "탈북민, 전체주의, 그리고 제국주의"
   },
   {
    "id": "doi:10.2105/ajph.2026.308822",
@@ -354,6 +394,24 @@
    "source": "openalex",
    "added": "2026-12-12",
    "titleKo": "탈북민의 외상후 스트레스 반응과 외상후 성장의 관계 - 침해적이고 고의적인 반추를 통한 자기공개의 조절된 이중매개효과 -"
+  },
+  {
+   "id": "doi:10.21490/jskh.2026.11.105.277",
+   "title": "The Socialist Secret Society Movement at the Pyongyang Normal School in the Early 1930s",
+   "authors": [
+    "In-Mo Chang"
+   ],
+   "date": "2026-11-30",
+   "venue": "The Journal for the Studies of Korean History",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "education"
+   ],
+   "url": "https://doi.org/10.21490/jskh.2026.11.105.277",
+   "source": "openalex",
+   "added": "2026-12-14",
+   "titleKo": "1930년대 초 평양사범학교 사회주의비밀결사운동"
   },
   {
    "id": "doi:10.51652/ksmca.2026.25.4.3",
