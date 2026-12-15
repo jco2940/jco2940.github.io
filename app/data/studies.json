@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,28 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.1017/nps.2026.10199",
+   "title": "Cartographic Anxieties and the Production of the North Korean Geobody: The Emergence of South Korea and North Korea — in North Korea",
+   "authors": [
+    "Peter Kabachnik",
+    "Peter Ward"
+   ],
+   "date": "2026-12-14",
+   "venue": "Nationalities Papers",
+   "countries": [
+    "US",
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.1017/nps.2026.10199",
+   "source": "openalex",
+   "added": "2026-12-15",
+   "titleKo": "지도 제작의 불안과 북한 지구체의 생산: 남한과 북한의 출현 - 북한에서"
   },
   {
    "id": "doi:10.1177/0095327x261513981",
@@ -225,6 +247,44 @@
    "titleKo": "공산주의 정권 하의 '목어' 비교 연구: 루마니아어와 북한어의 사례를 중심으로"
   },
   {
+   "id": "doi:10.34221/kjps.2026.34.4.5",
+   "title": "A Study on North Korea's Regime Crisis and the Shift to the “Hostile Two-State Theory”",
+   "authors": [
+    "Oyoon Kwon",
+    "Sunghoon Jung"
+   ],
+   "date": "2026-11-30",
+   "venue": "Korean Journal of Political Science",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.34221/kjps.2026.34.4.5",
+   "source": "openalex",
+   "added": "2026-12-15",
+   "titleKo": "북한 체제위기와 '적대적 두 국가론'으로의 전환에 관한 연구"
+  },
+  {
+   "id": "doi:10.21716/tkfl.84.7",
+   "title": "An Analysis of South Korean Research Trends in Korean Language Education in North Korea",
+   "authors": [
+    "Yoshinori Sugai",
+    "Hyunyong Cho"
+   ],
+   "date": "2026-11-30",
+   "venue": "Teaching Korean as a Foreign Language",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "education"
+   ],
+   "url": "https://doi.org/10.21716/tkfl.84.7",
+   "source": "openalex",
+   "added": "2026-12-15",
+   "titleKo": "북한의 한국어 교육에 대한 한국의 연구 동향 분석"
+  },
+  {
    "id": "doi:10.21487/jrm.2026.11.11.3.35",
    "title": "Belief Foundations of North Korea Policy and Unification Attitudes: Militant Internationalism and Cooperative Internationalism",
    "authors": [
@@ -310,6 +370,25 @@
    "source": "openalex",
    "added": "2026-12-12",
    "titleKo": "한국의 학령기 아동 양육: 탈북민 부모의 경험"
+  },
+  {
+   "id": "doi:10.34221/kjps.2026.34.4.6",
+   "title": "Proposed Policy Direction for Settlement Support for North Korean Defectors from a Gender Sensitive Perspective",
+   "authors": [
+    "Sook-Do Kwon"
+   ],
+   "date": "2026-11-30",
+   "venue": "Korean Journal of Political Science",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "diaspora",
+    "women"
+   ],
+   "url": "https://doi.org/10.34221/kjps.2026.34.4.6",
+   "source": "openalex",
+   "added": "2026-12-15",
+   "titleKo": "젠더 관점에서 제안하는 탈북자 정착지원 정책 방향"
   },
   {
    "id": "doi:10.18338/kojmee.2026..93.55",
@@ -406,7 +485,10 @@
    "countries": [],
    "lang": "en",
    "topics": [
-    "education"
+    "economy",
+    "education",
+    "politics",
+    "youth"
    ],
    "url": "https://doi.org/10.21490/jskh.2026.11.105.277",
    "source": "openalex",
@@ -455,6 +537,24 @@
    "source": "openalex",
    "added": "2026-11-30",
    "titleKo": "통일신화를 넘어: 한국의 오랜 역사를 통해 북한을 독립국가로 재인식하다"
+  },
+  {
+   "id": "doi:10.23875/kca.34.4.3",
+   "title": "The Effects of Partisan Media Use on Support for THAAD Deployment and Hardline North Korea Policy: The Mediating Role of THAAD Issue Involvement and the Moderated Mediation Effect of Political Ideology",
+   "authors": [
+    "Hyoseong Lee"
+   ],
+   "date": "2026-11-28",
+   "venue": "커뮤니케이션학 연구",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.23875/kca.34.4.3",
+   "source": "openalex",
+   "added": "2026-12-15",
+   "titleKo": "정파적 언론이 사드 배치 지지와 대북 강경정책에 미치는 영향: 사드 문제 개입의 중재역할과 정치 이념의 조절적 중재효과를 중심으로"
   },
   {
    "id": "doi:10.1080/29974100.2026.2766076",
