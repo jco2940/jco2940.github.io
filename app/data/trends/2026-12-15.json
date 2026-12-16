@@ -130,6 +130,18 @@
    "summary": "북한이 일본을 위협하고 핵무력 증강 계획을 재고할 계획이다."
   },
   {
+   "id": "toruhasuikebrotherofmanabductedbynorthkoreadiesat71",
+   "title": "Toru Hasuike, brother of man abducted by North Korea, dies at 71",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FQTFPcXI1T0p6U0FmV2FnLVJHMUR5ajRLT3FYOWx0ZnRHaWc4UExldzgxTGRJNTRBdnVCUUdpbjIyMDBWRlAweW9adFYzZFJZSzhmVldMbUx5UQ?oc=5",
+   "source": "Japan Wire by Kyodo News",
+   "country": "GB",
+   "published": "2026-12-15T14:23:00.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "납북자의 동생 하스이케 도루(71) 사망"
+  },
+  {
    "id": "uscourtordersus327mlninnkorealinkedassetspaidtofamilyofdeceasedamericanstudent",
    "title": "U.S. court orders US$3.27 mln in N. Korea-linked assets paid to family of deceased American student",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55Z0JqQjdjenBjS0l3VjBPd0o2eGhVbmszYmwtSVdLdGZVUVBNSUNrb3gtd2d3dU5SejVmTk1hLWllT0dHNms0YlNDSWZVWDJ6bnVDaDBucjBrX1NTU3ZXaFJFeVExeXdmdEtjXw?oc=5",
@@ -629,6 +641,18 @@
    "published": "2026-12-15T11:00:42.000Z",
    "fields": [],
    "summary": "루카셴코, 북한 주재 벨로루시 대사 임명"
+  },
+  {
+   "id": "northkoreavowstobolsternuclearforcesafterussouthkoreameeting",
+   "title": "North Korea vows to bolster nuclear forces after U.S.-South Korea meeting",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0h2VVpCa2pMRDYyYWJHSmJ6b1NDYWVQRTV1RzE4LWdnRmpFbXEwcDRCNWxCZFJOVnpROU5nN2tOUUQ2T2p3QkFBSkpaZEJxVWhCVUJwNU05SmtHY2ZzaGNXMW9uNDhTNXhUZGQyUlBnVXg3Qk5CREdDM1oyLUNhWURqYUlIZGdKdmc?oc=5",
+   "source": "CBS News",
+   "country": "GB",
+   "published": "2026-12-15T10:56:03.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 한미 회담 후 핵무력 강화 약속"
   },
   {
    "id": "northkoreawarnsofchangeinnuclearpolicycitesthreatsfromtheussouthkoreaandjapan",
@@ -2716,7 +2740,8 @@
    "country": "KR",
    "published": "2026-12-15T04:13:00.000Z",
    "fields": [],
-   "summary": "북한판 대형마트 자랑 “장보기도 당국이 통제”"
+   "summary": "북한판 대형마트 자랑 “장보기도 당국이 통제”",
+   "via": "broadcast"
   },
   {
    "id": "김정은g20맞춰김정은핵시설방문핵무력가속강화",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,65 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.5281/zenodo.25243871",
+   "title": "Iran, North Korea, Russia, China, and No Other State or Non-State Actors are Responsible for the Cyber Disruptions of 2026. The Root Cause of These Incidents is a Trans-Dimensional Tensorial Mathematical Algorithm Driven by Quantum Intelligence (HQI), whose Containment Lies Entirely Beyond the Capabilities and Even the Comprehension of Human Geniuses and Current Artificial Superintelligences. The Only Solution is to Accept this Inevitable Millennial Transformation of Humanity, Because No Patches or Temporary Fixes Will Suffice. This is the Imperative Logic of Transhuman Mathematics Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements. (1).",
+   "authors": [
+    "Shila Jalali"
+   ],
+   "date": "2026-12-15",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "countries": [],
+   "lang": "fa",
+   "topics": [
+    "diaspora"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.25243871",
+   "source": "openalex",
+   "added": "2026-12-16",
+   "titleKo": "이란, 북한, 러시아, 중국 및 그 어떤 국가나 비국가 행위자도 2026년 사이버 혼란에 책임이 없습니다. 이러한 사고의 근본 원인은 양자 지능(HQI)이 구동하는 차원 간 장력 수학 알고리즘입니다. HQI의 격리는 인간 천재와 현재 인공 초지능의 능력과 심지어 이해력을 완전히 넘어서는 것입니다. 유일한 해결책은 인류의 피할 수 없는 밀레니얼 변화를 받아들이는 것입니다. 어떤 패치나 임시 수정으로도 충분하지 않기 때문입니다. 이것은 Hamzah 방정식을 통한 트랜스휴먼 수학의 명령형 논리이며, Zero Sorry States를 사용하여 Lean 4에서 공식적으로 검증되었습니다. (1)."
+  },
+  {
+   "id": "doi:10.1080/00927678.2026.2771003",
+   "title": "Rhetorical pacifism and structural abandonment: US–North Korea policy under Trump 2.0",
+   "authors": [
+    "Daejoong Lee",
+    "Jae-seung Lee"
+   ],
+   "date": "2026-12-15",
+   "venue": "Asian Affairs An American Review",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.1080/00927678.2026.2771003",
+   "source": "openalex",
+   "added": "2026-12-16",
+   "titleKo": "수사적 평화주의와 구조적 포기: 트럼프 2.0 하의 미-북 정책"
+  },
+  {
+   "id": "doi:10.1080/25751654.2026.2778954",
+   "title": "The Prospects of North Korean Denuclearization: Challenges, Risks, and Suggestions – An Interview with Dr Oskar Pietrewicz",
+   "authors": [
+    "Martyna Szoja"
+   ],
+   "date": "2026-12-15",
+   "venue": "Journal for Peace and Nuclear Disarmament",
+   "countries": [
+    "DE"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.1080/25751654.2026.2778954",
+   "source": "openalex",
+   "added": "2026-12-16",
+   "titleKo": "북한 비핵화의 전망: 도전, 위험, 제안 – 오스카 피에트레비츠 박사와의 인터뷰"
   },
   {
    "id": "doi:10.1017/nps.2026.10199",
@@ -258,6 +317,7 @@
    "countries": [],
    "lang": "en",
    "topics": [
+    "economy",
     "politics"
    ],
    "url": "https://doi.org/10.34221/kjps.2026.34.4.5",
@@ -383,6 +443,8 @@
    "lang": "en",
    "topics": [
     "diaspora",
+    "economy",
+    "elderly",
     "women"
    ],
    "url": "https://doi.org/10.34221/kjps.2026.34.4.6",
@@ -496,6 +558,25 @@
    "titleKo": "1930년대 초 평양사범학교 사회주의비밀결사운동"
   },
   {
+   "id": "doi:10.34221/kjps.2026.34.4.4",
+   "title": "U.S. Policy toward North Korea: An Analytic Eclectic Approach to Three Theoretical Traditions in International Relations",
+   "authors": [
+    "Seongryeol Kim"
+   ],
+   "date": "2026-11-30",
+   "venue": "Korean Journal of Political Science",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "url": "https://doi.org/10.34221/kjps.2026.34.4.4",
+   "source": "openalex",
+   "added": "2026-12-16",
+   "titleKo": "미국의 대북정책: 국제관계의 세 가지 이론적 전통에 대한 분석적 절충적 접근"
+  },
+  {
    "id": "doi:10.51652/ksmca.2026.25.4.3",
    "title": "분단 이후의 거짓말 : 남한 주민과 북한이탈주민의 거짓말 메시지 판단과 말할 의도",
    "authors": [
@@ -549,6 +630,7 @@
    "countries": [],
    "lang": "en",
    "topics": [
+    "education",
     "politics"
    ],
    "url": "https://doi.org/10.23875/kca.34.4.3",
