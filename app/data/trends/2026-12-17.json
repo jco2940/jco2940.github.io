@@ -2,6 +2,625 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "unadoptsresolutiononnorthkoreahumanrightswithoutussupportafirst",
+   "title": "UN adopts resolution on North Korea human rights without US support, a first",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWsxaEZ6Mk9OOG5McUh5M2JVeWN4Y1l4U2lUTWJiMjJNZUZZOXNBcEN4ZmZXb1lYY3MtM29CQWFxTWw3cWtENUlySDlrZkF4Rno4d2llSWY4SzV3d2xZS2VwQTJwSTJHTXk3ZEdfSk1qYjlVR29zS19DR0t4YUlvb1NhbTRCTUt3TXRBVW5tUE1sY3JPSXRsc09GU2U1QnloT0F1TUhUSWl2U1k?oc=5",
+   "source": "NK News",
+   "country": "US",
+   "published": "2026-12-17T06:37:55.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "유엔, 미국 지지 없이 북한인권 결의안 채택…"
+  },
+  {
+   "id": "北朝鮮金正恩総書記2026年の公開活動は12月15日までに152回4割が軍事関連韓国統一省が集計",
+   "title": "北朝鮮・金正恩総書記、2026年の公開活動は12月15日までに152回…4割が軍事関連、韓国統一省が集計",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOUjdPVDNZS2U4eGY0enIyR0dhbWxtbmJJZHpWa2hVbFNfZ0Exanh0T3d6NHY1TENFWnJNbGRhcWtTRUxmTk1wMW40QngtT0pHY2w1RFVfRXFQSG9fT0pCdG5mZ3Z6M1doRnFvdUdZZ2xjbGRYaDJxUE1MM0Y4a3F2VWJPZjBLVGRjLUg2RkFtNEk2XzVSSWFqUlJiWjE2RFdkZlk1ZDd4YWpIZVNZMU5aVXBFYjIzZWw4cTNBVGw5NzVZdEtEdUd5dm5uMEdEalpzMS1wNjBObl9SWmY4Z29USFU4VGJfWUNra011OUlZNXJhSktQSS16S3JuN3hGS2t2NmVDNml3S3RWSjBvVC01VUtZaWM2cEh5V240LXdWRlFaRzZzMm1WWXB4ZUJ2NFAteUhJVGpodWdDYjNuUXRKcw?oc=5",
+   "source": "KOREA WAVE",
+   "country": "JP",
+   "published": "2026-12-17T06:30:31.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한·김정은 총서기, 2026년 공개 활동은 12월 15일까지 152회… 40%가 군사 관련, 한국 통일성이 집계"
+  },
+  {
+   "id": "nkoreacommemorates15thannivofformerleaderkimjongilsdeath",
+   "title": "N. Korea commemorates 15th anniv. of former leader Kim Jong-il's death",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hd2ZnY2gtTFFsdmtkOGE5OFBSR1RWQ2hMLVBlQUZzMWpoRm03NEZPcnJCR2lFMFN2M254RGl4LThlbk9uOHNFdG5PbGdWcUtQUTdzSzc1eXZVQQ?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "US",
+   "published": "2026-12-17T06:23:41.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한이 15주년을 기념한다. 김정일 전 지도자의 죽음"
+  },
+  {
+   "id": "北朝鮮の金正恩総書記は絶対味覚を持っているというのか",
+   "title": "北朝鮮の金正恩総書記は絶対味覚を持っているというのか？",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95Y21sb0dLdUZHVW14OElOek1VaHZFcG5BQm9PV3VaVUhmejlIbGJxQkUwUFp6TXRGT0VuT0RsS1ZubXdTYnVfOVVhQjdKNjVUODRueVJqRGdqUVdSUktqamUzd1lhRk1pckNB0gFuQVVfeXFMTWhzNWhXNDRqdnVCNGhvRG5WNW5VRTk0ZUJUT3ltZ2V4TzJtcVZJMVRERURMNUhsTkc1SU11VDZKblR4aU9EOENrX1VpQkJDNzZQbXR2SG5xMHdiTllINUFHUHNYeHE2eXgtT1ViT2c?oc=5",
+   "source": "NK경제",
+   "country": "JP",
+   "published": "2026-12-17T06:22:15.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한의 김정은 총서기는 절대미각을 가지고 있다는 것인가?"
+  },
+  {
+   "id": "社説韓米首脳会談揺るぎない同盟を再確認する機会にすべき",
+   "title": "【社説】韓米首脳会談、揺るぎない同盟を再確認する機会にすべき",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnSEoxcU9KWGlWVTRjUy1qTWs5WkRBRWZPYlM3elZpQ01Lc0s5TkR5TEp6cVl3WlJncGN0X3FVN082UjgtU2VwZ1BkMkRPNkVoZ3BaTVRmNA?oc=5",
+   "source": "中央日報",
+   "country": "JP",
+   "published": "2026-12-17T06:20:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "【사설】한미 정상회담, 흔들리지 않는 동맹을 재확인할 기회로 해야 한다"
+  },
+  {
+   "id": "朝鲜大学医学院考试期间再次发现网络违规校方将采取严厉措施",
+   "title": "朝鲜大学医学院考试期间再次发现网络违规，校方将采取严厉措施",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9fUUptOFYtTDF6MFV3Vk9fMmZOM0l5WDZ0ZmJKeHozSDNuRHZZNjZic0ZYZ2dwM2dVOUVjRUd4OVlFU2pGRlB6cXNHLXpRbkxOQTJXUUdsQzF2SEZNaTgtQTNB?oc=5",
+   "source": "재경일보",
+   "country": "CN",
+   "published": "2026-12-17T06:15:11.000Z",
+   "fields": [
+    "education"
+   ],
+   "summary": "조선대학교 의과대학 심사 과정에서 네트워크 위반 사항이 또 발견돼, 학교 측에서 엄중히 조치할 예정이다."
+  },
+  {
+   "id": "北朝鮮が西海黄海に向けて複数の近距離ミサイルを発射韓国政府",
+   "title": "北朝鮮が西海（黄海）に向けて複数の近距離ミサイルを発射：韓国政府",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQem9VVkw3c0g3YV9UeXhiaS1fUjhXUzZxT18yWUhWb09rTE9STmVWZ0FiVmJzbk5mREtqSjBKQWtFY1pYX1hWb1Y2cDNaU2VDS092M284Mlphc2xQQ0o5UzJiUnEwdzhraWQzU1pCTkFmcE95bmRHQkFYVS1WZi0wY2JsZm4wV1kxUGZsX1d5TkhqTGNJQkZCQjM1dW5qVzRTQ19oUExNcjFQTjZXQUhpbDlyR0JsTkNuR0ZNdlhENTdRcFoxcS1VdVdXVjZiQWFRQksxdWRvWU9sVkhNaGF3WUxnR1J0VjlxSXh0clo4NllXQUg4Y3NIV0draVl4YkxCaDhFUk1pZUVxX0x3VmdYMHVYa2NsaUJXazJJWHE2WnQ3ajFKbzVNQm5xaVd2eWQ5NDdvSVlyNzFaVEstWDdwRkE5UEt3NmpWQ19uUmZpc2ppZlU?oc=5",
+   "source": "NK News",
+   "country": "JP",
+   "published": "2026-12-17T06:11:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 서해(황해)를 향해 복수의 근거리 미사일을 발사: 한국 정부"
+  },
+  {
+   "id": "联合国军司令部应对非军事区紧张局势之策解析朝鲜",
+   "title": "联合国军司令部应对非军事区紧张局势之策：《解析朝鲜》",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPWVdMMEt2QXMxLU93RkJhZzZsRFVQT1FBQ1NKcjd3dlNTdUhFS0VGLXMzRTdYZW16cjBvR2xadE5PakQ5WkhKQ2t6QS0wUzBOZ3JyeFRyOHRpZXUyV0FHd0d6Vlp1YnQyX0o0T1hhWlMtYjJjNGN3cEFKYi1KRldyM1FQeUNUYThRZzBjTUFNWDIwTVBKRUlnZGN0OEluV2x5THVTWGNqZ1R6WDBLemdsR0lTVlRiUVRhSkVJRWNhRUJXdFI3MEJ6SFE5VlJKaFllQkF6UjdjZHBkaWFKMENRWWVSNjgxWTVWcThreVJnMzBwcHBGenZ2TmJ1a1BFam1LQ2ZRaVlCUHphNEhmZ3dfcUE0UThnLXpqTEdTam9RaUJURVN4VmJfMlpnbTd2MmhpWkZaYU5LNVliX28xejRBeU00TzdsMFhHd3Zqb3JhZGJNaFNLTWxManNB?oc=5",
+   "source": "NK News",
+   "country": "CN",
+   "published": "2026-12-17T06:11:13.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "유엔군사령부의 비무장지대 긴장대응 전략: \"북한 분석\""
+  },
+  {
+   "id": "誘導ミサイル工場で金正恩キムジョンウン総書記が2027年の生産拡大を指示",
+   "title": "誘導ミサイル工場で金正恩（キム・ジョンウン）総書記が2027年の生産拡大を指示",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQYzRrTm5GVk41UEN1dDVnQkhhSTVKRzNfLVA2RVBDQ2pqX1M2R2Z6UGE5MmtFU0dCenJaUUQ3cXQwQ29EajJSZTB1VWhfanFxakctdmhKTjNNNzdvSmhaSXVGR0RLdFRiV2hoSDB1dWtYWWdSVUtuVWpMMnJWY2luTDR2c0xTVHd1RlJXZE90RS1fS21aZ3poTXFLRW10Z3QxZHlrdzR4eE9pTHoxNWU3X3ZuU01yUXhYbUR3RHIyVkNkOWhSMExOWExvY2FOR250aElKbzl6anctZ2VGNThFQnRpNzR2UmJmekZrZHhIVUJTUlh1Wkl1YjJWQW5NZ3BYSnB6cmFGY1lNSlBFS05KSkNfeGJZdnpkc1drWTdkUjRRUGI2b2JDVW1xdmpMV2d1VWVLbUgyTjEyYmpCeW9kbnZwcWFPNW5nQ1hjaWNEY2xZbkE?oc=5",
+   "source": "NK News",
+   "country": "JP",
+   "published": "2026-12-17T06:11:13.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "유도미사일 공장에서 김정은 총서기가 2027년 생산 확대 지시"
+  },
+  {
+   "id": "脅威のなか米韓同盟は転換点にある国防相が指摘",
+   "title": "脅威のなか米韓同盟は「転換点」にある、国防相が指摘",
+   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPRl81WGZSWW9zTUtidEMzdkxPOGduSktNcldUSmRCM3pLMUxESERrRkNoenhSdjVLTW55dElHNVgxMnhiX2d6Vk1nQ2ZyS045MGNuTW54aFNVbm5oNUlQTlJmUXpuT281SlpuTFdMNjItS0FFd3pqb3B6RGdFRi1BWDFWdHlWa0huQnpkTFdxN1VXcGcxYXVuN19sQnhCa3NlMk1KTHczeGFFSmlueDN6MmtpLXhNSEU5aHlkSHI2MHh1YlBydVhCUXd5OGZXbXBRWWVEU1pCSkUyMWRhS0thTTJQTVZsTkdHNjJsZjJkc1pJdkM3NFhXYjFaQ1hOdXZBQllzVDl5UUtUYTNhWC1TTEEyYmpoOXV5V1A0eDNDZ3VtQjROMzdyNVhqR2hhdWphUWVQdTYxd3RYYzRURGNvYmQ2RmJ5Z1hXM0dXSU9OT2dHWjA?oc=5",
+   "source": "NK News",
+   "country": "JP",
+   "published": "2026-12-17T06:11:06.000Z",
+   "fields": [],
+   "summary": "위협 속 미한동맹은 '전환점'에 있는 국방상이 지적"
+  },
+  {
+   "id": "韩国称朝鲜向西海发射多枚近程导弹",
+   "title": "韩国称朝鲜向西海发射多枚近程导弹",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNX1FhSVFMZ0Vxb3NmX1dkaEo4c3ZIVGJabVdoYmFxLXpxRXg0WnQwbnpEZlZXRVZDaUtBNm9oZ0N4Mi05VjJkMlBqZ25xclE4eUl2MXZpaFQxRFNkMG80MXYxTURvRHpydHYwTGs3YWZnTkd1YmY5d0NHSVQtWEkyRUVPT2N0ZGRTbWVkTkJNLVZHWm1OeU4wOGY0bVZZaHp3VUpLZHI4OUxJQnVpbnJJZXU1YktIOVRMb0pjNzd3VHU1RFZ4M0VBeE9nNG84Y3RUS1ZBME1EaVdRYnRoX2xXTFV5MUlWcEIzZUduenVmQU45ZVE0T2thOVJTczZLVS1LTHYybGNWQkhNZndoVW8xUWhB?oc=5",
+   "source": "NK News",
+   "country": "CN",
+   "published": "2026-12-17T06:11:05.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국 정부는 북한이 서해상으로 단거리 미사일 여러 발을 발사했다고 밝혔습니다."
+  },
+  {
+   "id": "金正恩视察制导导弹工厂下令2027年扩大生产",
+   "title": "金正恩视察制导导弹工厂 下令2027年扩大生产",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQTzRXZmRTTDRoaXJVdFFEOUdweFFzY0tyRkpSXzVmRFZNUFoyRkx1MlFyQWxhSGJaUWw5b2xMR3RfM2RvSlRkRHZFV0E0TE1td3FKUXp0WDRLeWZGaWp3elB0ekk1cTFjM2hPNm1pNWVqWl9YbHZndkJfNU5nQjN3MlNyMjRZanMwSC1xUWhCeS1VVmY0TmFVTzdTOFpRcmJrR1ByZGh1aTMxVXZQTVlpSjJZNlVNcHdUR0xXcUI5b0JuRk5tUFZLVF9YSGxmVllYUVgxUURJcVpUY3k3MGxGSDRYbXhSQlVlZm9rVEVEaTBGNVpwbWRobkYzdFFtQVNWYURqYUtBV2dfdUVwaDdZUkFtZnpqaUVRZDJMQXpicWEtV0ZrVEpVVUJyU294R0ZX?oc=5",
+   "source": "NK News",
+   "country": "CN",
+   "published": "2026-12-17T06:11:04.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 유도탄 공장 시찰하고 2027년 생산 확대 지시"
+  },
+  {
+   "id": "朝鲜大学校医学院考试再现舞弊从泄露试题到上网搜索",
+   "title": "朝鲜大学校医学院考试再现舞弊……从泄露试题到上网搜索",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtbjBsZzUxdmdvM3FKb25Dc3pGQUtPVllySXMzTkQ0UWhObHk1al83cFFKOHJzYzc1aVlFcWFEQXRnY1RVcDNPcmtMblluMDBpSGc?oc=5",
+   "source": "매일경제",
+   "country": "CN",
+   "published": "2026-12-17T06:09:58.000Z",
+   "fields": [
+    "education"
+   ],
+   "summary": "북 대학 의과대학 시험 사기 또…시험문제 유출부터 온라인 검색까지"
+  },
+  {
+   "id": "国連軍司令部はいかに非武装地帯dmzの緊張を管理しているかノースコリアアンパックト",
+   "title": "国連軍司令部はいかに非武装地帯（DMZ）の緊張を管理しているか：ノースコリア・アンパックト",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPZ0VySmJQT3hSaGNZSlRCbC05T21jc2dwVTA2Qy03aXFKVzFLQ0NONHVJR3pxN0hVczZUVTI4UWlJY2VoaG9FcmpSVEZfMVpHMW54bHFyT1YxNHpxSjlZOHdNY0psaDN6dzA0TkV4T3F6dS1hWUMxVlZzeV9TOGVTQk9MN2w2N1dWSDJGVGhiSV80b2JTeUF0cXAzMFd0VXd1cGRsVTR0bFp4UE5lY3hCU1RwZjc0Q1otSXJWYjNjRjc0d1drdlZkTWhSeWRBcEVKZWRYTUtDNVhCYW9DdkxIR2FRVGo4NkpfTmI2TWZyOWl0SDAtZU9SSnUxTEFVZG1HUDV3OHVJNTRsbDJDY2VsMjRzNE1hUFVzR1VfRWp3cXI1b0RsRjJHTkRKWGJNVEI3SkU1Q0d5akRWMmZjUDFBdkRlWVU4V0l4ZmJv?oc=5",
+   "source": "NK News",
+   "country": "JP",
+   "published": "2026-12-17T06:09:38.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "유엔군 사령부는 어떻게 비무장지대(DMZ)의 긴장을 관리하는가: 노스코리아 언팩트"
+  },
+  {
+   "id": "northkoreaskimtoursmunitionsplantcallsformoreweaponsafternuclearresetpledge",
+   "title": "North Korea’s Kim tours munitions plant, calls for more weapons after nuclear ‘reset’ pledge",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjZtdFE3UlkzVm9SMk9BTDNPTTVrYmFCbnFmQTZVeFQ4VWZ2WHN6U1VwaEJGR1ZCMXRYQlNXd2tCT2txb1BWRDFZZU5vVVNKRG93WVJQLXB0aGRvWDYyWHFxcmpfTE1sMWZIOGptRkhJQUtfVlhmWUpvbkJiMS0xbDFZQUxsaDJtcWlnbmkyUXpibEpuVU5RSERDM3JsSFJsd1VmVUlQVlZaTU14U3RGcGJzNHZaUF94YlN2Ny1KT2o3bkEzVE9hM2h6c2lseUhxc1gwM0l6dDZaY1XSAeABQVVfeXFMT0kxVWxTOU5MRngtcUhicGtER3NIZFFfbXk4QzJSdkd4NFRGZ1QxbTlXTUhVS3JxcElqUmpjdjRXWC1Wc3ZCNURveTl0M01GWjFReGNTMmtqVHFZMUd4LUhZeEJSYzNFWm1neVVTcXcyZU1FZFNMRGdzTTV3VTZOZVdYQU5kSjg0SkszSnF0VnJCYkt6NVNoemhmZVEweWtiUVd1ZWZpUlVzWVNfRGhWV2J5Q1JyZzhHTlJ2TG9SV1ZBMkd5Nm9tbUlHY3d0YVNwNklvNktfSEw3emp3ZG80djc?oc=5",
+   "source": "Malay Mail",
+   "country": "US",
+   "published": "2026-12-17T06:02:01.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한 김 위원장, 군수공장 시찰, 핵 '재설정' 약속 이후 추가 무기 요구"
+  },
+  {
+   "id": "kimjongunordersnorthkoreatostepupweaponsproduction",
+   "title": "Kim Jong Un orders North Korea to step up weapons production",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMGNiaVNObnRPMTZMbllhd3E5LUZKSGNZNUpsLTRqcW8zSUE0X3hybVNGR2dVVndHMjN5MDhWSlBxUnVidERtdUMtZm9ZNW80OHl0VUJmdjd0OGRLel9TZWZhc0VvdkNSZEgwRHlTa2hHLTZfaEdOS2RuSHBKV0oxLW9mV0t0Zw?oc=5",
+   "source": "Antigua News",
+   "country": "US",
+   "published": "2026-12-17T05:58:46.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 북한에 무기생산 확대 지시"
+  },
+  {
+   "id": "кимченынтребуетмодернизациивоенногопроизводства",
+   "title": "Ким Чен Ын требует модернизации военного производства",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmNHakRIRXR5NlduWnB4cDJFeklmYzZjc29tU3dtYkI2TC1HOE9wWjBrYy05Sl9ab29xMjhVdlNtb3NSbmNtTU5iVktJNmxaNjJpcERxSkgyWnk5Nnc3WjhnX05nMEdaZ2xlZWJzNXJCYm0tb0t0NzM3XzZ0RWszN3NyVUM?oc=5",
+   "source": "Caliber.Az",
+   "country": "RU",
+   "published": "2026-12-17T05:53:49.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 군수생산 현대화 요구"
+  },
+  {
+   "id": "朝鲜驻华使馆降半旗",
+   "title": "朝鲜驻华使馆降半旗",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FUGJrUGJHZWFwTzRMclhWM0VDcThnNmYtcGNmVFN4ZHd5WjVwenRRRzFYLVdDZHBBcHhweDd6RUN2dnZDMzdTR1gzVE5fNjFSeC1fenZRenNHbDNJUTFDRjl4R1gyaS1mYkh4Mmp5T2FFRnpTR1E?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-17T05:50:52.000Z",
+   "fields": [],
+   "summary": "중국 주재 북한대사관 국기가 반쯤 게양됐다."
+  },
+  {
+   "id": "northkoreamarksfifteenthanniversaryofdeathofformerleaderkimjongil",
+   "title": "North Korea marks fifteenth anniversary of death of former leader Kim Jong Il",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdlBPWGhWNWZNZUFtekFncVJQeXVqeW9ic1I5d1Ewb2dIZ0VwMkNURzJNNWNXMVRkNjdEaTNzbVdqWnNRRVBtSFZHOUJhWkZGSjMtS29ydm5LWGhDalE0bjBST1RMWm9ZYko5TEZ6eDRCZFRfbHVYLWxhZ1ljRHVBNGU0d2pjdFRFa1dETjJlX0NTQQ?oc=5",
+   "source": "Yahoo",
+   "country": "US",
+   "published": "2026-12-17T05:47:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한이 김정일 전 국방위원장 사망 15주년을 맞았다."
+  },
+  {
+   "id": "金正恩要求提升朝鲜武器生产能力",
+   "title": "金正恩要求提升朝鲜武器生产能力",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vVzN5cWdhOWVWdkMzNi1iVndQYVMzRnNQOWNCdzU2Q0NPUUtKenNSeGZqOXdDMC04V0I5T3BWS0lva3RYRmJNV2c3Y0thS1JURnZuQ0p1NWYwYzFYQmYyN1RuMUcwMzkxOEN2d0pSdDBERGx3S19tdVU3YUNZMk0?oc=5",
+   "source": "8world",
+   "country": "CN",
+   "published": "2026-12-17T05:45:53.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 북한 무기생산 능력 강화 촉구"
+  },
+  {
+   "id": "northkoreaopensfactoriesandcommunityfacilitiesin5regions",
+   "title": "North Korea opens factories and community facilities in 5 regions",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkMzWDBLRUU2WEFqYUdwSWM3ZzNLa3ItbjFSY3ZyRGE0TGlCVFFKNlNCeVV5eG9kTGg0b3AxbFEtWk50SEZsbTRXdnh1MS1LLTVOTGdob0swTW85aHprdEdZNmR3M1hRNERidUtvVjF1eGU3eFg0R1FZelluRGRiS1VYbDhNZkxT0gGcAUFVX3lxTE8zZlR3RjhhOE92ZFZRX24yMHYwRlhZajRRQ1NyeDl1LVFFWXIxc25uVXVCQ0F4LWgwZm9uUmlYM2lsYU5YTVgtOUNRWEZsWTFreGFkX2VLUnRPczdQU0ZTbjJKcFBJNk1QRXFDRDBNejRBTThlcXlTcFhXTFhFdFpPWnNySXdndG9ySlZQT1NzOXRjQ1Juc2NrN3RuSQ?oc=5",
+   "source": "Chosunbiz",
+   "country": "US",
+   "published": "2026-12-17T05:37:00.000Z",
+   "fields": [],
+   "summary": "북한, 5개 지역에 공장과 공동체시설 가동"
+  },
+  {
+   "id": "кимченынутвердилпланпроизводствавооруженийна2027год",
+   "title": "Ким Чен Ын утвердил план производства вооружений на 2027 год",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRFlPOWc2enVKX016clBRd0J4b0cwUTB2R3lUTHdyZ3lYN0laWDBaUmhtRy1WTFpXcDZXT2dWZTR6TXRrdUN4UHIyMEdYRDBQTnRfMGxsbkVYaUlBOVFDS0tWeHBNb0FOQ2NKT2gyZXdsYThaWWttV2p1VGdKazRsMWpkSDM3VUtyX05zUmZaYndJeWI1QzR6Xw?oc=5",
+   "source": "Бакинский рабочий",
+   "country": "RU",
+   "published": "2026-12-17T05:33:38.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 2027년 무기생산계획 승인"
+  },
+  {
+   "id": "2027couldbetrumpslastchancetoreengagekimjongunreport",
+   "title": "2027 could be Trump's last chance to reengage Kim Jong-un: report",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TYzRlUk1oUktfLWVPc20tS0VNc2xsY3VSVm9GSTI1MkhHdm94MHZDTzhadHFfOWYyZy1DVTJTWmpmbnBCRE90Vm9lZTc1MDNnazlJUTMzUQ?oc=5",
+   "source": "The Korea Herald",
+   "country": "US",
+   "published": "2026-12-17T05:31:27.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "2027년은 트럼프가 김정은과 다시 만날 수 있는 마지막 기회일 수 있다"
+  },
+  {
+   "id": "北朝鮮内部石炭価格が4倍超に高騰高くて買えない寒さに怯える地方住民流通へ企業参入が原因か",
+   "title": "＜北朝鮮内部＞石炭価格が4倍超に高騰！ 「高くて買えない」 寒さに怯える地方住民 流通へ企業参入が原因か",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MR1VLZkg1YTN6OGJiVEcxRjdNR200NDNWdDA3SFhuNlJ1a0NIa3gxN05jYThMXzdHMy14SEdHMXRuWjVZOXJsTVluRkxJOGVac2xxWjZpMmV4bE5GS1dJWE1fUXVpS2dqZW42ZDRBb1V2OXdIUmlQWld0R2FSN2c?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-17T05:30:52.000Z",
+   "fields": [],
+   "summary": "<북한 내부> 석탄 가격이 4배 이상으로 상승! 「높아서 살 수 없다」"
+  },
+  {
+   "id": "onthisdaychinaseeksstabilityinnorthkoreaafterkimjongilsdeathin2011scmparchive",
+   "title": "On This Day | China seeks stability in North Korea after Kim Jong-il’s death in 2011 – SCMP archive",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVnBBazJHS2JKd1ZMUnZPbGVqRUdTZkUtcUl6OTNSTm5KZFZ5WElNLW1pOEUtcndHU1dyMzRjRUEwS0tMWnY3dFBleUUtcV9RajVGeVo3b1JWdGJLUDBDdVRoQW1rNVhBR29sTl9IVkYwV0ZXRUIxSkpTZlFJdFhBVTFKaTFva0w3Y0lkS1pXS2swRDJpcGxmdXF2VHZ6SlV1eHlUMV84QW5kb1ZXSXBZWExqUUllRjU0Znh1eUUwOXBaLUhrTnJtYzJfZExmcGPSAc8BQVVfeXFMTXNxV2dtWGZobE1TdVZLazRaYjBVUVNtY2ZZblpfbHFzZFp3MVJOeWlqWlhKc1c2cS1vdjVQWUthSWJrUE5JTmhTR3NCUUtyZ1g4OFN5MUh2d2owRU9NejFQXzJHbHFUQXc0Sy1OdFQtSHJMWkx5Z0dlRG13ckptRnhVWkpPLTBkTktnUjJMN3h1cnB0WUtmRUhERUhXSFZXQmZnVko3YVNOQzBVOFVhMTVkODZiNDkyOTJXa3djM0Q3WktreFNGcjVEajVVV3BJ?oc=5",
+   "source": "South China Morning Post",
+   "country": "US",
+   "published": "2026-12-17T05:30:07.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이날 | 중국, 2011년 김정일 사망 이후 북한 안정 추구 – SCMP 아카이브"
+  },
+  {
+   "id": "northkoreaspotlightskimjongilsachievementson15thdeathanniversarytoutsprovincialg",
+   "title": "North Korea Spotlights Kim Jong Il's Achievements on 15th Death Anniversary, Touts Provincial Gains",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93REp2SGJVQlZiekppS0UzZUxqanZlWl84WUtoODdaMmZwV3pqQVYwRFJCbnF0cnFtemZEVEl6Z2d6cFg5NHYyTVFvN0xYaUxWRkxod0lGTDQ?oc=5",
+   "source": "뉴스1",
+   "country": "US",
+   "published": "2026-12-17T05:28:11.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한, 서거 15주년 기념 김정일의 업적을 조명하고 지역적 성과를 자랑"
+  },
+  {
+   "id": "евросоветсновапризвалбеларусьпрекратитьподдержкуроссийскойагрессии",
+   "title": "Евросовет снова призвал Беларусь прекратить поддержку российской агрессии",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeU1WSHE2OWdlNURqeVBfV0RLTjJCMTYzY2RaTWxQN254S1g5M05oUDg1UVV3UnZURjhhbU1NT0NsamV5bE1zMTRQTm0tbm5QT3A3VFAwRUd0bmVKMml0M0FhdGlEU2ZVUy1Id25CbHh6MGpXVVRKQm5PS2h6TUM2bzVtR2d2YzBWNE1ta19LTmFCOVJzRzdQc9IBngFBVV95cUxOV2YyM1A2UjNtUmF5ZjhGNDlnTXo0QTBZX19XQUZfcm1JT0Z0MDRUQmM4dEEtVzlFaXJaV2JVZTlpUFF1RXpkZGJxYW1tYWw3M0E3YkozQ1dsNjF1cjZaQ3I0eUdjRklReGxBcURJR1NZZUFEeF9qRnVnWktQdVNxVnUtb3FHUkREOWZ4QmRwZVVHb2lXdkstcDZyalNGZw?oc=5",
+   "source": "REFORM.news",
+   "country": "RU",
+   "published": "2026-12-17T05:18:10.000Z",
+   "fields": [],
+   "summary": "유럽 ​​​​이사회는 벨로루시에 러시아 침략 지원을 중단하라고 다시 촉구했습니다."
+  },
+  {
+   "id": "leetrumptodiscussnuclearsubsnorthkorea",
+   "title": "Lee, Trump to discuss nuclear subs, North Korea",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjh5T1AzcEZvVFF2YkllRVVQMlhUNXE0R3ZFSzRJZTZodUt3WWlKcTg1Vjc4dVZrbW82dTZjNk9LeVItVS1KUnc0QjBDcDNhR28tdTFsRkY3TE5tZFczM1JOM3IzQlRrcU9YWW9zQXJsZ1V0OHdZYlRWM2JFbE1qRDRxYkJGcE9NTV9Qc1lsOExXV1dt?oc=5",
+   "source": "Breakingthenews.net",
+   "country": "US",
+   "published": "2026-12-17T05:16:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "이·트럼프, 북한 핵잠수함 논의"
+  },
+  {
+   "id": "missilesflyingweaponsrollingoutkimjongunsbigmilitarypush",
+   "title": "Missiles flying, weapons rolling out: Kim Jong Un's big military push",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNFQtaDZDaTdrZXRBMm52TUY1UzZqWmxEdGdGODROSkVja1pWZ0FQMzBTSkpLSElxR0dSbzlNWVE1dHdoWDZLWWstWndiS1pJdER0N1BpTUxxWlRUdXFSemQwc0l6cXh6MnNsekJNblZUWnhCcFk1N0NKdWhVa0lBT1FlQkMzd3QxZnF3aVFadkV6OU0xSEh6ajNRTnkwa2FQd0ZYZ1RYOWJhVDNXZG5VZFNhS3lVUTBWekRIb1ZicXpUbFJvNmxiaG42cUxpZWNOWDkwTXZqVlNFQl9EcXZxdl9B0gHnAUFVX3lxTFBacV96Sl9PQ0JBSmVVLWVRSlpvTXlXUjRBaEc3Z3VxN2Zfc2dFcndLVlhJbHdoY0VTVWdUWDdILV94MVFla2tnZk92dmNuSGlWVGhya0VVcU93UWR5dVM1ZmJCX1p4dEN6SEtXcTU2YzR6by1YNURhemJhcFNjZmlGMlVqQl9KVUpwNHpVcFhjY0NNcVA4bkNwSUI0U1F3YnVQMUw2eUwtbWtLdDd5ZGUtMjZpWGtNSGw4Qm1fWkhlcDlCdVlKSnJ2eFIwYmpZWlFtdk8zaVY4bFp4cS1aU3dRZ2ROTXlNOA?oc=5",
+   "source": "The Times of India",
+   "country": "GB",
+   "published": "2026-12-17T05:16:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "미사일이 날아가고 무기가 발사된다: 김정은의 대대적인 군사적 압박"
+  },
+  {
+   "id": "ａｉ安全対策に前向き中国主席首脳会談で議論トランプ氏",
+   "title": "ＡＩ安全対策に「前向き」 中国主席、首脳会談で議論―トランプ氏",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FYnA0Wm1sYTgxRDNzUWhzX2lsM1hnUUtQTDBHWXktUUFjLUdWMFJRczlwTTJCWk1lb2E1a0ZQZEg5SGlfdWZJTWhXMUFkdmhFclVLajdzY1kzVVpOWWZJdG81dw?oc=5",
+   "source": "時事ドットコム",
+   "country": "JP",
+   "published": "2026-12-17T05:02:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "AI안전대책에 “긍정” 중국 주석, 정상회담에서 논의-트럼프 씨"
+  },
+  {
+   "id": "northkoreahaltsallactivitiesfor15thanniversaryofkimjongilsdeathobserves3minutesi",
+   "title": "North Korea Halts All Activities for 15th Anniversary of Kim Jong-il's Death, Observes 3-Minute Silent Tribute at Noon",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RN2VtV05RYndRVnlPeTFhcTlVaXk2WkQ3NUNKWnU1aWpkdkV3ZVdsc01Gc3VaN2lnQ1B4eF9uUXZSZUIzSzA3VFZtRm9IdUMxcWFjYmIxRUtUeTJRNmt4NWtnbWRtZVlDVmNNeFBR?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "GB",
+   "published": "2026-12-17T04:54:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한, 김정일 사망 15주기 모든 활동 중단, 정오 3분간 묵념"
+  },
+  {
+   "id": "втораянеделяподрядкндрзапустиласериюбаллистическихракетвсторонуморя",
+   "title": "Вторая неделя подряд: КНДР запустила серию баллистических ракет в сторону моря",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlvLUVQREF3U1pOS1o2VGtzOXhRaE1yZWxTbm0zYmgwQXB1Wi1tLWtFcEMwRW5pLUZSLVh0NVFZUWRCZGpoUWRxTHQ4VE5vQmZMS3BuNVVOUGV3MzlPYUprbWtyekFYUkdiUW9nWUw5aUoyOGdrUXRFbF9mYWVDRHc0QUIxOHBNYUFmSmRjQ3h2RHZxMVdHTG0zeW02TnczOF92d0NTWmlDampvanphbjl1S0FIWVdv?oc=5",
+   "source": "Shyndyk.kz",
+   "country": "RU",
+   "published": "2026-12-17T04:53:20.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "2주 연속 북한, 동해상으로 탄도미사일 연속 발사"
+  },
+  {
+   "id": "日本刚部署导弹朝鲜第二天亮底牌所有部署点都是打击目标",
+   "title": "日本刚部署导弹，朝鲜第二天亮底牌，所有部署点都是打击目标",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdG4tT255LXhnOEU2TWZoOGl0al85NGQ1TUFNd2t3TEpjSFgxaF9NX2tLMVhsREc0NnMtME1jSGtjcUQtS0hwUDFfQnZBTzBQR1IybHczRzVGRG5FaFlILTRHaExFRXM5Rm9ocEx4NzgydzZhLVpaMWtBTnZ1VTM5Ry1ydzYxT09pcTZHZg?oc=5",
+   "source": "Sohu",
+   "country": "CN",
+   "published": "2026-12-17T04:47:16.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "일본은 미사일을 배치했고, 다음날 북한은 트럼프 카드를 선보였다. 모든 배포 지점은 대상입니다."
+  },
+  {
+   "id": "金総書記が軍需工場視察主要兵器の生産能力拡大を指示ｋｃｎａ",
+   "title": "金総書記が軍需工場視察、主要兵器の生産能力拡大を指示＝ＫＣＮＡ",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3BPeVdZMlY5VzZzWmhueHJqQXUxMTVLdzctTXNlN2FDTnhaaFlvbVlLbnJjX2hvWTQ3dzdwendfNU0tM0pHbFFFU0M5RnAzSXhaT0dsc2tLU2xndjJ6dURla3gzUlhwb3VDSUE5NGZZVjRaVWVLYVkxUHJ6NlNXNG9UQ1pRU0p4a0FN?oc=5",
+   "source": "Reuters",
+   "country": "JP",
+   "published": "2026-12-17T04:30:48.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "김총서기가 군수공장 시찰, 주요무기 생산능력 확대를 지시=KCNA"
+  },
+  {
+   "id": "nkoreacompletemoreregionalfacilitiesaheadofkeypartymeeting",
+   "title": "N. Korea complete more regional facilities ahead of key party meeting",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxMHk3X29ZNGJLYm1zMEJtbDEtTktSdXNEYnFja2xWYS0wTmtOWHhNMFpEbUVEeVRNd2pmempSeWpBUW1hQzBJSmdMTUt6YTJuN3NUZ0pORQ?oc=5",
+   "source": "The Korea Herald",
+   "country": "GB",
+   "published": "2026-12-17T04:24:38.000Z",
+   "fields": [],
+   "summary": "북, 주요 당대회 앞두고 지역시설 추가 완공"
+  },
+  {
+   "id": "北朝鮮は金正恩委員長の最新の活動状況を示す画像を公開した",
+   "title": "北朝鮮は金正恩委員長の最新の活動状況を示す画像を公開した。",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXdNWkxvVWNnOHF6ZHl4UnllTld4Sm5JaWdhc3ZTY0dmU084YmhQREl3TmNxZFVFUEJRLTRHWHlTOEI4a3Rlbkd5Q2NLbkZCZWJxOExsbVRIYVRyaHdGX1pyNjNJTzAzUkUtc19odEtBNUZmeGdsd1NOMGZBUy15ZFJNTGFnQVJhX3pvQl9IdkhTRTRGaDgzd1A0LWZHdmJkR0ViVWZnSXU1dw?oc=5",
+   "source": "Vietnam.vn",
+   "country": "JP",
+   "published": "2026-12-17T04:05:32.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한은 김정은 위원장의 최신 활동 상황을 보여주는 이미지를 공개했다."
+  },
+  {
+   "id": "金正日氏死去15年平壌市民ら献花",
+   "title": "金正日氏死去15年 平壌市民ら献花",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NcWtlaUVuUXhZSU41RHhOSXl0TzhKQVE0U0doYzNtcVVNVXFvd25tMjdQdGc1MFRZbGtpdFR5ajNvNTk4Yk9PT2xyNA?oc=5",
+   "source": "47NEWS",
+   "country": "JP",
+   "published": "2026-12-17T03:59:29.000Z",
+   "fields": [],
+   "summary": "김정일씨 사망 15년 평양시민들의 헌화"
+  },
+  {
+   "id": "northkoreasayswillbolsternuclearpostureduetothreats",
+   "title": "North Korea says will bolster nuclear posture due to threats",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fUTZ4NmVHbEFvOG1wWlpGSmhHU1NhdHBnMGJHekRGclgyaE5CZGhfUFl6RkRkdEZRSDRmdGgta1VBajYwTUNlbVdUTQ?oc=5",
+   "source": "AFP.com",
+   "country": "GB",
+   "published": "2026-12-17T03:52:45.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 위협으로 인해 핵 태세를 강화할 것이라고 밝혔습니다."
+  },
+  {
+   "id": "northkoreaskimpushestoexpandweaponsproductionduringfactoryvisitkcnasays",
+   "title": "North Korea's Kim pushes to expand weapons production during factory visit, KCNA says",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakJaOFhvb0tCWWlMNUwtbXFKLW1jSTBxY0xoNTFMZGV0ZXJmWnh4QnhEb0ZzSFNXZXdBbi1lNEozUE95cU9WSXcxWC11NG1wc1pyNjhkOHdVXzFqSzl1YUVwSmdZb1NZcFY3OWtWUTlCZGMtMy1mZWZoMU5YdHQ0Q0hYWG83QktpRFFPV1BUeTFMVzJqYnk4UHVBYjR3R0hwazlFd0t6RlNHS1ZxTHhYWEd6dFNmNEFybEVKUHE2RQ?oc=5",
+   "source": "Reuters",
+   "country": "GB",
+   "published": "2026-12-17T03:46:28.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "조선중앙통신은 김 위원장이 공장 방문에서 무기 생산 확대를 추진했다고 보도했다."
+  },
+  {
+   "id": "новостикндруважаемыйтоварищкимченынруководилнаместеделамиведущегопредприятиявпк",
+   "title": "Новости КНДР: Уважаемый товарищ Ким Чен Ын руководил на месте делами ведущего предприятия ВПК",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE93Q1pPa01HWFlfSTNVRHFYV3ZVVHpteVhlc1BFc0pROHVRNjNMWjUzOXprOEVlMGxyMWlRREl6ejFSQQ?oc=5",
+   "source": "ДВ-РОСС",
+   "country": "RU",
+   "published": "2026-12-17T03:37:29.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "조선민주주의인민공화국 뉴스: 경애하는 김정은 동지께서 군공업복합체 기업의 지방사무를 령도하시였다"
+  },
+  {
+   "id": "拉致問題の進展へ世論の力で政治を動かすことができる十日町高定時制で蓮池さん講演",
+   "title": "拉致問題の進展へ「世論の力で政治を動かすことができる」 十日町高定時制で蓮池さん講演",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53eE84aUZxcHR2d3NJVDJMVi1KUVNWQm5NbkM3OHZMMkpCX1Z1ZzZtSXFMRlk5ZnY4MldPVjVnNE5BSWxWalpzVGxiRFU0ekg5cmYzbmtNT0VXeEdhLWc?oc=5",
+   "source": "新潟日報",
+   "country": "JP",
+   "published": "2026-12-17T02:55:00.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "납치 문제의 진전에 「여론의 힘으로 정치를 움직일 수 있다」 토카마치 고정 시제로 렌지씨 강연"
+  },
+  {
+   "id": "金正恩氏体制15年独裁固める",
+   "title": "金正恩氏体制15年 独裁固める",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BNHpTZEd1aHU0UkcyWXotREZWaG9UcFZmZHVPQ1AyQWkzM09Rd2pGQ1h2TkpfQkFaQTUyNnlCbk5vZTBlVUlYMG12a0QwX2hH?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-17T02:46:55.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은씨 체제 15년 독재 굳힌다"
+  },
+  {
+   "id": "トランプ大統領習近平主席と北朝鮮について協議した中央日報日本語版",
+   "title": "トランプ大統領「習近平主席と北朝鮮について協議した」（中央日報日本語版）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaZHNmRmJxOEhydTVnc0pmUjlPNm9SQ3gtb3Jkdmw1MHFYTzFEUmo4MHpxOE1MemxnNUxLQkNqVXRWdmtReENEU3hzSE5weVlMQjFhOUJxV2VpVmotbmVncTluU25qazA3aXBxQUJ6TklqUkF5Q2ZpcFktNl9QcWM?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-17T02:41:21.000Z",
+   "fields": [],
+   "summary": "트럼프 대통령 “시진핑 주석과 북한에 대해 협의했다”(중앙일보 일본어판)"
+  },
+  {
+   "id": "トランプ大統領習近平主席と北朝鮮について協議した",
+   "title": "トランプ大統領「習近平主席と北朝鮮について協議した」",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNam5vRjhuM1ZqVHNlUFFOeGduSVlCUkFhbkZScXAyTmIyeG9zUi1VbE84Q01jTlNIbzVqQV9sMmJFejlCNTYwaG56QVAyUWQxMjUwbllzVE94UGpmNU9jZkZZemp2Z0FJOVlPLWhfeFdNNWR0alpHM2NTUjIxNnlRQXVEYXpQOFlKckhXUdIBjAFBVV95cUxNam5vRjhuM1ZqVHNlUFFOeGduSVlCUkFhbkZScXAyTmIyeG9zUi1VbE84Q01jTlNIbzVqQV9sMmJFejlCNTYwaG56QVAyUWQxMjUwbllzVE94UGpmNU9jZkZZemp2Z0FJOVlPLWhfeFdNNWR0alpHM2NTUjIxNnlRQXVEYXpQOFlKckhXUQ?oc=5",
+   "source": "ｄメニューニュース",
+   "country": "JP",
+   "published": "2026-12-17T02:41:00.000Z",
+   "fields": [],
+   "summary": "트럼프 대통령 “시진핑 주석과 북한에 대해 협의했다”"
+  },
+  {
+   "id": "кимченынпосетилвоенноепредприятиеипризвалнаращиватьпроизводство",
+   "title": "Ким Чен Ын посетил военное предприятие и призвал наращивать производство",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHM1bHBoUFdVaUs4ZHhnaGcyb1Viek5JbV91SkJQZkdZZUktUVBCbktUdDctTWhvQWU3bmZjT1hoOHhSRGpBTWtQSVByQlU5RWVYbVMtcF9QOEhWV09yeEYxMVd4N09ZTFhaeEM3dGZ3Q0N6QTBQZm43MGt4ZkVmYWVmSkhuWVRxbnhJT2o1UEcxV2Z1UHlJejRqOFk0ZzZDaDBIcXN0elhtUQ?oc=5",
+   "source": "Общественная служба новостей",
+   "country": "RU",
+   "published": "2026-12-17T02:40:42.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 군수업체 시찰해 증산 촉구"
+  },
+  {
+   "id": "中国释放朝鲜族牧师金明日特朗普直接向习近平提出问题",
+   "title": "中国释放朝鲜族牧师金明日…特朗普直接向习近平提出问题",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUjdRSFBCbE9TU2pydjBTYmkxZEFDa3NQNmxDT3F4SDlyMVE1QzhBYVFueWYxNGNzSUtqaVB0eFJwRTZzMXNXZXVjUUpZLW1qbVRqTXpDYnFDR1BjVl9VU2VkQURnbWtMZkJnMWhWNVA1QXE2ZlhHRWcyX1hxYm90bU5BLXQzVFFESk9fTWR5UzN3RUE1cnA5OFFQRXRURXRG?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-17T02:40:28.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "중국, 김명 목사 석방…트럼프, 시진핑에 직접 질의"
+  },
+  {
+   "id": "кимченынпризвалкмодернизациивоеннойпромышленностикндр",
+   "title": "Ким Чен Ын призвал к модернизации военной промышленности КНДР",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRZWVnQzRGZGZkazRzVExyZ0t6T0l3bWJQc2p1cEc2eXhtMjROaDVGN0tySkFwaHMwY2lzRjJYSGdSOVN3ZW1OMnRvRTBNUdIBS0FVX3lxTE5hTVNDVHVTNDBPTDg4UUlIVWphRjVlWFFmMFp3N1FvNm5SWXpabTY2ZGl3WUpvbTYwcWt0SDhaajItZDZBN1U2ZTdCUQ?oc=5",
+   "source": "Интерфакс",
+   "country": "RU",
+   "published": "2026-12-17T02:38:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 북한 군수산업 현대화 촉구"
+  },
+  {
+   "id": "新たな心理戦を開始する金与正氏の号令に北朝鮮国内が緊張高英起エキスパート",
+   "title": "「新たな心理戦を開始する」金与正氏の号令に北朝鮮国内が緊張（高英起） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWkJNdGZENHByeS14cmhWTmFmOW1SWFZBVktGV2RhU01GWjN0cmhicndyVDZoV0lPT2VRZ2xnSS1SYW5seGVuWjlSaE5iZmQ0LXNnWEhuSTdSLVRxZzNUd0ZmanVkRUVnbl9iWVRMTWVoNWZyWkNmYldJT3dWdEk1a09TZTA5YWQ2?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-17T02:35:22.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "'새로운 심리전 시작' 김여정씨의 호령에 북한 국내 긴장(고영기) - 전문가"
+  },
+  {
+   "id": "北朝鮮キムジョンウン総書記軍需工場を視察し生産拡大指示",
+   "title": "北朝鮮キム・ジョンウン総書記 軍需工場を視察し生産拡大指示",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUVBEQTNLUHQ5RUp4UlVmc0lZdmZfOUZaSU05a01xcnlFdnBsS1RtMkpBRk85YnJlX3FvYzgzbXp3amU2bk1tb0RjX0JFclV4QkdOa29CZ3FQR0lMb0ZZ?oc=5",
+   "source": "NHKニュース",
+   "country": "JP",
+   "published": "2026-12-17T02:30:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한 김정은 총서기 군수공장을 시찰하고 생산 확대 지시"
+  },
+  {
+   "id": "北朝鮮の地下核実験を20年研究してきた米学者北京空港でスパイ罪逮捕朝鮮日報日本語版",
+   "title": "北朝鮮の地下核実験を20年研究してきた米学者、北京空港でスパイ罪逮捕（朝鮮日報日本語版）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBORF85NXYzU2NZWDFVdDRUZW03YXR1OHR1SFVIdjhzM1RMbmk3RDlzYW5YZU0xZ21Kdkc1bnJTNm5XbVMyLUh6bXFGQ3p4VTl2OUZnMFdZUm9VakIxc0V1aEJ6cVlGZVI2VzJDblhyNHNOZzRrMktzcVg0UWNYM3M?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-17T02:25:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한의 지하핵실험을 20년 연구해온 미학자, 베이징공항에서 스파이 죄 체포(조선일보 일본어판)"
+  },
+  {
+   "id": "southkoreasaienabledborderdefensesoffermodelforindopacificpartners",
+   "title": "South Korea’s AI-Enabled Border Defenses Offer Model For Indo-Pacific Partners",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQXVCU3VWcjFfVFNDQUN5Tnh0blBXTVQ2YTJkV0ZFSGYtUFRzZFhlRmlXUC1sS0Q5LThxSVRsbzZMd0sxZFh2dmpEQnVYSHQ2SWZGV2d0cVBzQnZNaXZBc1R3OUttUW5ua0U5MTIzdEN2WnVZZ2pSNWxQVldILUw2NkF6ekZkTHRCTXlENk1hWlEwX0lkQm41YWNxanc5NUVtVW5GQjJqMjNPQjZpQV9vTlpsWEI3b2VM?oc=5",
+   "source": "Eurasia Review",
+   "country": "GB",
+   "published": "2026-12-17T01:56:52.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국의 AI 기반 국경 방어가 인도 태평양 파트너를 위한 모델 제공"
+  },
+  {
+   "id": "社论如果韩国不主张美中会推进朝鲜无核化吗",
+   "title": "[社论]如果韩国不主张，美中会推进“朝鲜无核化”吗？",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjRSNmhrTlExUTIwRG51dzJwd0plSHZtQVZtSElZN0NTekVJWm9iRVR1M2Y5NmtfMHFUaDdoUVU0WE5DR3BWeWlWMG45emtUa0tRakFreTdoVUIxVkphQVF5Rjc2ZlFId2dKUDVtY0R2alRnUzYwckZ1b19CX2UxR2t3QmVkemU0TGtMd3hR?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-17T01:50:10.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "[사설] 한국이 내세우지 않으면 미국과 중국이 '북한 비핵화'를 추진할 것인가."
+  },
+  {
    "id": "howtheuncommandmanagesdmztensionsnorthkoreaunpacked",
    "title": "How the UN Command manages DMZ tensions: North Korea Unpacked",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVU1HNHRfRm12d0t3LXVsODJBZXZHYkFBdFF0MXdscURXSG9aQ050UjRHYU5WRWFWMHNBMzZOUUJUM3UzSk9MbWhXQ25qRHM0bFZXdXh2X3B5ZzY3NFV4bHhxUEc0S0FLRnBIT2xLcjRuaG4yeTlzTHlSdl9yd000bU5ZclZ4bjJOSnEyNkF0TkNSU2t0MEhB?oc=5",
@@ -20,6 +639,18 @@
    "published": "2026-12-17T01:42:02.000Z",
    "fields": [],
    "summary": "김정일 사망 15주기, 북한 주민들, 과거를 되돌아보다 - DailyNK"
+  },
+  {
+   "id": "fadingsparkofnorthkoreausdialoguesouthkoreanusandchineseleadersfailtoholdindepth",
+   "title": "Fading Spark of North Korea-U.S. Dialogue... South Korean, U.S. and Chinese Leaders Fail to Hold In-Depth Talks on G20 Sidelines",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaWlQNWVOLUlmc2NhX0NXTVE4UTFKUXViVHBINTkwajlDYWNtUHFTUzBLMXpnY0s0dEpvMm40Wmx3TmQ3eW93M2hoXzhPSzI3S0NMcXdFUjI?oc=5",
+   "source": "파이낸셜뉴스",
+   "country": "GB",
+   "published": "2026-12-17T01:30:02.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "꺼져가는 북-미 불꽃 대화…한·미·중 정상, G20 관련 심층회담 실패"
   },
   {
    "id": "народнаяартисткароссиивысказаласьопланахнаписатьавтобиографию",
@@ -68,6 +699,19 @@
    "summary": "김정은씨, 권력세습 15년 체제반석, 정책으로 독자색"
   },
   {
+   "id": "미중정상회담북한논의아주짧았다y녹취록",
+   "title": "미·중 정상회담, 북한 논의 '아주 짧았다'? [Y녹취록]",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1QU1yajhLX1pLVHN6Y0Z4R2JBNG9yb1NoVDBxV3g0b0NwQ09NUW1XME41aXM2N0FkdWxINURpR2xtVFJ4amduckU2VTBuY1lzMXEzQTdhcG9IbXR5OVE?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-12-17T01:24:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "미·중 정상회담, 북한 논의 '아주 짧았다'? [Y녹취록]"
+  },
+  {
    "id": "рфисшаинформируютдругдругаопускахбаллистическихракеткомандующийрвсн",
    "title": "РФ и США информируют друг друга о пусках баллистических ракет — командующий РВСН",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQmtTV2h2TUY5QXZiNzFVWUw4dGJlOWFlRDRiTVJya2FuVC16UGVJR0RtWU94YTZlMVpEYmVsdVJLdWw5TTJNdmk2QVN1QUx5NXJ2ZWlYaWFiQU94MmNQUXpzWmNNeXM3ZWkzSkFBYURBUGpXNC1WRjM5RE8tZThMd25saFJEVzVEQ0ExZDdUXzAyQUh5V2R3dmNteTFKZ2lkbDJwcVU4QlFGbDVfbGpZQ1ZJQS1QZU4xcU1KaXFhQjhnRTNF?oc=5",
@@ -78,6 +722,31 @@
     "security"
    ],
    "summary": "러시아 연방과 미국, 탄도 미사일 발사에 대해 서로 통보 - 전략 미사일 부대 사령관"
+  },
+  {
+   "id": "nextyearisthedefactolastchancefornorthkoreausdialoguesouthkoreausdrillsfirstkeyj",
+   "title": "Next Year Is the 'De Facto Last Chance' for North Korea-U.S. Dialogue; South Korea-U.S. Drills First Key Juncture",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EMlVBVGhWZEtiYWFCOGhuYXFrdVhORXRJQWtmTm9LcU9uRzFVUGtBWVAwckdCa212S1REVzkycnpaaDZHaEIxc0VKUm5KY3N4aXViY2RTZ0w?oc=5",
+   "source": "뉴스1",
+   "country": "GB",
+   "published": "2026-12-17T01:02:13.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "내년은 북-미 '사실상 마지막 기회' 대화; 한국-미국 첫 번째 주요 교차점 드릴"
+  },
+  {
+   "id": "트럼프시진핑과만찬서북한문제짧게논의북미회담조율했나",
+   "title": "트럼프 \"시진핑과 만찬서 북한 문제 짧게 논의\"...북미 회담 조율했나?",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1VzhXSURVcE1YdTRYdF9qSExRRTNSNWRtQnhpeTZQbkN2WnVySXc4SXZrY0gzd0xhb3I2cG5wQUxja3JGNVA3bHRxLThscy1xZlNQRWJ3cnVScThQMXc?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "via": "broadcast",
+   "published": "2026-12-17T00:55:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프 \"시진핑과 만찬서 북한 문제 짧게 논의\"...북미 회담 조율했나?"
   },
   {
    "id": "northkoreacourtschineseshoppersonwechatnorthkoreanewsdailynklatestdprkupdates202",
@@ -301,6 +970,19 @@
    "summary": "한미 정상, 18일 마르아 라고에서 회담, 북-미 대화 재개와 원잠을 협의"
   },
   {
+   "id": "金正恩视察制导导弹工厂下令2027年增产",
+   "title": "金正恩视察制导导弹工厂，下令2027年增产",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaGNmbXc4clJWZDhUaHdfd0pBdFdqdW1zcVQ3R2tCUUhSLV9pVkszRGFsRzRQN3RMbHhqd3VXLWNQRFdmbXZ0Q1VzbkRmck1ySm9CZjJnNEYtN1hYN1FheVM4eTJwZ0xNMG4yME9kV2Q3cHhkYWJxdjBMUG83RzZ5MlpkdFNyLVYzQzlCenk2aTR3ZHZ3eXhmeFd2d2F3ZWZYWGlWdk1QTHBvZjJic2ZXRmtpMGN6UkVpbkFnMmZiaW1RVTU4RDRCVVVTamszT2wyVmx2YWJEdlNmSmhhMTZfSURtY2Z1QVQ2V010Tk8wTEM1WjlKc3pybjJfU1BOcWp0Um9BZm1yQ1BxRVR3SlhtYncwbkFudFQzYXJmdWs2TjRXbnc?oc=5",
+   "source": "NK News",
+   "country": "CN",
+   "published": "2026-12-17T00:13:08.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은, 유도탄 공장 시찰하고 2027년 증산 지시"
+  },
+  {
    "id": "northkoreastayssilenton3ballisticmissilelaunchesthismonth",
    "title": "North Korea stays silent on 3 ballistic missile launches this month",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16WDhlVndLZFRVQlVqQW8zSm1fcDlxUFBZRHBhQmMyT1V1ck1hWGtmOUhmR3lFbkFnVWpWYjMxck5iUFVSNjVWaFc1VmlmWHdfTm5TRmN3RnZpUm1oMTRRSzBoOXI1eXpuUHhRUXNNbE1LUzMtN3JEYlBIOXR6T2vSAZMBQVVfeXFMUGlLcnRrT04zeW1MM1I2amtmUkFweklGNmV5NDdZR205cUZwS2lhMk1wT2lQYjBkS0FNOXlFTldGOHYwVWVteXN5QW52VHhlUFhaVVpaVFF0ekphc09EN29NRDVfd0t6RUV2MlZQTkdkU1YyS0JrZVVKWkpydFNnS0YyS280eEVwX1lGa0I5QUZJdVYw?oc=5",
@@ -336,6 +1018,16 @@
     "security"
    ],
    "summary": "북한, 서해상 탄도미사일 발사…한미 정상회담 앞두고 도발"
+  },
+  {
+   "id": "捷尼赛思g80混动版上市",
+   "title": "捷尼赛思G80混动版上市",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54VGEteU1TSmtNTDd2MGU3OUhJaGZVVlI5MkowX2VRbk4ySUNENHEwOTE4YVYxcEkyOHJZcVdNT041dWxpdFp1RXEtVmJCN2QxZGlueVNtbG5ka0NUbFliZ2R5dDIxZnIyV3hEak5ZNnJpNUl4dlE?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-17T00:09:54.000Z",
+   "fields": [],
+   "summary": "제네시스 G80 하이브리드 버전 출시"
   },
   {
    "id": "北5개지역서지방공장동시준공김정은표정책성과강조",
@@ -950,6 +1642,16 @@
    "summary": "트럼프 \"시 주석과 AI 안전장치·이란·젠슨 황 논의…북한은 간략히\""
   },
   {
+   "id": "exclusivejointchiefsnomineekimgyuhaplayedgolfduringnorthkoreanprovocations",
+   "title": "Exclusive: Joint Chiefs Nominee Kim Gyu Ha Played Golf During North Korean Provocations",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMzVEUUdTSUFneXpRSjdJaGdXVGlPVFlIVzlCRFp6aXZTa19pbnctajQ1dk93TktEMURiNzdkYkREWEZSWklkbFd4NFBlaXpXQUVmcGpSTmRMSHpidEhtdW1kVUpaS2tHUnMtU1NXWENhdmNYaFhKSEdoby1HdjkwR21TWFhaQUlN?oc=5",
+   "source": "조선일보",
+   "country": "GB",
+   "published": "2026-12-16T23:09:49.000Z",
+   "fields": [],
+   "summary": "단독: 김규하 합참 내정자가 북한 도발 중에 골프를 쳤다."
+  },
+  {
    "id": "北서해상미사일발사내용언급안해",
    "title": "北, 서해상 미사일 발사 내용 언급 안해",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EUC02WjBTMXVDVEFOb0JlcS1XVXNPVWZNNmFrNEN0Tjc4dkxUbVlvMExoeG5mdE44LXQtVEZfalhXSnQ3aXdDUzJZNXI4ZHlObXdIRWJBQXBHMmhuQjNzU0VKd0pqYzhKRDRn?oc=5",
@@ -1249,6 +1951,18 @@
    "summary": "납치 문제 해결을 위한 도조례 가결 젊은 세대에 대한 계발 활동 실시 – Quebee 큐에비"
   },
   {
+   "id": "starwarsnorthkorea",
+   "title": "Starwars north Korea",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeF9lcnk5NS1zWVFyRG9McXEzdnE1cE1aWEFYWGxzYXNOOXoxdmZ3bTVwQUIwalJiRzhkYXdKbFlSY3JWUEw4SXNLUHE3bWl0R2N0UTIwaHBaRUhQaXVpbVBUMFpJaERxelNNZ3JfNkRaa2xrQXJGSF93azViOTZRV293blIxdnU2TnkySXFxMUdOdVo0b2xkNW9R0gGfAUFVX3lxTE5CcUw0ZzVRQk5MbzEyaUFqS1J6c1liUzdmQlhNYTd4eWJlOWJLVDVZUHVxRi1SMGd2WEVaU2E5QU9ydE1QY3oxTVhRRG5hSTAxUkVpZk1LWDhkWmhKRTNTeVZxOXo2UHdFVG5SUVYySXdSTzJyS1lSOFo5ZUw1eF9fQzhsN0V1akVpSk94bmNfUmRJWExnblVnWlNUZGFCaw?oc=5",
+   "source": "CILISOS",
+   "country": "GB",
+   "published": "2026-12-16T22:44:23.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "스타워즈 북한"
+  },
+  {
    "id": "chinaposeslessofacyberthreattocanadathanrussiairannorthkoreapmcarney",
    "title": "China poses less of a cyber threat to Canada than Russia, Iran, North Korea: PM Carney",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUtOMlV2TzVuQjFMLU44eTE4MzlwQUVIaDZQcW0yQVlVdWtJTUpXdkZJZFlTYVJPMlhUM012OHBUM282WlU0eEJCMGcyal9CUGs4d2I4SGx0T2M0YjJKR3hNWGdxejlKSzAwZUZDX2xTaE9Pa0RnOXZfdFVEaTV5VHQ2UndBYW1tU2ZFdlJSYkxRQThDeXZpSGZqeTVXUVk3c0drb2FSR2lMaGJrWmtDRXhyQUl2N20wcEZMaXFUY21mQQ?oc=5",
@@ -1422,6 +2136,18 @@
    "summary": "유엔, 11년 만에 첫 표결로 북한인권결의안 채택"
   },
   {
+   "id": "社论ai怪物黑客登场最感兴趣的要数朝鲜",
+   "title": "[社论]“AI怪物黑客”登场，最感兴趣的要数朝鲜",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeXVKTF9nRlhoc0EwS2gzSjhLaklUZjhXZHZLeUxwc1I5MUJIOUdBR1lLSU53MFlNbTFmNTRiN09fUXlYN040V2FRQ0swSkR2WmtOZ1ZvbXNkeXB5WHlhVGx5TEo4RkhodnNSMEMyZ3h3eFRuSmtvQWV1UllRMjdiT3BYanRZLWs5NWttM1FR?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-16T22:02:33.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "[사설] 'AI 몬스터 해커' 등장, 가장 관심 있는 건 북한이다"
+  },
+  {
    "id": "中国主席とai北朝鮮を協議米大統領時事通信",
    "title": "中国主席とAI、北朝鮮を協議 米大統領（時事通信）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IWUdiT2NLRzR5eVQzejNKaFlVUGVQY2swS3pSUWU0Y0xaNGE2WHhDSUotN2RQbnpzalVrLVIzNGxmd09IN3FMMlU2aHdZYldsNlphakthWXNlcm1YTVpLMmJwYng3aWkwRE1RSmdDZnJXQTlsQzNKOHUtQ1h1UlE?oc=5",
@@ -1499,6 +2225,18 @@
    "published": "2026-12-16T21:24:28.000Z",
    "fields": [],
    "summary": "김 위원장의 딸이 북한의 새로운 리조트 슬로프에서 스키를 타고 있습니다."
+  },
+  {
+   "id": "李在明泽连斯基首会晤朝鲜军俘虏尊重自由意志予以人道主义解决",
+   "title": "李在明·泽连斯基首会晤…“朝鲜军俘虏，尊重自由意志予以人道主义解决”",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0hsUldVMHZmWlBQc3pQcDhWTi1BbDhUR2g2V3lyUzFEMEhRTHZCTmJUczkxTWpoY1RVZ1c1bFRnc2tGSUV3V2tXRHR2a1U3bVBzelVnSkoybTd4WDJVQ054cktTNEZNRkp1T1BkWTRZMTMtRVF2bVNGQS0xS212THVMdWZQd2l4WGMxUlN3?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-16T21:24:07.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "이재명 대통령과 젤렌스키 만났는데…\"북군 포로들은 자유의사 존중하고 인도적 해법 마련해야\""
   },
   {
    "id": "速報米大統領はロイターに中国主席と北朝鮮を巡り話し合ったと明かした時事ドットコム",
@@ -1777,6 +2515,18 @@
     "economy"
    ],
    "summary": "올해 북한 해커들은 74억 달러 규모의 암호화폐를 훔쳤는데, 이는 전 세계 도난 사건의 80% 이상을 차지한다."
+  },
+  {
+   "id": "朝鲜的啦啦队外交",
+   "title": "朝鲜的“啦啦队”外交",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDNWd0pDNTBmNXBwQ09uUlhHdXhoeF9JMTMtSDJPTkp4RjdsRU9qQm1GTjJDc3dtRUxVVG1RZFhiWXJnNDBjYlNKYVBpeExjbGpiazduS193TjhTa1NkUXdHeGp0bHVkOW14bkduVzNhaTN1c3F0Q09MMGhmSXg3enNZSnYteTQ5b1owazZiWFpBS0tyMFZfb0c3ZzZCQjBxeXdTbUs0UFU?oc=5",
+   "source": "DW.com",
+   "country": "CN",
+   "published": "2026-12-16T19:01:52.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "북한의 '치어리딩' 외교"
   },
   {
    "id": "ungeneralassemblyadoptsnorthkoreahumanrightsresolutionbyvoteafter11yearsamidusab",
@@ -2339,6 +3089,16 @@
     "security"
    ],
    "summary": "트럼프와 시진핑이 한반도 관련 대화를 마친 직후, 북한이 일주일여 만에 세 번째로 미사일을 발사했습니다!"
+  },
+  {
+   "id": "青瓦台apec上美朝接触可能性不大",
+   "title": "青瓦台：APEC上美朝接触可能性不大",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGF5QzBSTUtlbXdXS3JqM1FQT0pWcUpuQTY1MlN6TzN2d20ybHR4MkE1NXNZTWVWUjhsZzJHYmpRRzhnMGM5d2JMcHlRRWs2RTlSby1UYWZyME53d1EzNW9ZT3dOM0lJX0N5OWMxU1pTbHlGQzdpbXZHMnRtS0ttM1BSN1VCdjVkZm5GMko1TnVNUQ?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-16T15:22:09.000Z",
+   "fields": [],
+   "summary": "청와대 \"북미, APEC서 접촉 가능성 낮아\""
   },
   {
    "id": "ottowarmbiersparentsget3mfromnorthkoreatiedassets",
