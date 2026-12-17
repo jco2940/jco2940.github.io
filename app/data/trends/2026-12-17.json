@@ -2,6 +2,1586 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "이슈콕공장은문열었는데병원은어디갔나",
+   "title": "〔이슈 콕〕공장은 문 열었는데, 병원은 어디 갔나",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94NEsxOXc3UGlibkE5dnExMVRpbExvejMtNDkxTjd5Y3YtSGZ2ZTRDREdXa2pwSk9iQzVselduNmRkWWpfMm5Db0I2MEY2UFJXR3BRaDhEU0xDa1M5Z2k4UmZ4cUw2eEhSQUpN?oc=5",
+   "source": "SPN 서울평양뉴스",
+   "country": "KR",
+   "published": "2026-12-17T00:32:07.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "〔이슈 콕〕공장은 문 열었는데, 병원은 어디 갔나"
+  },
+  {
+   "id": "미국법원웜비어유족에북한동결자금44억원지급명령",
+   "title": "미국 법원, 웜비어 유족에 북한 동결 자금 44억 원 지급 명령",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96RjJuTWFvc21iNDFvYVB4QndleFA4eFowMWRoSzFSclgtcVFVS1FZeUwyZ0NOUUJqQS1Pb2FtYWRYR1B2NklRY2sxTE5oT0tpUjNRRmVGVnl0N1E?oc=5",
+   "source": "KBS 뉴스",
+   "country": "KR",
+   "published": "2026-12-17T00:29:00.000Z",
+   "fields": [],
+   "summary": "미국 법원, 웜비어 유족에 북한 동결 자금 44억 원 지급 명령"
+  },
+  {
+   "id": "트럼프시진핑과북한짧게얘기美中정상회담주요의제는반도체이란문제",
+   "title": "트럼프 \"시진핑과 북한 짧게 얘기\"…美.中 정상회담주요 의제는 반도체,이란문제",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1janBwQnRwMUYyNHViRjhGTmJXU0ZzVWtBLVF2THA5WU1GbV8zSklaRHItQVhDMWZ6WUZmYWFDb0lmblZjNk94WlIzVEx5eWUtd3JqM0l0d2ttUGY1VjBiYnBfQm5KTEJzTmJLbDRqNA?oc=5",
+   "source": "마켓잉크",
+   "country": "KR",
+   "published": "2026-12-17T00:28:48.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프 \"시진핑과 북한 짧게 얘기\"…美.中 정상회담주요 의제는 반도체,이란문제"
+  },
+  {
+   "id": "国連北朝鮮に拉致被害者の即時期間求める決議案採択22年連続米は棄権",
+   "title": "国連、北朝鮮に拉致被害者の即時期間求める決議案採択 22年連続、米は棄権",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jVTA1dGR2V2s1ZkxFOGhoYVl3ZzlWU1RZZHlGWTFRQ3BIcWFtWDE1SlB4VHoxZDdSRHBHM2NBTkJzYlF6VHZJU0p2U1VDU1Ruc2F6NC0tdGlTS2RnaS10STRmT1VEWk9DaWJrOHQyMTRCdlRreWc?oc=5",
+   "source": "産経ニュース",
+   "country": "JP",
+   "published": "2026-12-17T00:27:00.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔, 북한에 납치 피해자의 즉시기간 구하는 결의안 채택 22년 연속 미는 기권"
+  },
+  {
+   "id": "kimvisitsmunitionsfactory",
+   "title": "Kim visits munitions factory",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rU3N5RW5IOGNndE9SX3haQXpoVkFNVDlMc05YNGZBaWFhQThYcDRwcEZROHlrT1hJbk1oSzlDeENNaDR0WDJGQV9VcmlMdGFydVFOb0p1NDdwczktLXNzdmkwZHdwQzdINlNHNWgtU3I?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "GB",
+   "published": "2026-12-17T00:25:20.000Z",
+   "fields": [],
+   "summary": "김 위원장, 군수공장 방문"
+  },
+  {
+   "id": "朝鲜本月三次试射导弹后官媒保持沉默",
+   "title": "朝鲜本月三次试射导弹后，官媒保持沉默",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sdDZtR0hoaXdEQWE3bEg2RlNvNERqNEdxcXM1R2hiZHFlZDNJTGhsZV9sX2FfTjVOaWk0cTNMdTFJUUpFczFqalB2Z1R0YktnbWl1SnMyaTNhYlpON0U0Q2F3?oc=5",
+   "source": "재경일보",
+   "country": "CN",
+   "published": "2026-12-17T00:25:19.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 이달 들어 세 차례 미사일 시험발사를 한 뒤 국영 언론은 침묵을 지키고 있다."
+  },
+  {
+   "id": "northkorearemainssilentinstatemediaafterthreemissilelaunchesthismonth",
+   "title": "North Korea Remains Silent in State Media After Three Missile Launches This Month",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DQnhVNHBQWHkwclBja1duMFRsc19SY2FWT0pTRlE1emxVcDJreFpNNTFYcEhYa3pCb0NRc21DUVpQbVBXQUhCSVNBbklzUUVsa3QtVC1TRm5QN0FYSHQ4RS1R?oc=5",
+   "source": "재경일보",
+   "country": "US",
+   "published": "2026-12-17T00:25:05.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한은 이번 달 세 차례의 미사일 발사 이후 국영 언론에서 침묵을 유지하고 있다"
+  },
+  {
+   "id": "트럼프시진핑과북한문제논의주요의제는아니었다",
+   "title": "트럼프 \"시진핑과 북한 문제 논의…주요 의제는 아니었다\"",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54YWdEcWhuOEM4WFExUEx4R2VHNWswY1daaVNqS19nSzBRdHdHNHlpUEtydTh3bUtkcVJDVjk5Um5VSXNMQTFqVWgxVDlmdVVDWEdtSGNGUdIBUkFVX3lxTE9nVk9VMGtCRjFHR2luNy1lNjJsYXpQY0NYWlgzM0F1djJ5YTQ2ZFpOZnpxTGtYQnA2YlNGajRsc0ZRTDY4V2xOWjVXNTQ2Xy1FQVE?oc=5",
+   "source": "더팩트",
+   "country": "KR",
+   "published": "2026-12-17T00:20:40.000Z",
+   "fields": [],
+   "summary": "트럼프 \"시진핑과 북한 문제 논의…주요 의제는 아니었다\""
+  },
+  {
+   "id": "特朗普向中国敞开大门除尖端芯片外皆可合作",
+   "title": "特朗普向中国敞开大门：“除尖端芯片外皆可合作”",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80OGczSXd1YWVkNFBDcTVGNk9HWjMzREFWeHpPaEItQk4weUxjYUZvNzR3em9sS1NVc050VkV4TEJXRVg2ZlhqenU0eVNsMlByaWZyZElGZHk1ZHkwYVBXTHVR?oc=5",
+   "source": "재경일보",
+   "country": "CN",
+   "published": "2026-12-17T00:20:15.000Z",
+   "fields": [],
+   "summary": "트럼프, 중국에 문 열어 \"최첨단 칩 빼고 모든 것에 협력할 수 있다\""
+  },
+  {
+   "id": "кимченынопределилпроизводственныезадачивпккндрна2027год",
+   "title": "Ким Чен Ын определил производственные задачи ВПК КНДР на 2027 год",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aTk5nT0s3MDVKUklKd2ZXdFdIYkF3Tk1ZQ2JPaDNzSXJyWm4wWVJpS3lvSFFJajBCR3FXYmxDRURRRTlGZHB2M3lkaGxzdDhfeTdBcF9PUWNaM01QbEktVFphS2JVUENnVDV5cNIBckFVX3lxTE9TRnlOS29zRFAtc0lQSkpuM0lJanAwWVdZQUpjRVVFUXJzVF80MXFGN09abVJXdFNCQmQ5SzFLalcyYTdPQlF5ZW9RV1d4Z0gyXzNVRFc0dmpWS3I1NVdWNWdaNkcwTGFNMmd1Z3lJZjd2QQ?oc=5",
+   "source": "Газета",
+   "country": "RU",
+   "published": "2026-12-17T00:18:39.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 2027년 북한 군공업복합체 생산목표 설정"
+  },
+  {
+   "id": "2026북한결산북중북러밀착속핵보유기정사실화dmz지뢰폭발로남북긴장최고조",
+   "title": "[2026 북한 결산] 북중·북러 밀착 속 ‘핵보유’ 기정사실화…DMZ 지뢰 폭발로 남북 긴장 최고조",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93S0R5WktDZUxQUHRla0RlVHJFLXM1dno3aFA3SmRFYjJtNUJNRzVpUEctOTdKWF9GbE1XNExKenM3YVh4eDVjUGVOY0NPb0U4eFdfdVFRR2UtVHlkVmIxR0VxaUtVdjVwVFE?oc=5",
+   "source": "https://www.sisaworld.kr/",
+   "country": "KR",
+   "published": "2026-12-17T00:16:17.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "[2026 북한 결산] 북중·북러 밀착 속 ‘핵보유’ 기정사실화…DMZ 지뢰 폭발로 남북 긴장 최고조"
+  },
+  {
+   "id": "韓米首脳１８日にマールアラーゴで会談米朝対話再開と原潜を協議",
+   "title": "韓米首脳、１８日にマール・ア・ラーゴで会談、米朝対話再開と原潜を協議",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tem1oVVA3VHlEMU83T21obm1nNzhIU0JrSmtjd09VSzdEdnMyMFpGR1UwNVFwWFd3cjBIMnNHaDJqX3RrVDRtZHkxNFNsckdtVUNWZjJ0RlZ4R0NvRVVWX1BVYzVyQQ?oc=5",
+   "source": "동아일보",
+   "country": "JP",
+   "published": "2026-12-17T00:16:08.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "한미 정상, 18일 마르아 라고에서 회담, 북-미 대화 재개와 원잠을 협의"
+  },
+  {
+   "id": "northkoreastayssilenton3ballisticmissilelaunchesthismonth",
+   "title": "North Korea stays silent on 3 ballistic missile launches this month",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16WDhlVndLZFRVQlVqQW8zSm1fcDlxUFBZRHBhQmMyT1V1ck1hWGtmOUhmR3lFbkFnVWpWYjMxck5iUFVSNjVWaFc1VmlmWHdfTm5TRmN3RnZpUm1oMTRRSzBoOXI1eXpuUHhRUXNNbE1LUzMtN3JEYlBIOXR6T2vSAZMBQVVfeXFMUGlLcnRrT04zeW1MM1I2amtmUkFweklGNmV5NDdZR205cUZwS2lhMk1wT2lQYjBkS0FNOXlFTldGOHYwVWVteXN5QW52VHhlUFhaVVpaVFF0ekphc09EN29NRDVfd0t6RUV2MlZQTkdkU1YyS0JrZVVKWkpydFNnS0YyS280eEVwX1lGa0I5QUZJdVYw?oc=5",
+   "source": "Chosunbiz",
+   "country": "US",
+   "published": "2026-12-17T00:13:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 이달 들어 3차례 탄도미사일 발사에 침묵"
+  },
+  {
+   "id": "北이달에만탄도미사일세차례발사관영매체는침묵",
+   "title": "北, 이달에만 탄도미사일 세 차례 발사… 관영매체는 침묵",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcnkzWDFmUTlZU01hUkpXWDB1ZVBiUEVyQ29SdVJHSjdUUU1fUk11WlBoNndOdFlaU1prYlp5dUFJTFBzMnBVTjgxUGZ5Rm05MTg4T2xlejhKYnYySXhON20yNjNjVldNaUx0aEc3M0xzY1RjQURKVkgxdHlzcWlpSGZZYzJOQdIBmgFBVV95cUxQejVZaFAtNUFFV2QwRmdTb3k3VkpiRlgtMmpqaE5YSnQ3QUFjTlhELUJNLXJSQXpITnQwb0dFUXV1SHJNSXpaZnVmU1BQNXFlZHVRdnB2QjlOVTJRd1Jub0hKX1Jtd2pVX3VUdDNXdW91UXFWM3Jqb2xGUFVBNDUwekNYdGR0ODBlR0ZUMXFJQlF3X0lON0xBZERB?oc=5",
+   "source": "Chosunbiz",
+   "country": "KR",
+   "published": "2026-12-17T00:12:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "北, 이달에만 탄도미사일 세 차례 발사… 관영매체는 침묵"
+  },
+  {
+   "id": "북한서해상탄도미사일발사한미정상회담앞두고도발",
+   "title": "북한, 서해상 탄도미사일 발사…한미 정상회담 앞두고 도발",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94c1BYd2NldTFmMzRvcDNKYjhPS2dwQXhsazFLYUhFb3psWUliNU5PeUZQZE8zVGY2TTByc0lfTWdMRHVHNHkzTncycTFqc3F2V1AxbVpkb2FHZExXN3BJbXBrTHg4dHRQaWlJ?oc=5",
+   "source": "애드뉴스인천",
+   "country": "KR",
+   "published": "2026-12-17T00:10:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한, 서해상 탄도미사일 발사…한미 정상회담 앞두고 도발"
+  },
+  {
+   "id": "北5개지역서지방공장동시준공김정은표정책성과강조",
+   "title": "北, 5개 지역서 지방공장 동시 준공…김정은표 정책 성과 강조",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5WTJSWVcxRDhyU09iLXQ0TFktdXRPckVLMzNfekVSLXBiYWhBT3p5YWJDbEhyRjRrZTdhWWZWZ0ZWRkZ4cno5MmZnUFdadlR5dG01N0hsdDhrTU3SAWBBVV95cUxQWXVTS0R6b0hkM3N2M2w2M0wtXzNIbXdmWVhaZ3pHZlJDa2s3czlkeFpPTFEtcFpLTWdfZjU4d2hFd0VYQ0g0bU96blI2Tzh4U0lFNi1JYlJNRTVEYzVENm8?oc=5",
+   "source": "연합뉴스",
+   "country": "KR",
+   "published": "2026-12-17T00:09:00.000Z",
+   "fields": [
+    "politics",
+    "economy"
+   ],
+   "summary": "北, 5개 지역서 지방공장 동시 준공…김정은표 정책 성과 강조"
+  },
+  {
+   "id": "트럼프시진핑과북한문제간단히논의",
+   "title": "트럼프 “시진핑과 북한 문제 간단히 논의”",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96RmxPU0R6NmVTampieTdCbElkRmNiU01JOEd6M09mM2NpNlRnc3JuZDZDV1pZVHlySGkxWEFNdXZPUEVXci1GR0N6VWd0ZTY4U0tBTG5tb2xoZHRnSnV4M25XSVIyYTNkZG9R?oc=5",
+   "source": "SPN 서울평양뉴스",
+   "country": "KR",
+   "published": "2026-12-17T00:08:36.000Z",
+   "fields": [],
+   "summary": "트럼프 “시진핑과 북한 문제 간단히 논의”"
+  },
+  {
+   "id": "トランプ氏米中会談台湾問題あまり議論せずai安全対策や北朝鮮問題など協議",
+   "title": "トランプ氏 米中会談「台湾問題あまり議論せず」 AI安全対策や北朝鮮問題など協議",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wLUdXY0JGcy1UX3VVY3FwaDV5VHE2OHp3RWdVeW03QmlpbUVXTmxkS2FUTkg5QnhoalZlSmhMUndKejhKZ29oWmZUMmYwejFmanZ6MmJxX0d0emtnb09FdTVEWml2Z0Y4dUFsMHVXSUplN3M5Tk5RNHJB?oc=5",
+   "source": "テレ朝NEWS",
+   "country": "JP",
+   "published": "2026-12-17T00:07:11.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프 씨 미·중 회담 “대만 문제 별로 논의하지 않고” AI 안전 대책이나 북한 문제 등 협의"
+  },
+  {
+   "id": "kimjongunordersexpandedproductioncapacityatmunitionsfactory",
+   "title": "Kim Jong-un orders expanded production capacity at munitions factory",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWVgwRlYtSldVOEdDZXJwdHJ5ZERTYThzYUsyOTd3SzBJUFhEaGRDcDhkNXg4UF90MkhHeFFDemVzQktHb3oxcDZFMmJZR19NTkpuNnlXVVY3MVhLMlVYbUN6bkpOckRCYkY5T1FXZ21YTENrTXJudmhjNC1uTFVVOTg5eEpwcE1p0gGcAUFVX3lxTE1DZVk3OXpDd2ZwcjFlU3FBMmlMUmpzTC1qMEg0M0lRV1F2VFBwdzAtTXFIdHlldmZpeVpUa2Q2QktUWHFFTUlnSDl6UklCRDVVWGs3cThlMDlkWVJleWxEbHpfWkkwUHNkaXlJV3ZvSnZKUGVDM3p2eDdVYWlfUWJIUjdLb2gycUJjTENGU2thVGRHTV9QVGxtckx6Yw?oc=5",
+   "source": "Chosunbiz",
+   "country": "US",
+   "published": "2026-12-17T00:07:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은, 군수공장 생산능력 확충 지시"
+  },
+  {
+   "id": "金正恩氏軍需工場を視察生産能力の拡大指示",
+   "title": "金正恩氏、軍需工場を視察　生産能力の拡大指示",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSG1rZXNCako4YmdrMzVRc3ZhQ1J6dDJTckpCaHZUSmJaT3RELVlQTDNqWmpFbzlXb2k5X3pDMzJrMjN2SEx2QkVEQnFlNGdiTEd2c3ZmTGJSRzkwSzZKbUV2OE1GZVdLc0NWN0RON0tkU3J0UTVfYlVjOWxQSzVwdWJ1VDVidFpR0gGcAUFVX3lxTE5ueGpJeVYyemUwbFcxUlRhRGtYTUhqeGpvQ0pSeF81dkFDVmVTQmQ0NFJkaWJvTEJoU2ZRcVJzUExOck4ta25FY3JURnd0akxmM2s5MXdIYjdUd2QtX09XNVdpSGJnVFFpU1R5MmUyWXVhNFNKUTdJdHA0dmlHNWFlU2FKa2xldnc4TmJQZURNUXdhQ3RuWVFzSS1zbA?oc=5",
+   "source": "Chosunbiz",
+   "country": "JP",
+   "published": "2026-12-17T00:07:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은씨, 군수공장을 시찰 생산능력 확대 지시"
+  },
+  {
+   "id": "沈黙続ける北朝鮮今月3度目の弾道ミサイル発射も報じず",
+   "title": "沈黙続ける北朝鮮 今月3度目の弾道ミサイル発射も報じず",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tZzZtZURwSzJwN0FjWkNJSU90aVVjY3M4YmRCOUduMDAwQy1WbjNFTlJCRkJxQ1RVNnA4TXVOcWRwc2tpMUVwXzJieFR5RU05bDR3ZjJySmVvSTFXdE40bGdrR0o3TzlQaWJka1JjRGhTRER1dXhpSGNxbUZ5MjA?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-17T00:05:58.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "계속 침묵하는 북한 이달 3번째 탄도미사일 발사도 보도하지 않고"
+  },
+  {
+   "id": "联大时隔11年表决通过朝鲜人权决议美国弃权",
+   "title": "联大时隔11年表决通过朝鲜人权决议 美国弃权",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5makV2LVE1NnVPLTZPdTJUMEliN1RSeDlWRDlsZkFSeDJoRmNad3JZTXR2NTJYWms1WlY1NVRmeUlVZjNsWlpubkh0UzgtSnJGc1dOaVFyNU0yUQ?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-17T00:03:10.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "유엔 총회, 11년 만에 북한인권결의 채택 표결, 미국 기권"
+  },
+  {
+   "id": "유엔북한인권결의안22년연속채택美기권에10년합의관행깨져",
+   "title": "유엔, 북한인권결의안 22년 연속 채택…美 기권에 10년 합의 관행 깨져",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnNDFGQmtFdWl6Z2NTQjdWNzhVZkFmbVJIYTNNV0ExRVl1ZkdWVlJkZjRlZ0g4cFY1QzBJYjZmejdpaUhwNFhzazlOcm9LdUhSSWRvZnN6eUw4RHNQWDd6QQ?oc=5",
+   "source": "아시아경제",
+   "country": "KR",
+   "published": "2026-12-17T00:01:46.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔, 북한인권결의안 22년 연속 채택…美 기권에 10년 합의 관행 깨져"
+  },
+  {
+   "id": "朝鲜向西部海域发射近程弹道导弹",
+   "title": "朝鲜向西部海域发射近程弹道导弹",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wVElVYmo1NGk4S2MyWlBwTEVOQ1dibnl1MERmV3E5dUJZcEI4TVBpRzU4WHFiX1lQM2tHVExRMEwyT2JqRFY4ajMyeVFOWXNRY2ZKOTVaaF9WbTA4QlgxaERlSGZTZDN6dDhoWWxPdUJRVEFuOWc?oc=5",
+   "source": "韩联社",
+   "country": "CN",
+   "published": "2026-12-17T00:01:41.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 단거리 탄도미사일 서해상으로 발사"
+  },
+  {
+   "id": "unadoptsnorthkoreanhumanrightsresolutionin1stvotesince2015",
+   "title": "UN adopts North Korean human rights resolution in 1st vote since 2015",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNanhTM2p3T1hFVDVWOVBSMzNiVjF1MVg1N25EUGNfTlN4VDVUVEFGWWF0OVdUUHhtelZmNUlMN3p0aDdtWWJ0LURZZzQ4ZDFNZnpKUXNoVWx2Nkg0dS1DMkRiWUtjdEpWS0ZaMGhHZ3dLOF9ScUxHME9mWXlWMl84MWFqUW5ObHBZTEJ6XzBnQ1g0Z2R5Rzh0TUNFQXQteGhzU080ODVGd0llblh3S2JlLXR2RzZYSmdCcjFR?oc=5",
+   "source": "Korea JoongAng Daily",
+   "country": "GB",
+   "published": "2026-12-16T23:48:59.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "유엔, 2015년 이후 첫 표결로 북한인권결의안 채택"
+  },
+  {
+   "id": "northkoreaskimjongunvisitsmunitionsfactoryondayofmissilelauncheshighlightsinspec",
+   "title": "North Korea's Kim Jong Un Visits Munitions Factory on Day of Missile Launches, Highlights Inspection Tour",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rZEV6UENZMHV2dGlTQ1dTVUhaSl8yWXk3ZXRCRnI5bWxmdm1ETHhuSWNXYk94UUFYejFyYXRRMkdTMGVTSTE1RkFoQ010OEo4UGVtaG14b2ZwblJjb3dNNUFUclk?oc=5",
+   "source": "아시아경제",
+   "country": "US",
+   "published": "2026-12-16T23:47:47.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한 김정은, 미사일 발사 당일 군수공장 시찰, 시찰 강조"
+  },
+  {
+   "id": "朝鲜发射导弹当天kimjongun视察军工厂检查行程受关注阿视亚经济",
+   "title": "朝鲜发射导弹当天，Kim Jong Un视察军工厂……检查行程受关注- 阿视亚经济",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UUm5USjctaUx0bVlsOVlUd1dyNVhLcXV4UTFZbnhLSTFVWXhtUS12aTk0V2x5eE1ubVo3MTVmNE5paFQxcEhOdlJ1bDBaUlI3NzZ1RGU1dXRSSzE2SkkxczZ2bUM?oc=5",
+   "source": "아시아경제",
+   "country": "CN",
+   "published": "2026-12-16T23:47:47.000Z",
+   "fields": [
+    "politics",
+    "security",
+    "economy"
+   ],
+   "summary": "북, 미사일 발사 당일 김정은 군수공장 시찰…시찰 일정 화제 - ATV이코노믹스"
+  },
+  {
+   "id": "트럼프첨단칩아니면中과협력의향시진핑과북한논의종합",
+   "title": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"(종합)",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yMmludkJzRmxoc3VsQmdhLXVqTFdjZ3FWWE9RVFNobm00S2xEdFVVSUxLaVQ4UmZ3dUlaaF9XRmlhN2h0dDhocXBBdmFROGIyNEVPLTdRUl9vdDTSAWBBVV95cUxOODZ2NlBCMzBGXzRzT0lTTnl4M2dLbjN5dFota19TS3VmTGdING1aZ2dyS0tsOUk2bWwzVTdzbmtDWjNfYm1jT3BZNk1nUnZlZ3RpU0xOSzhhMUFzcEVtdnI?oc=5",
+   "source": "연합뉴스",
+   "country": "KR",
+   "published": "2026-12-16T23:43:30.000Z",
+   "fields": [],
+   "summary": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"(종합)"
+  },
+  {
+   "id": "123내란사태에북한괴뢰한국땅아비규환보도소셜픽",
+   "title": "‘12·3 내란 사태’에 북한 \"괴뢰 한국 땅, 아비규환\" 보도 [소셜픽]",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPbjhxaDFuNlVSeXNhMkVzeWVPQmhNa0ZfX21xLTlmUVAwX1V6aEdBd1F0TUtvcWVSN0xYX3dOemJWX1Y4ZG01b0lMZ1N3eWNKYlE?oc=5",
+   "source": "JTBC",
+   "country": "KR",
+   "published": "2026-12-16T23:43:01.000Z",
+   "fields": [],
+   "summary": "‘12·3 내란 사태’에 북한 \"괴뢰 한국 땅, 아비규환\" 보도 [소셜픽]"
+  },
+  {
+   "id": "韓国が北朝鮮との国境警備にロボットとaiを導入する理由",
+   "title": "韓国が北朝鮮との国境警備にロボットとAIを導入する理由。",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVhUSTBNM09PeDlwbENkcFVyanhpbFJYZUdLYnhCQmxFOGxIbGcxeG41cHdFYktoQlUwNUViMk5Tbmd0RkNVZU5XY0VWYzhYVHUzQnRtSGVSSkctVXV1UmxjdV9fZTYycnFJVm9WWkdVeklJZWpVYUdxYTNiNUZwQnpfdnB1aVVVLUZRUkFheE90dWtqRElQRXBHcU0xdWpUdlE?oc=5",
+   "source": "Vietnam.vn",
+   "country": "JP",
+   "published": "2026-12-16T23:40:54.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "한국이 북한과의 국경 경비에 로봇과 AI를 도입하는 이유."
+  },
+  {
+   "id": "кндротправила16тысячвоенныхвоеватьзапутинаukdefencejournal",
+   "title": "КНДР отправила 16 тысяч военных воевать за Путина — UK Defence Journal",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR2ZxelVQVEdxWVpiVUF2X0pGY29RbnpiWFEwcGdYYkVFVWFGMDF6Q1F0c2hTcEppdHVsSDVtVmNEbUQ4c1R0cmtaYnZiN0Z5M3dCM2Y4M3RVdVVKUFR4QXpOVG1xZFpuZHZON1BCVEJzRlhOOUhUX3hJSTZ6RGdYaFZXdXhhZnBhNTkyZU5ycXhuNkNMXzhVT2hCejJNdnhCek1NQnVvT0ZLQl83?oc=5",
+   "source": "UA.NEWS",
+   "country": "RU",
+   "published": "2026-12-16T23:38:44.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "북한은 푸틴을 위해 싸우기 위해 16,000명의 군대를 파견했습니다 - UK Defense Journal"
+  },
+  {
+   "id": "美법원웜비어유족에북한동결자금44억원지급명령",
+   "title": "美법원, 웜비어 유족에 북한 동결 자금 44억원 지급 명령",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EMU1ocXFZVjNhSENtYlA1Z0dwNWRZdTZFREFlcVBzejZvUUZSVlljQnZxd0Z2UmNsNHAtdy1qVXU1Qnk3TTl2azJSazNrdWlCaVhNQ1pYUi1yMm8?oc=5",
+   "source": "연합뉴스",
+   "country": "KR",
+   "published": "2026-12-16T23:38:43.000Z",
+   "fields": [],
+   "summary": "美법원, 웜비어 유족에 북한 동결 자금 44억원 지급 명령"
+  },
+  {
+   "id": "trumpxidiscussnorthkoreaagreeonsemiconductorcooperation",
+   "title": "Trump, Xi Discuss North Korea, Agree on Semiconductor Cooperation",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpTklKWkhOc3ZkSHptcF84V3FvQW84ZmtXMXNJZFFPQTBWaHgweEh5emdqWjJVc0htNHV5aWh2emozUFZvb3A0VXhIMkZ1WDVGM2w4ZTQ5SzREV1R6b1ZOQmNlSVU?oc=5",
+   "source": "아시아경제",
+   "country": "US",
+   "published": "2026-12-16T23:38:42.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프-시, 대북 논의, 반도체 협력 합의"
+  },
+  {
+   "id": "特朗普习近平讨论朝鲜问题同意在半导体领域合作阿视亚经济",
+   "title": "特朗普、习近平讨论朝鲜问题……同意在半导体领域合作- 阿视亚经济",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OY0tmQTNBRXRmRG9Na3Yzb3UxXzF0SVVMeE5takZZZF9kRGJ3ZHIxVE93ZzRhcnN1NDh6bmlYNnRWSjBFeE5pZm9WSlQ0cEJidGxvZFlueHBoMTcyc3VzWXIwMHE?oc=5",
+   "source": "아시아경제",
+   "country": "CN",
+   "published": "2026-12-16T23:38:42.000Z",
+   "fields": [
+    "politics",
+    "economy"
+   ],
+   "summary": "트럼프-시진핑, 북핵 논의…반도체 분야 협력 합의 - ATV이코노믹스"
+  },
+  {
+   "id": "유엔총회북한인권결의안11년만에표결채택미국은기권",
+   "title": "유엔총회, 북한인권결의안 11년 만에 표결 채택…미국은 기권",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4SUtWTllwSVBicUNQVTdzSEpYRDJYajZQLXluWGlYQS05Y2RmSV80V3ZuWDgwUUVWRU5iUmdFLTluSXJNWkJFcFQzVzhGOUpoV2REWVBvTTk4bkNFZHAxRnRYbEU4TTZ4?oc=5",
+   "source": "한국NGO신문",
+   "country": "KR",
+   "published": "2026-12-16T23:38:07.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔총회, 북한인권결의안 11년 만에 표결 채택…미국은 기권"
+  },
+  {
+   "id": "단독미국재무부북한국영애니메이션제작사연계김명철제재해제4년만",
+   "title": "[단독] 미국 재무부, 북한 국영 애니메이션 제작사 연계 김명철 제재 해제…4년 만",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMEtLV0NBQmx1U3JiUnA4ZDF5UGQ0Z1d6allIdGJpNFg4QklfMWR0bEJjQkRrOEFFMzBrNHFGOUNDd2pxNk9Dd0J2UnRjUnhzMG55Qm1UdzNhTndUS01yVVdVQmtxZHNMTGE4Um1adWRHRThWUlhvUzh3dkduTnVNeEp5UmhlZ1RtbXpmS1Ftaw?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "KR",
+   "published": "2026-12-16T23:37:45.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "[단독] 미국 재무부, 북한 국영 애니메이션 제작사 연계 김명철 제재 해제…4년 만"
+  },
+  {
+   "id": "속보트럼프시진핑과북한문제논의큰주제는아니었다",
+   "title": "[속보]트럼프 \"시진핑과 북한 문제 논의…큰 주제는 아니었다\"",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JZTZRQTBDMGx1c1BRczlwSllDY1oyYnZ5WTZNOXp0aE5CZUQ3UFhSNUk1N0xxNlJWaklldVNiZnQyak9hTHczVmNaZXV3dnJtU19qTjYzMnZCN1VZNWFhRg?oc=5",
+   "source": "KBC광주방송",
+   "country": "KR",
+   "published": "2026-12-16T23:34:48.000Z",
+   "fields": [],
+   "summary": "[속보]트럼프 \"시진핑과 북한 문제 논의…큰 주제는 아니었다\""
+  },
+  {
+   "id": "韩美领导人将在海湖庄园举行会谈讨论朝美对话及核潜艇问题东亚日报",
+   "title": "韩美领导人将在海湖庄园举行会谈，讨论朝美对话及核潜艇问题| 东亚日报",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpV21DQ1Q0Z1ZFc09WZVlBVHA5SFQ5MGpycjdrcDhpN1NydkZsUE5GVFNQMWRDMmdtd0VrNjJTY0dnbGw3a0NxRHVxVDRaZ25jSW9iZjBtbENZZmxUSmt3bEhxZThxUQ?oc=5",
+   "source": "동아일보",
+   "country": "CN",
+   "published": "2026-12-16T23:33:47.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "한-미 정상, 마라라고에서 회담, 북-미 대화 및 핵잠수함 문제 논의 | 동아일보"
+  },
+  {
+   "id": "北朝鮮の金総書記が軍需工場視察主要兵器の生産能力拡大を指示ｋｃｎａ",
+   "title": "北朝鮮の金総書記が軍需工場視察、主要兵器の生産能力拡大を指示＝ＫＣＮＡ",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3BPeVdZMlY5VzZzWmhueHJqQXUxMTVLdzctTXNlN2FDTnhaaFlvbVlLbnJjX2hvWTQ3dzdwendfNU0tM0pHbFFFU0M5RnAzSXhaT0dsc2tLU2xndjJ6dURla3gzUlhwb3VDSUE5NGZZVjRaVWVLYVkxUHJ6NlNXNG9UQ1pRU0p4a0FN?oc=5",
+   "source": "Reuters",
+   "country": "JP",
+   "published": "2026-12-16T23:33:17.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한의 김 총서기가 군수 공장 시찰, 주요 무기의 생산 능력 확대를 지시=KCNA"
+  },
+  {
+   "id": "北朝鮮の金総書記が軍需工場視察主要兵器の生産能力拡大を指示ｋｃｎａロイター",
+   "title": "北朝鮮の金総書記が軍需工場視察、主要兵器の生産能力拡大を指示＝ＫＣＮＡ（ロイター）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYYnF4bnlId3czempHbVZxUXJqMmcwTXNCT2FrZEhwb2hNMTBVdDVlcTFkellwZlpTNGZaaUJKcEhBNUpCVjd4LTR1RXV6a1J0OGY2RWlCaWo0SVFNekdya1dfVzhqbHRUbGxlTkFiMEFCVmhFNkVUdW5BTm1JemM?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-16T23:33:01.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한의 김 총서기가 군수 공장 시찰, 주요 무기의 생산 능력 확대를 지시=KCNA(로이터)"
+  },
+  {
+   "id": "황해북도종합봉사소에서책가방구매하는북한주민",
+   "title": "황해북도 종합봉사소에서 책가방 구매하는 북한 주민",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWeHQxV2hqblVlRFhUdm1ab2szaS0yWGZPZEJpMmN3RlZKUnk1TmVpNFpqbkVmaE11T1dXaExMV1c2TUo2QXpNNE1FQQ?oc=5",
+   "source": "뉴스1",
+   "country": "KR",
+   "published": "2026-12-16T23:32:26.000Z",
+   "fields": [
+    "society"
+   ],
+   "summary": "황해북도 종합봉사소에서 책가방 구매하는 북한 주민"
+  },
+  {
+   "id": "유엔북한인권결의안11년만에표결로채택美는기권",
+   "title": "유엔, 북한인권결의안 11년 만에 표결로 채택…美는 기권",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOS2xjNlpGa3o5WWVOOE5ZY1dNd0tfTlUzWTZPRG5sQXhVSXZkWTJuaGJpZDAyTmEwQVNuVWhLN1Nxb3pyUXhQUjdENU5ZZjR4Ml9xai03Y2hTak5GZWRJMzZkdHllVEppWkU3akpDNHBLSFZXVkNkSktqcXZLdDJKT2FnaUI4RWJrZWotbmFDZWxJa1ZRaVpoeUdRV3M2d1dBSmVmbXBBMlJRMTNhTG43M0hETWVHMHJodUoxaFZrX2JXalNnTnktWVlobE5BSEl3NkVGd0lOV3dlOEpFalRNTTd0T3ROSDR3RHhWZ1pKa054VDNZdmZSU2tsVW5fWV9MbHE0NUJ1aEpoR0RKcGc?oc=5",
+   "source": "데일리안",
+   "country": "KR",
+   "published": "2026-12-16T23:32:00.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔, 북한인권결의안 11년 만에 표결로 채택…美는 기권"
+  },
+  {
+   "id": "leetrumptodiscussnorthkoreaatmaralagosummit",
+   "title": "Lee, Trump to discuss North Korea at Mar-a-Lago summit",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VLW5vUGlWbHR3ejBMV0VXWHRHSW41VTBsSV9kRHItTDUtUDAtaGZTdl8yaUVFT3QtcFlMS0twcFQ1T1FpQVhFVjBzRUszMzFEQmxQeWVHZmJqNmYwVHdfUTdGUWhQZw?oc=5",
+   "source": "동아일보",
+   "country": "US",
+   "published": "2026-12-16T23:31:35.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "이-트럼프, 마라라고 정상회담에서 북한 논의"
+  },
+  {
+   "id": "북한연계해킹usdc11억6700만개바이낸스계열사소유권청구",
+   "title": "북한 연계 해킹 USDC 11억6700만 개…바이낸스 계열사 소유권 청구",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySERCNnpmemUxV09vbEJMa09SNXFsYktSd2xqOWlZUlVpY1BTUGQwVnlCVXpGWXVNdTRzelF0VkY1dVJNQ0ZXZ2dGQkoyaGxVdHZvbnNBLUU1cldFbnlKZjRfb2JscnBpVGc?oc=5",
+   "source": "https://www.sisaworld.kr/",
+   "country": "KR",
+   "published": "2026-12-16T23:31:05.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "북한 연계 해킹 USDC 11억6700만 개…바이낸스 계열사 소유권 청구"
+  },
+  {
+   "id": "북한이달들어탄도미사일세차례발사모두보도안해",
+   "title": "북한, 이달 들어 탄도미사일 세 차례 발사…모두 보도 안 해",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJS0dpYUJWUFJDRURIZGhUSkFOZUVIeWI1RldqejhFMG1zVmo3eU9rMVh4M2JBblFxNmlPVG1xNUE1bzF1RGh6NGhJUnJRMHpyOGdPblc3X2oyYVNZejBpMXdsTnhmVlk?oc=5",
+   "source": "연합뉴스TV",
+   "country": "KR",
+   "published": "2026-12-16T23:30:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 이달 들어 탄도미사일 세 차례 발사…모두 보도 안 해"
+  },
+  {
+   "id": "ungeneralassemblyadoptsnorthkoreanhumanrightsresolutionbyvote",
+   "title": "UN General Assembly Adopts North Korean Human Rights Resolution by Vote",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYWxxS3h2VkpUcDRrS2JJMkp6UnJsLWdOSGZDeGR4bDJuc05PVzFKV0FCLUtweExicld2S2VUa2ZKTmdDLU1VSXZKdVlnUEY3YW5tMU9raU0yTk91VW1wbnVkakFtRHcyQmJKVmdrWGhzVlN2dXE1TVlmRlV5bmQ2UW9EN1NSUzFz?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-16T23:28:24.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "유엔총회, 북한인권결의안을 투표로 채택"
+  },
+  {
+   "id": "유엔총회북한인권결의안채택美기권에11년만에표결",
+   "title": "유엔총회, 북한인권결의안 채택…美 기권에 11년 만에 표결",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50ZXc0eXVCQXNnc2ZUQmJKbjRsUXdoWTBleFJya0NHc0lHN25YMVNqVGsxTWQ0SDRjTnlkZms3VDZQbkc1VlVYSjN5UTdIS1gtNEhYWW02bzJ3Tk1nelItSEVxUlZUeDRlZDJrYzNITlg?oc=5",
+   "source": "신아일보",
+   "country": "KR",
+   "published": "2026-12-16T23:27:36.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔총회, 북한인권결의안 채택…美 기권에 11년 만에 표결"
+  },
+  {
+   "id": "트럼프시진핑과북한문제아주짧게논의주요의제아니었다",
+   "title": "트럼프 “시진핑과 북한 문제 아주 짧게 논의…주요 의제 아니었다”",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrQXprRFZVQ1o1Q19JQTZlcmtQZmNPQmNxMHNvX0l0M3VNYm9mMFZ6M0UyeFFYcU0wczBJaGFhbXZFRm8ta0J6UjlXZEJDMjhYY3dvZUp5akRPQ0NGVkU2QTJfc29Xb1AxYmR3U1BLQQ?oc=5",
+   "source": "한겨레",
+   "country": "KR",
+   "published": "2026-12-16T23:27:00.000Z",
+   "fields": [],
+   "summary": "트럼프 “시진핑과 북한 문제 아주 짧게 논의…주요 의제 아니었다”"
+  },
+  {
+   "id": "유엔총회북한인권결의안표결로채택美는기권",
+   "title": "유엔총회, 북한 인권 결의안 표결로 채택… 美는 기권",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGEzcDRnd2lSUHBqWDlrNkRGeTRVN0FoWERmZkZSNjFMTFhiYXppLV9MSWk5bDhwdF9OTEk2MDluN3V4eWg2enBPeml2d1RTcEFPUENoVW5nTkNGUXY5UWVpTVlrSkh5Y3pWTjdSc1lESXNTVEVZR2pyQzlOcXFRN2Y2U0lWNEhEaURSR2RNQmF3QQ?oc=5",
+   "source": "조선일보",
+   "country": "KR",
+   "published": "2026-12-16T23:26:00.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔총회, 북한 인권 결의안 표결로 채택… 美는 기권"
+  },
+  {
+   "id": "国連総会北朝鮮人権決議案を採決で採択米国は棄権",
+   "title": "国連総会、北朝鮮人権決議案を採決で採択…米国は棄権",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVV4cFQ1ank4emtUNXM0VkFWNFE0bm9pSWlGWXpkcVJDVWFKaVdrbFp1MXNtU2xzRndyekY4b2pjTkFWbUVnUUNMcjBhSHJnWTNuY19yR3pTUFNLanZTcU5XNWpvUFhrbGtIQWJuVXl0TW1mRm04M2trN1FLVS1BMnFvaE5HZ0lWVFAyeEx3?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-12-16T23:26:00.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔 총회, 북한 인권 결의안을 채결로 채택… 미국은 기권"
+  },
+  {
+   "id": "종합봉사소에진열된소주반기는북한노인",
+   "title": "종합봉사소에 진열된 소주 반기는 북한 노인",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RVVRDRFhJazZ2ekxvZE8tdTFGYTVBeUhzZmV2M3dXbl84ZUREaWhaYUltdUZPM2lEVWtEMnQzNnRlOWNXUk9vWG9vdw?oc=5",
+   "source": "뉴스1",
+   "country": "KR",
+   "published": "2026-12-16T23:25:52.000Z",
+   "fields": [],
+   "summary": "종합봉사소에 진열된 소주 반기는 북한 노인"
+  },
+  {
+   "id": "whyisottowarmbierinthenewsacourtgavehisfamily327millionmoreinnorthkorealinkedmon",
+   "title": "Why is Otto Warmbier in the news? A court gave his family $3.27 million more in North Korea-linked money",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56d0N3dVk4Z0RrOE1rcXJiODhSNDZyLUpIcGFhT0VUYnlqemZYREVnR01feVp3QmpiVjBCTTljSldibGx1bGlOOC0yV1h2N2w5NDhv?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "country": "US",
+   "published": "2026-12-16T23:24:19.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "오토 웜비어가 뉴스에 나오는 이유는 무엇입니까? 법원, 그의 가족에게 북한 관련 자금 327만 달러 추가 지급"
+  },
+  {
+   "id": "트럼프시진핑과북한문제논의주요주제는아냐",
+   "title": "트럼프 “시진핑과 북한 문제 논의…주요 주제는 아냐”",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wZkFob19qQ0lNdkdIb2NRcS1yQlN0RTh3bUVxaUc0TGlBNU9lbUp3RjVpVTNZcVNLaVh4ckV1TDlsVVFqeVNHSHJsMndJdWZEQU9iR1hFTjJFVFhKRTdJdFc5YUlkZWM?oc=5",
+   "source": "강원도민일보",
+   "country": "KR",
+   "published": "2026-12-16T23:14:31.000Z",
+   "fields": [],
+   "summary": "트럼프 “시진핑과 북한 문제 논의…주요 주제는 아냐”"
+  },
+  {
+   "id": "김정은6일연속공개행보군수공장현지지도",
+   "title": "김정은 6일 연속 공개 행보… 군수 공장 현지 지도",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNHpCdXZzdDZjNW5kMGFkNzB4SkVJLWZSQlJ5TGVnMVFmc3ptel9Jb1NPN2VoNDd6XzBmbVFKZS1uXzFmalY4TzNkemJxbmZDQTh2VUctazRhNVRJTUg5YkxCYUJWcHAtVnFzT29iNmNfMGduc1E1UlJnUDh3U3ZjQ1BQaUtfS0RhTXc?oc=5",
+   "source": "조선일보",
+   "country": "KR",
+   "published": "2026-12-16T23:14:00.000Z",
+   "fields": [
+    "politics",
+    "economy"
+   ],
+   "summary": "김정은 6일 연속 공개 행보… 군수 공장 현지 지도"
+  },
+  {
+   "id": "金正恩氏6日連続で公開活動軍需工場を現地指導",
+   "title": "金正恩氏、6日連続で公開活動…軍需工場を現地指導",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX3ptcU5MY3lPMXE4aHVsblE3NUNXQjRYajloUUhxVlVqdjhpSDVWR0NyMFdTMVJRQnd0S0ZSVmdSR3M2ejEtdC1DN05mWDZQUVdxSnI3b1oxNHZpeHBOWG5DWGRNdnljZ2hzdklBVExJRTZsNUFKMEVfMGdQWmhEN19oS3Zhdw?oc=5",
+   "source": "조선일보",
+   "country": "JP",
+   "published": "2026-12-16T23:14:00.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은 씨, 6일 연속 공개활동… 군수공장 현지지도"
+  },
+  {
+   "id": "米中首脳北朝鮮問題を短時間協議トランプ氏明かす",
+   "title": "米中首脳、北朝鮮問題を短時間協議　トランプ氏明かす",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS3JDRVQwSUlaM3U0djBDQWpxMUZCRWRPekhBaDJFUm1FWk1oNlFodzYwU0V1UHFEQjRUeVpBaGxrZXpLZ1BSTUlfLXJxMjZLeXRqWkhMWV9pMGVmaGVfVGdYeWhKenhmVmswaDJyWlVuWEhlaGdZQWhaYnFpSC0xX0oyME9RMmJY0gGcAUFVX3lxTE5qOE5iZWFwVFlnNTVldkFKdzQ5LXkzNjd4aGRzMVd6ZkZRcE1XdlV1Ni1WLUFzb2wzQ1hkOG9iV2pDU2hVQkpPSEJsMlRwOVJ4eUFIQTN0RTZqdUNhNW5aWUdUQ05NUmIweVB3ektMS0FITFlnWGxEQWY1QlB0WEJQNnhpTEZpSjI4Z2dHZjNfaDhReVJIakJpUVZ0MA?oc=5",
+   "source": "Chosunbiz",
+   "country": "JP",
+   "published": "2026-12-16T23:14:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "미·중 정상, 북한 문제를 단시간 협의 트럼프씨 밝힌다"
+  },
+  {
+   "id": "3시간미중정상회담서北도거론트럼프아주짧게논의",
+   "title": "3시간 미·중 정상회담서 北도 거론… 트럼프 “아주 짧게 논의”",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa0h6d2FKNDJmRU1kS2FqU01rTXM5ckx0N2xzOWpqLTRvUjExbEZ3b3ZQeEVzVGdIeV82MzNOMWpfaDk5S2ZoM2ZiMGI5SkJ5SlJnRHJNZlp0Tm9RV3VoMTE5aXd6SmNLQUdlSnV5U0gyb1lTVlM0TGd0b1hXNjVfdzVBODViODB2amJseHc3RXdiLUhVWUpHRUdreXNyZ9IBsgFBVV95cUxPa0J1V0Z5ZjdkNGUtRnp6enVEX2hxNS1SQkNhTGhQOFlZSWhUXzBxVTZZb1FoOFhneE9raDMxMWxRZXZtUVA5RTRSYzNRN1h5UGI5T0pfbXlNaHNUbU1OWHZidklNT2piTWY0R0d0Q3BjOTlON2h1bjY5eEdUdXVLamtkQjlSdzAzaDNMZnRfNEgyRW5LVTNJWTl6bFF4MFJLOG5CMUlWYnMwVlk2N1p5X0N3?oc=5",
+   "source": "Chosunbiz",
+   "country": "KR",
+   "published": "2026-12-16T23:13:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "3시간 미·중 정상회담서 北도 거론… 트럼프 “아주 짧게 논의”"
+  },
+  {
+   "id": "trumpsaysheandxibrieflydiscussednorthkoreaatsummit",
+   "title": "Trump says he and Xi briefly discussed North Korea at summit",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmxKRC1TZ3piUUtPLWVTc3FITGZNamRmalMtNUVOdG1pM3M2ZTk0WGNRdmZwNkl3cFN2Wk1TSHp5MjB2b2g3STd2OGRrb0owLUdxbEh4TldRTk5xZVZxYl9odFdFSDNjU241WXRlazhram5SYS04ZFJKb0VtUnR1cTB4UmdqMGU30gGcAUFVX3lxTFA1Tml6bGJOQTZrbzZIRG5vZUpiN1RBaWw3Z3RzT1BuRHpTaXdWY2ZBb1NxbnYwSjRxcWJKOXlPakYzYzBBYVFIYi1fVGx4OHRScGEtS1pZZEoyUE1uejVZVC1wX0FKZ2FhbExzYTBtSFROcjEwWkJibGFyVTUzV1lqRFJQNEhEaFBrUERZenB4elp5UUkzenFIUklQMg?oc=5",
+   "source": "Chosunbiz",
+   "country": "US",
+   "published": "2026-12-16T23:13:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프 \"시진핑과 정상회담에서 북한에 대해 간략히 논의했다\""
+  },
+  {
+   "id": "유엔북한인권결의안22년연속채택미국은기권에표결도요구",
+   "title": "유엔, 북한인권결의안 22년 연속 채택…미국은 기권에 표결도 요구",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUIzejBfZDA5M2gwYjZFZVBPTlhZM3k0ZWJOQ0FXUDc3bXRzRmpaV1FVQ040b3hYaGdYZkNVeFU0a2g4VkNJenFsLXBZX2hBdDVfWmdwak1lNjNvU3QwallQTWk1M3BxSVNUcFNIU1ZFSEoyRzRXaTJBYXBSQlVXdjl3?oc=5",
+   "source": "한겨레",
+   "country": "KR",
+   "published": "2026-12-16T23:12:00.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔, 북한인권결의안 22년 연속 채택…미국은 기권에 표결도 요구"
+  },
+  {
+   "id": "북한지목에도굳건한트럼프대화고집하는이유보니",
+   "title": "‘북한 지목’에도 굳건한 트럼프…대화 고집하는 이유 보니",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2OG1kMEROa3dWSGZMOTgxN2J4NTZlcTdqYk5ZcnJtbkhiZmtXU1huSXRhcWRsLXhNWXV2cHo2SUlxazRlaGxCT092cHNoYWdSdU1kZ3c5T2N1b0xRRUozMDVmSkUyX012Ync?oc=5",
+   "source": "JTBC",
+   "country": "KR",
+   "published": "2026-12-16T23:11:48.000Z",
+   "fields": [],
+   "summary": "‘북한 지목’에도 굳건한 트럼프…대화 고집하는 이유 보니"
+  },
+  {
+   "id": "트럼프시주석과ai안전장치이란젠슨황논의북한은간략히",
+   "title": "트럼프 \"시 주석과 AI 안전장치·이란·젠슨 황 논의…북한은 간략히\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yZk9tWjVCWGNodEJuVWtIemV3clhUb3RzUzFnSThhdUdzbzVycUszVUVRX3BUMF95bENWbm5zdDRTaEZtV0xTSUlUVVE0UzVFOWlybnp1R25rSHl6?oc=5",
+   "source": "뉴스핌",
+   "country": "KR",
+   "published": "2026-12-16T23:10:00.000Z",
+   "fields": [],
+   "summary": "트럼프 \"시 주석과 AI 안전장치·이란·젠슨 황 논의…북한은 간략히\""
+  },
+  {
+   "id": "北서해상미사일발사내용언급안해",
+   "title": "北, 서해상 미사일 발사 내용 언급 안해",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EUC02WjBTMXVDVEFOb0JlcS1XVXNPVWZNNmFrNEN0Tjc4dkxUbVlvMExoeG5mdE44LXQtVEZfalhXSnQ3aXdDUzJZNXI4ZHlObXdIRWJBQXBHMmhuQjNzU0VKd0pqYzhKRDRn?oc=5",
+   "source": "SPN 서울평양뉴스",
+   "country": "KR",
+   "published": "2026-12-16T23:08:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "北, 서해상 미사일 발사 내용 언급 안해"
+  },
+  {
+   "id": "북한서해상으로미상발사체발사핵전력강화선언다음날무력시위",
+   "title": "북한, 서해상으로 미상 발사체 발사…핵전력 강화 선언 다음 날 무력시위",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QNXZCbk14bG5QV3B1blN0X0t6NDNJazFtVWIxeWVZai1GTVNYVWt2SDVXZ25ZckF1cjNDanoyZms0bzRsVkJybDk1bEFaUklLeEtHQV92TWtDUVRwa2QxUGpKRVEzSkUtbUlQeA?oc=5",
+   "source": "파이낸스투데이",
+   "country": "KR",
+   "published": "2026-12-16T23:07:53.000Z",
+   "fields": [],
+   "summary": "북한, 서해상으로 미상 발사체 발사…핵전력 강화 선언 다음 날 무력시위"
+  },
+  {
+   "id": "트럼프g20회동서시진핑과북한문제논의상보",
+   "title": "트럼프, G20 회동서 시진핑과 북한 문제 논의(상보)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5weUU5VGF5RWRrUzh4c1FYYlhSNVBTbWRVOW5lc0l5SS1RaDMyX1RSei0tLUdTWmpQWTEzQmlfM3ZmZjVWeHgwV3ZDX3VUWWRFYWowRmJrOTBFR1E3RFFIUA?oc=5",
+   "source": "아시아경제",
+   "country": "KR",
+   "published": "2026-12-16T23:05:48.000Z",
+   "fields": [],
+   "summary": "트럼프, G20 회동서 시진핑과 북한 문제 논의(상보)"
+  },
+  {
+   "id": "trumpxidiscussnorthkoreaatg20meetingupdated",
+   "title": "Trump, Xi Discuss North Korea at G20 Meeting (Updated)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhMG14U2xCMEI5XzVVNG5nY20zSjk3MWp4bkhicHhUSWU1VHRxOGZ4VkNyc3dfYjl4UDRnLUt1NHRkdHlpSlB1TzRPRm9rN1dNVW5yZ1BKdDRBV3I2T1pzU0xjYTM?oc=5",
+   "source": "아시아경제",
+   "country": "US",
+   "published": "2026-12-16T23:05:48.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프-시, G20 회의에서 북한 논의 (업데이트)"
+  },
+  {
+   "id": "trump在g20会晤中与习近平讨论朝鲜问题更新",
+   "title": "Trump在G20会晤中与习近平讨论朝鲜问题（更新）",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ySnVuV2ZTLXpRUGtwcE03NjJUYzMxV1BlWGExSXVaOUVoQlM1TFVYV1BwNzB3bm1xSFIxYlB5MzZCeHIzYnJiakNSQkZ6Yk9mbUF5akJxQVFrMG9FZFlfWnhPeHk?oc=5",
+   "source": "아시아경제",
+   "country": "CN",
+   "published": "2026-12-16T23:05:48.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프, G20 회의에서 시진핑과 북한 논의 (업데이트)"
+  },
+  {
+   "id": "속보트럼프시주석과북한문제매우짧게대화최첨단반도체아니면기꺼이中에판매",
+   "title": "[속보] 트럼프 \"시 주석과 북한 문제 매우 짧게 대화…최첨단 반도체 아니면 기꺼이 中에 판매\"",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoVEVpTlBNcE1Nd2QxM1pmOHowckE3YlNhbE1SSWhMdWxsZjZMeGwwYjBUZDlkdEZTMlA3dHI2bmM1OGFVaXM1ZWF2YURlajJ3emlfNHk2US0xQW9yNVV3RGZFbVppWUFScldB?oc=5",
+   "source": "프레시안",
+   "country": "KR",
+   "published": "2026-12-16T23:05:29.000Z",
+   "fields": [],
+   "summary": "[속보] 트럼프 \"시 주석과 북한 문제 매우 짧게 대화…최첨단 반도체 아니면 기꺼이 中에 판매\""
+  },
+  {
+   "id": "트럼프시진핑과북한문제논의했지만비중작아반도체이란집중",
+   "title": "트럼프 \"시진핑과 북한 문제 논의했지만 비중 작아\" … 반도체·이란 집중",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aSUUwcVVibDZJelh1OF9XSjNtbmlnaHhkNTdJZGhnVzJzbGxUa3pZQ2RLekZWNXAxTmxfNjFRM1R4bW1FOVJPejR1QWt1djlYdzg1V2loNzU4b1Z3dktpWHN3ZURMVEMxRm91OWlIdURBcFEyMlA3a3JsRdIBgAFBVV95cUxQeVowTnc4OUcteGdWTEVacnVlT0FYbzVEUVVOWWhvajVVMnhmOFpkajNBQnhpYkx5dWhiSkRMREZRZkhTdk51Q1F0RjNaZUkyVHlwMFFuMmd2UnBhUERsNUVsWkxRRHI4RGcwYy1KTms1ZDgwSnUyaVlaQmJSV2V0Yw?oc=5",
+   "source": "뉴데일리",
+   "country": "KR",
+   "published": "2026-12-16T23:05:18.000Z",
+   "fields": [],
+   "summary": "트럼프 \"시진핑과 북한 문제 논의했지만 비중 작아\" … 반도체·이란 집중"
+  },
+  {
+   "id": "트럼프시진핑과북한문제논의대화비중크지않았다",
+   "title": "트럼프 \"시진핑과 북한 문제 논의…대화 비중 크지 않았다\"",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sUVdjS3VpSVBadGJ5VGRTLU1qcFFmQnRSRHZxV1ZXa0psZUF2U3R6NU53cGpkcEJVZ25kM25JVGhGZm5RUGJESkFFQU1TZ3RlTVdEcVNiaXlYZmZ5SUhUZEJMOFJTZGU3?oc=5",
+   "source": "한국NGO신문",
+   "country": "KR",
+   "published": "2026-12-16T23:04:56.000Z",
+   "fields": [],
+   "summary": "트럼프 \"시진핑과 북한 문제 논의…대화 비중 크지 않았다\""
+  },
+  {
+   "id": "트럼프미중만찬서북한문제간략히논의",
+   "title": "트럼프 \"미중 만찬서 북한 문제 간략히 논의\"",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QZjJkNW9vbGpqS2JTdHVqLWpvZjJRalFFTmpNdjhPX1kzRXRER1dzcUppMkZETE5BWVA1RFRTbWZENkZXMTFwbTF5UlFHSU45UTBlMVNNT3FmZ0ZlZlNPOUZuVlZlOXc?oc=5",
+   "source": "연합뉴스TV",
+   "country": "KR",
+   "published": "2026-12-16T23:03:00.000Z",
+   "fields": [],
+   "summary": "트럼프 \"미중 만찬서 북한 문제 간략히 논의\""
+  },
+  {
+   "id": "北김정일15주기맞아각국인사꽃바구니청년여성단체모임개최",
+   "title": "北, 김정일 15주기 맞아 각국 인사 꽃바구니...청년·여성 단체 모임 개최",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PNG9RbmVYMlRWYjJpUGZTbzRDMkE2cXVjN0F3T1hFQ0txdEF0Ni1BS3FsVTZSZWlnaVVUZzViNVI5X1NWVXItY3d3czdMZXB4TUFLazhFaHFQTmxFTHlUQWY0VVhrZHlUQTRR?oc=5",
+   "source": "SPN 서울평양뉴스",
+   "country": "KR",
+   "published": "2026-12-16T23:01:20.000Z",
+   "fields": [
+    "women",
+    "youth"
+   ],
+   "summary": "北, 김정일 15주기 맞아 각국 인사 꽃바구니...청년·여성 단체 모임 개최"
+  },
+  {
+   "id": "北朝鮮6日ぶり西海に弾道ミサイル発射米中の韓半島問題協議に存在感誇示中央日報日本語版",
+   "title": "北朝鮮、6日ぶり西海に弾道ミサイル発射…米中の韓半島問題協議に存在感誇示（中央日報日本語版）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54RlB3SFBkQUNSQ19pZDlJSk9EMkFodnhVb2ZqQWJZTFhRZk83NmpiT2VxejFaN01PN1hMdjJsNFFkV1BpeDZyT2pTNU12cThqOThQMW0zcjljNzFuRXdRU2VRWGs1d2VCbFlHaDdBZ1BYSFJhTEFuU0RtWlNxM2c?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-16T23:00:41.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 6일 만에 서해에 탄도미사일 발사… 미·중의 한반도 문제 협의에 존재감 과시(중앙일보 일본어판)"
+  },
+  {
+   "id": "breakingtrumpdiscussednorthkoreawithxijinpingreuters",
+   "title": "[Breaking] Trump: “Discussed North Korea With Xi Jinping” (Reuters)",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0SldRQ1Y3dTNmLTNXdzNKM2loX1hSVzJoOFpWY1BMS3RGVFpUWnNjSmJZM2R1SDIzRTJacnZyRmFFZHZZN3d1Z1dKd1dhOXc?oc=5",
+   "source": "매일경제",
+   "country": "US",
+   "published": "2026-12-16T22:56:03.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "[속보] 트럼프: “시진핑과 북한 논의했다”(로이터)"
+  },
+  {
+   "id": "트럼프시진핑과북한문제아주짧게언급반도체이란이핵심",
+   "title": "트럼프 \"시진핑과 북한 문제 아주 짧게 언급...반도체·이란이 핵심\"",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40eDhudTBfQjczMFhFcUdlWXN4QzEzSHJRYWg4cHdORjAtTjU0bDB6a3lYU2FzY25MbU93UTFfU1Y4TnIzMnZ4YUgxcEM4cVFXYnV1OWFIWk9pakdqRVVhWWtiamJreUY5QlhBUkJjdWgtV25nbkE?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "published": "2026-12-16T22:55:00.000Z",
+   "fields": [],
+   "summary": "트럼프 \"시진핑과 북한 문제 아주 짧게 언급...반도체·이란이 핵심\""
+  },
+  {
+   "id": "속보트럼프시진핑과북한문제아주짧게언급반도체이란이핵심",
+   "title": "[속보] 트럼프 \"시진핑과 북한 문제 아주 짧게 언급...반도체·이란이 핵심\"",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YZjhkdzFEUmlxaVp2R2lLUC1RaVQ5dkEyV0NiY2hZSlJCRnhUMVZLbXRpZ1ZRQ1N4dzVuQVVkZExCOVVYbFFiR2hVSGFKNHFmbHdGRnVzcjVUeVVhX3Jjc1RBSlJKMkZ6V2dKUlV1Yw?oc=5",
+   "source": "YTN",
+   "country": "KR",
+   "published": "2026-12-16T22:55:00.000Z",
+   "fields": [],
+   "summary": "[속보] 트럼프 \"시진핑과 북한 문제 아주 짧게 언급...반도체·이란이 핵심\""
+  },
+  {
+   "id": "속보트럼프시진핑과북한논의했지만주요주제아니었다",
+   "title": "[속보] 트럼프 “시진핑과 북한 논의했지만 주요 주제 아니었다”",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeVJad1FWV0llVzJkaGprd3pneUhRZ3puOUNDbVJzMFlscnFkZkxGcldaSTFtSVNDN1RsSGxMRXFRNzlsU3J2M0M1aVJWTXd6TjIyb3NOY0xFa3oyUGdhMThCRDRuS2xPWUNnYjVOY0hCUDhmRG5fSDJlOVNfZVpTM29GNURTQQ?oc=5",
+   "source": "서울신문",
+   "country": "KR",
+   "published": "2026-12-16T22:54:30.000Z",
+   "fields": [],
+   "summary": "[속보] 트럼프 “시진핑과 북한 논의했지만 주요 주제 아니었다”"
+  },
+  {
+   "id": "trumpsayshediscussednorthkoreawithxijinping",
+   "title": "Trump Says He Discussed North Korea With Xi Jinping",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnQVdVWXV2UXpwLUE0bHVCUDdQOEJGTzZoTm9KUEpNSVJKdWdtSUlSSUxnanBrUzRUaGh4UWFCUXZsaWhrUXc4cHdJZUhaQzZaQzFvRUxXbHV0bkFvTXhOckxrX3lsdw?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "US",
+   "published": "2026-12-16T22:54:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프 \"시진핑과 북한 논의했다\""
+  },
+  {
+   "id": "속보트럼프시진핑과북한논의했다로이터",
+   "title": "[속보] 트럼프 \"시진핑과 북한 논의했다\" 〈로이터〉",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNakZhNUI2OVlZOGlvek5Zbk1sTnR3Y1ZkSHJ0R0p0Mk8wWUlEUFM4YUdZVU05T3FESzZPZ1hhemlNaE1WWDhUMldvYXkxajk3VHg0aGVmekZJNnh5NENKNTl0T3kzM3lvRFNaT3JRdEpjdzBRSllPZklJanhwNkZfUVNCeVVIZw?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "KR",
+   "published": "2026-12-16T22:53:35.000Z",
+   "fields": [],
+   "summary": "[속보] 트럼프 \"시진핑과 북한 논의했다\" 〈로이터〉"
+  },
+  {
+   "id": "김정은주요군수공장찾아특별히중시한무기생산훌륭히수행",
+   "title": "김정은, 주요 군수공장 찾아 \"특별히 중시한 무기 생산 훌륭히 수행\"",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rTDQweHRtUHpIczB3bUNXWmhSTlBEMTFTbUZ5RHloZUpseG5NM3ZzSXNLaEJFMjdtVlVuUEwzUkNxbFQzMkFwalNya3F2R3VpN0tRVlpqVGJkOFBn?oc=5",
+   "source": "뉴스핌",
+   "country": "KR",
+   "published": "2026-12-16T22:53:00.000Z",
+   "fields": [
+    "politics",
+    "security",
+    "economy"
+   ],
+   "summary": "김정은, 주요 군수공장 찾아 \"특별히 중시한 무기 생산 훌륭히 수행\""
+  },
+  {
+   "id": "北대안봉산등5개시군구역경공업공장종합봉사소일제히준공",
+   "title": "北, 대안·봉산 등 5개 시·군·구역 경공업공장·종합봉사소 일제히 준공",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTVpmMWlxRXVYSExaRTFJVzJwMFlQb21pbjdpYTZxSkxRNDZNLVRrbFo1YnBES3RBbGV4c21UVk9IZVRWQWJNUVgzU0ltaTBFVDZJQ3o2X1RaNWlZRmxqdDBYTVNuOW40RF9v?oc=5",
+   "source": "SPN 서울평양뉴스",
+   "country": "KR",
+   "published": "2026-12-16T22:52:03.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "北, 대안·봉산 등 5개 시·군·구역 경공업공장·종합봉사소 일제히 준공"
+  },
+  {
+   "id": "트럼프시진핑과북한문제짧게논의반도체이란이주된의제",
+   "title": "트럼프 “시진핑과 북한 문제 짧게 논의…반도체·이란이 주된 의제”",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WTHpSTXFhclVzamw3dkVsTlprUnliN3UtQjV1Y2oxREFjWUxIMzdURTZwX1IxbEFiMGNRQnBaUGh0a0Q4WnBuREpQTDVOZXI0WmpvLTRldmhDeGs?oc=5",
+   "source": "KBS 뉴스",
+   "country": "KR",
+   "published": "2026-12-16T22:51:00.000Z",
+   "fields": [],
+   "summary": "트럼프 “시진핑과 북한 문제 짧게 논의…반도체·이란이 주된 의제”"
+  },
+  {
+   "id": "unadoptsnkoreanhumanrightsresolutionin1stvotesince2015usabstains",
+   "title": "UN adopts N. Korean human rights resolution in 1st vote since 2015; US abstains",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa0ljXy1OM242NjNGNmxsNmZTSHMwV2phb1lDcFhsWl9OTnNoa3NDVGlfS1B6TDBJRFFZUE9NS3dqU0Q1aDZ6b2dGaVN3N1FBSmhsRkk5TWh5OWswQTk4dkJCaFAyWUxBX2pXdXpJTGtOQnJfeEkxcHVEa1dyRjNnZ3pmQ29lTVhveFNlMUxQa0I4bWx3a0x6MUlXOEczV091TS1SbFpWd2dfbThYN0taV3o4bi1nWmUwMFhkYm1BRzZQRXRSWTYyRXhIbWRnRktlaWRqcGlwX0jSAd4BQVVfeXFMTmk5bHZyclNDMlFyUHlvZWRkX3FvTWtCazhjNXFMTWFOQzR3VHJNTk5BYUZYMXpqd0FOVkxVTGpXeHJwa1FsbTN2UUpxR1pPZ25tclliaDd6R1pkdUtnYlhMeW1iVDFMQVFDOGJOWjRjcGJ4MHM0MkFYQ0dFR014RmkwUG1hcUp1dDY4aGxSdXl0TkpmaTJxVFVVVlRHb0RGemhVOFFoLU1Xb2Y0cE1DZlp2dlE0UGlXUXpGUzFCNlNTT1hXTDcwcWI0UVNEb2pKYnhXZ1oyZ1VnRXA4S21n?oc=5",
+   "source": "The Korea Times",
+   "country": "US",
+   "published": "2026-12-16T22:51:00.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "유엔, 2015년 이후 첫 표결로 북한인권결의안 채택. 미국은 기권"
+  },
+  {
+   "id": "트럼프시진핑과만찬서북한간략논의큰주제는아니었다",
+   "title": "트럼프 \"시진핑과 만찬서 북한 간략 논의…큰 주제는 아니었다\"",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaEV5VWcwMk0wZV96MFJLRzNNWmtQRVZZd2VTREl6bElJTHU4M3dCYnBlZUpLRi1ZREw4QjRiZ1JyTV9uUzlNczEyUjdXc0VZY3pzNmVZZHkwVW0tYVgyWmpjaTNUZzRSdVNBMWNxbDJNQUtnOXZ0RkgxNDFGNFpYaUcwWHM1akR1anRiVzBTLVBhNmpq?oc=5",
+   "source": "연합뉴스",
+   "country": "KR",
+   "published": "2026-12-16T22:50:39.000Z",
+   "fields": [],
+   "summary": "트럼프 \"시진핑과 만찬서 북한 간략 논의…큰 주제는 아니었다\""
+  },
+  {
+   "id": "un북한인권결의22년연속채택美기권으로11년만에표결",
+   "title": "UN, 북한인권결의 22년 연속 채택 … 美 기권으로 11년 만에 표결",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Bc1VGSl84dUxkZkd6X2NoVlUyVUZpWVpXclhXZk5FWFItTmRkMzNCaXJXeF8zQzdMSkEzRWZaNjFwdHIwbXYyY2daUFhBZkgwNXlSUVhpOVlXcmpnak5EaExzdUhVZkpLNkh2dnhMTzBIalpFVlMwRGVqWdIBgAFBVV95cUxNeEJxRlh1b08tRDN2LUdLZklqa2I5N2t3X2hJMy1sTjlJZ2c0TFE3NDBKbG1KV3BqcHZJQm5DZXdGN0J2b3ozTXB3WXhFcFpjWkNuWkUwamZ3ckU2blNXQVZ4VlZiN0JUTFJoRzBJZHZHajI3S3VaU2N1T0U0Yzd0Ng?oc=5",
+   "source": "뉴데일리",
+   "country": "KR",
+   "published": "2026-12-16T22:47:12.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "UN, 북한인권결의 22년 연속 채택 … 美 기권으로 11년 만에 표결"
+  },
+  {
+   "id": "속보트럼프시진핑과북한문제논의",
+   "title": "[속보]트럼프 \"시진핑과 북한 문제 논의\"",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZno5NnMwTERTT2x3V2d0REZRS2piM0lXRUh3S2Q1WTBDZ19IZXlWekE4cDdGVjhJbHN0Rlh0eWhFN0ZqTFFQcksta2ZXa1NadWJzamc2M0xyS2JDZGdmeNIBeEFVX3lxTFBSejh6WkhiTnR6U2VHMmk0MTZnOTQ0YUphTVo4NDhXX28wSk1fQ3NubkNMbUlNdk8yYkppQ1F5akRBQnM3bF9COEduWkFXYXBzdEdqdjBlRjNMTkZxNWwtcmRBQjBJSkRfbnRGRG9HUm8tYUtuVXlXbA?oc=5",
+   "source": "뉴시스",
+   "country": "KR",
+   "published": "2026-12-16T22:45:50.000Z",
+   "fields": [],
+   "summary": "[속보]트럼프 \"시진핑과 북한 문제 논의\""
+  },
+  {
+   "id": "拉致問題解決に向けた都条例可決若い世代への啓発活動を実施quebeeキュエビー",
+   "title": "拉致問題解決に向けた都条例可決 若い世代への啓発活動を実施 – Quebee キュエビー",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42OVBlb3lUS3lGMjVINDZuVHRZQkFXV3VkTTEzT3dDcXMtWTlGSkZJT1FQamRFSTFlTnBvNnZYTHE3a3RSRzB3eDhCcm1pN0hUZGo2MzBOT2Q?oc=5",
+   "source": "QAB 琉球朝日放送",
+   "country": "JP",
+   "published": "2026-12-16T22:45:05.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "납치 문제 해결을 위한 도조례 가결 젊은 세대에 대한 계발 활동 실시 – Quebee 큐에비"
+  },
+  {
+   "id": "chinaposeslessofacyberthreattocanadathanrussiairannorthkoreapmcarney",
+   "title": "China poses less of a cyber threat to Canada than Russia, Iran, North Korea: PM Carney",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUtOMlV2TzVuQjFMLU44eTE4MzlwQUVIaDZQcW0yQVlVdWtJTUpXdkZJZFlTYVJPMlhUM012OHBUM282WlU0eEJCMGcyal9CUGs4d2I4SGx0T2M0YjJKR3hNWGdxejlKSzAwZUZDX2xTaE9Pa0RnOXZfdFVEaTV5VHQ2UndBYW1tU2ZFdlJSYkxRQThDeXZpSGZqeTVXUVk3c0drb2FSR2lMaGJrWmtDRXhyQUl2N20wcEZMaXFUY21mQQ?oc=5",
+   "source": "CTV News",
+   "country": "US",
+   "published": "2026-12-16T22:44:14.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "중국은 러시아, 이란, 북한보다 캐나다에 대한 사이버 위협이 덜합니다: PM Carney"
+  },
+  {
+   "id": "속보트럼프시진핑과북한논의했다",
+   "title": "[속보] 트럼프 \"시진핑과 북한 논의했다\"",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14UHZlajhBTzQ5ei16WFRYOWVjMW1oWFZBUFRzTTBFYUtjQ1U4N00zc3VGWkRoOG1MZzZ3R0lET1ROZHpWQzEzcmhLTnZnalNoVndVWA?oc=5",
+   "source": "이투데이",
+   "country": "KR",
+   "published": "2026-12-16T22:44:00.000Z",
+   "fields": [],
+   "summary": "[속보] 트럼프 \"시진핑과 북한 논의했다\""
+  },
+  {
+   "id": "快讯唐纳德特朗普与习近平讨论了朝鲜",
+   "title": "[快讯] 唐纳德·特朗普：“与习近平讨论了朝鲜”",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTdVpqT3JCaFF4Tzl6Xzd4MTkyRmZqRmVjTEdNbDRzeVFZekJiSllfMHB4TWhkWVRaTzBZdW4yeXZJcUNQcEJFbUZ1NUVCUUE?oc=5",
+   "source": "매일경제",
+   "country": "CN",
+   "published": "2026-12-16T22:43:33.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "[플래시] 도널드 트럼프: “시진핑과 북한 논의했다”"
+  },
+  {
+   "id": "속보트럼프시진핑과북한간략히논의했다",
+   "title": "[속보] 트럼프 \"시진핑과 북한 간략히 논의했다\"",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45VmVRTVp3Rk5LSHcxNnUzckloYlc0R0hrU0hhWlhXUkFISnVWcEd2V2drRUJodnFGREZIVmhsRUdWT29HR3l3anVZQ2JpQnBFVGwwYXU3RkJINFBEZ2VHVFY3ak1Xci0zNVBXa2dWbXkxeHNw?oc=5",
+   "source": "부산일보",
+   "country": "KR",
+   "published": "2026-12-16T22:42:35.000Z",
+   "fields": [],
+   "summary": "[속보] 트럼프 \"시진핑과 북한 간략히 논의했다\""
+  },
+  {
+   "id": "트럼프시진핑과북한문제아주짧게논의ai이란이중심",
+   "title": "트럼프 \"시진핑과 북한 문제 아주 짧게 논의\"…AI·이란이 중심",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaWFqR3hqQV9FenBMSVVSRmtwTTNsa1BRSEszd2xPTkxYQ2VvUEg1eXpTTk41aFRwYlktYkRIRDJaTHY1QjVjX1lFcmlyOEVXLTVrSDQ2dWZhRkVNRFhzYXUwVXdaNjJGd2tjdk1hcXZkR2dxSlB3bGxDUlMybkprcA?oc=5",
+   "source": "이데일리",
+   "country": "KR",
+   "published": "2026-12-16T22:41:42.000Z",
+   "fields": [],
+   "summary": "트럼프 \"시진핑과 북한 문제 아주 짧게 논의\"…AI·이란이 중심"
+  },
+  {
+   "id": "트럼프시진핑과북한논의했다",
+   "title": "트럼프 \"시진핑과 북한 논의했다\"",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xWVNRM2cydm5iTmN6SmJ0c3RCQjJ1ZURrbnlUOF9GUDdqOXVhdW42TmUwaXl4X3Y1blNwcS1RMmtDTnJFZmNxbHh3T2l6Q2dMNks0TkhkaVpXLWEwVjBaRWpWZi1ZUURoNENNVzJWVzJrZzg?oc=5",
+   "source": "마켓인",
+   "country": "KR",
+   "published": "2026-12-16T22:41:42.000Z",
+   "fields": [],
+   "summary": "트럼프 \"시진핑과 북한 논의했다\""
+  },
+  {
+   "id": "속보트럼프시진핑과북한논의했다큰주제는아냐",
+   "title": "[속보] 트럼프 \"시진핑과 북한 논의했다…큰 주제는 아냐\"",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PVzFCNW4yMjRUSk1hVkJzelVUdHYwZ3RXVVN0VDBoM1YxU3JIbHJkOUduS0Q1eWk3SUhDakFDWVV4ZDBaSUhwNWRIUzdpMkwyaEk5OHRkb084dw?oc=5",
+   "source": "한국경제",
+   "country": "KR",
+   "published": "2026-12-16T22:41:18.000Z",
+   "fields": [],
+   "summary": "[속보] 트럼프 \"시진핑과 북한 논의했다…큰 주제는 아냐\""
+  },
+  {
+   "id": "金正恩政権は全盛コラム熱風涼風石丸次郎",
+   "title": "金正恩政権は「全盛」〈コラム 熱風涼風〉石丸次郎",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLdEdhOHcwbEZWNGF1d2JvaEZ2UTlqeUFhR1ZRV0w4eVQ4M2wtNVRUNGV4NnhJX1puSjJROHVJQ1kxOFNLY3pPMWtRYWNCM3p1UTlj?oc=5",
+   "source": "東京新聞",
+   "country": "JP",
+   "published": "2026-12-16T22:39:27.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 정권은 “전성”<칼럼 열풍 료풍> 이시마루 지로"
+  },
+  {
+   "id": "trumpsaysuschinasummitcoverednorthkoreaaisemiconductorsandjensenhuang",
+   "title": "Trump Says U.S.-China Summit Covered North Korea, AI, Semiconductors and Jensen Huang",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90T2lnSFNhU002ZWhVZDY1MHRMLWtmZXhNYUpMYVhrMHE1UzB6RWltaEFHOUdXOW5OdlRDSGJGandXX051elVyT3NRMGp0aWVTVGEwMU9lOUs?oc=5",
+   "source": "파이낸셜뉴스",
+   "country": "US",
+   "published": "2026-12-16T22:34:41.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "트럼프 \"미중 정상회담, 북한·AI·반도체·젠슨황 다뤘다\""
+  },
+  {
+   "id": "latesttrendingnews",
+   "title": "Latest Trending News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVc3b0ktazc5QzBtQUtIamhPZm9pampXbTBFTmtzTEY5dTdPNUJfUDZnc040Zy1aSFY1RGdEYzh2YURrN2sxb3RxSzhpRFMtcnNSYkF2YmI4SXhUN2dMYk1IbV9HeTF2ck92UTk3dG5NSU5qUEpDbWxzYmFYSDVCLXI2cWloc0lvRU9jYVZsWmtQSEtiUnc?oc=5",
+   "source": "The Sun Malaysia",
+   "country": "GB",
+   "published": "2026-12-16T22:34:31.000Z",
+   "fields": [],
+   "summary": "최신 트렌드 뉴스"
+  },
+  {
+   "id": "unadoptsnorthkorearightsresolutionfor22ndyearholdsfirstvotein11years",
+   "title": "UN Adopts North Korea Rights Resolution for 22nd Year, Holds First Vote in 11 Years",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uWmN6RkFITWk1VzMzTTJMWFNnS0I1VFFFalBhejVUMFlZU28zc3FQVklTcEhHN3JKbjJxUVlGVnhNOHdVYTFCak5vamhfX0hEbjlxMVZOVEM?oc=5",
+   "source": "파이낸셜뉴스",
+   "country": "US",
+   "published": "2026-12-16T22:14:09.000Z",
+   "fields": [],
+   "summary": "유엔, 22년 만에 북한인권 결의안 채택, 11년 만에 표결"
+  },
+  {
+   "id": "exclusivejcschiefnomineeplayedgolfduringnorthkoreanprovocations",
+   "title": "Exclusive: JCS Chief Nominee Played Golf During North Korean Provocations",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMzVEUUdTSUFneXpRSjdJaGdXVGlPVFlIVzlCRFp6aXZTa19pbnctajQ1dk93TktEMURiNzdkYkREWEZSWklkbFd4NFBlaXpXQUVmcGpSTmRMSHpidEhtdW1kVUpaS2tHUnMtU1NXWENhdmNYaFhKSEdoby1HdjkwR21TWFhaQUlN?oc=5",
+   "source": "조선일보",
+   "country": "US",
+   "published": "2026-12-16T22:13:33.000Z",
+   "fields": [],
+   "summary": "독점: JCS 최고 후보자가 북한의 도발 중에 골프를 쳤습니다."
+  },
+  {
+   "id": "国連総会北朝鮮人権決議を22年連続採択米は棄権",
+   "title": "国連総会、北朝鮮人権決議を22年連続採択 米は棄権",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV2d4Y01LUlBSTG53LTJOcUE1WERVb0pPOGVRZ0FoSnpjWnhxbzRXaE9tVzNrWEJtSHYtMkt5SjEzRUptclBQbXBjODNFQjJoZC0yd0tqSW9QWFhNLXVoYVVtVVdrUnJWWmxLRTQtYktKRkpSa2pXQmtOWm83cWpLZElaeDViSnlH?oc=5",
+   "source": "Chosunbiz",
+   "country": "JP",
+   "published": "2026-12-16T22:13:00.000Z",
+   "fields": [
+    "politics",
+    "humanRights"
+   ],
+   "summary": "유엔 총회, 북한 인권 결의를 22년 연속 채택 미국은 기권"
+  },
+  {
+   "id": "unadoptsnorthkorearightsresolutioninfirstvotein11years",
+   "title": "UN adopts North Korea rights resolution in first vote in 11 years",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNc1I2dkVaaHJ1ZjFvdmpUS1AyQnNyWmNOdm85Wk1UWXdEay0wUEVYRnpqLXN2RnBQUkl6Z2JaQ1FUVElKaU1sSTJpWV8tUngzVzVZOGd2Z2M5OWtwa3NZenZTYlUtZGk5U3NvcUNZdXZuRk45Q2xlUk1md1RvTXNldFZNX0hNaUk10gGcAUFVX3lxTE96bUJaY1VFWDhmVWNlM1pTOGZjWHRnRmcwVlVRUlMwNEs3bGVHTWp4NlpaRlczR09CRDRqUURaWUVkek1DcDdFZDRiZzhCcmZtajhGYmVhQ2V5bjZQX1A2TklHNTY4ODlMcUFHa2FwTC02ZnREdm01N0pQRlEwX3NnNFltUV9sRktkSlJEMnNORkxqbWNNQWtoSHhXRA?oc=5",
+   "source": "Chosunbiz",
+   "country": "US",
+   "published": "2026-12-16T22:12:00.000Z",
+   "fields": [],
+   "summary": "유엔, 11년 만에 첫 표결로 북한인권결의안 채택"
+  },
+  {
+   "id": "中国主席とai北朝鮮を協議米大統領時事通信",
+   "title": "中国主席とAI、北朝鮮を協議 米大統領（時事通信）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IWUdiT2NLRzR5eVQzejNKaFlVUGVQY2swS3pSUWU0Y0xaNGE2WHhDSUotN2RQbnpzalVrLVIzNGxmd09IN3FMMlU2aHdZYldsNlphakthWXNlcm1YTVpLMmJwYng3aWkwRE1RSmdDZnJXQTlsQzNKOHUtQ1h1UlE?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-16T21:54:33.000Z",
+   "fields": [],
+   "summary": "중국 주석과 AI, 북한을 협의 미국 대통령(시사통신)"
+  },
+  {
+   "id": "usawardsoverus3miltoparentsofstudentwhodiedafternorthkoreadetention",
+   "title": "US awards over US$3mil to parents of student who died after North Korea detention",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPb3VkdHZQRGFvU1h0eTdtc3RoTkNkdE5ranlzMkRzWmRod1RvaDlTSVJhQy04ZHhCN3AzWGF5Ym01SUM1SWNndklNX25ZVEZ2c3RqUl9YT1BiN2ZHMW9weTVYTy1tWHo1Nl9jOUdlcVZkaWxaVm1TQmM0R1JleXY2WEQ2eWd4Umt6ZHhvWkFOdkhpOEgxaGlJMXBNWHhlUEJlQUtJY1cteTBtNU1ZXzVPZ2pLRnlZMk5GRndJcFdrTUw0TUJZSE5RamdyZmtaQjRWdnNCOHJ2OWJ5RzFJaVE?oc=5",
+   "source": "Free Malaysia Today",
+   "country": "US",
+   "published": "2026-12-16T21:45:36.000Z",
+   "fields": [
+    "security",
+    "education"
+   ],
+   "summary": "美, 북한 억류 뒤 사망한 학생 부모에 300만달러 이상 지급"
+  },
+  {
+   "id": "美太平洋司令部朝鲜导弹发射未对美国人员领土及盟友构成迫在眉睫的威胁",
+   "title": "美太平洋司令部：朝鲜导弹发射未对美国人员、领土及盟友构成“迫在眉睫的威胁”",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XWTJvaTZrWS1WUnllMWpTRTlFaVZ1eXN2LWhKdmtfTGZIM0ZoYTBCTGtDd2l2YXBSaFY2SWFYRkZqeGJrTXhVOV9GZm9EMkctdUdZODFhZGxjTkNxZXBkRkplWDFBUFMzUEV4QVVHeEdoQdIBd0FVX3lxTE5GT29fcUFWY09TYlVTYnRZYjY1eHFCNkRzeTgzd2IyRzUwV0MzbFdXNGl0bDBocmttTnVDZU0wa3dBeUJiUW11ZXlSNG9xczVlNVhRXzVyMEZhVk9kcVpNODhNTDhRMHF5NE9UUEtPUEt0ZWdTQ29V?oc=5",
+   "source": "禁闻网",
+   "country": "CN",
+   "published": "2026-12-16T21:43:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "미 태평양사령부 \"북한 미사일 발사, 미군 병력이나 영토, 동맹국에 '즉각적 위협' 가하지 않는다\""
+  },
+  {
+   "id": "中国主席とａｉ北朝鮮を協議米大統領時事ドットコム",
+   "title": "中国主席とＡＩ、北朝鮮を協議 米大統領：時事ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FYnA0Wm1sYTgxRDNzUWhzX2lsM1hnUUtQTDBHWXktUUFjLUdWMFJRczlwTTJCWk1lb2E1a0ZQZEg5SGlfdWZJTWhXMUFkdmhFclVLajdzY1kzVVpOWWZJdG81dw?oc=5",
+   "source": "時事ドットコム",
+   "country": "JP",
+   "published": "2026-12-16T21:39:00.000Z",
+   "fields": [],
+   "summary": "중국 주석과 AI, 북한을 협의 미국 대통령 : 시사닷컴"
+  },
+  {
+   "id": "новакобсудилсминистромнефтикувейтасотрудничествовотрасляхтэк",
+   "title": "Новак обсудил с министром нефти Кувейта сотрудничество в отраслях ТЭК",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMVYtc2RRODRRbklQR0VoWkFIVy1MekNwUnJiaUl2QzBkRWdXSWZaUmgxdF9MdzFpWi0xZzBiQnRJWWc5RXBhNlRTclRmNXpiV05NQUpWbmphQjllSS15U3B6dERVWDJqQ3FjclMxYzc4MFdZVFhsM2lkSFJ6ZFlNejlLSDQ0SFM5ZjhFMHJRWkpZMUNvWEtTRW9EbW16SVItM0dTZmVNR0tJVmJlVTJ2dG1XMA?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-16T21:34:18.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "Novak은 쿠웨이트 석유부 장관과 연료 및 에너지 부문 협력을 논의했습니다."
+  },
+  {
+   "id": "速報米大統領はロイターに中国主席と北朝鮮を巡り話し合ったと明かした時事ドットコム",
+   "title": "【速報】米大統領はロイターに、中国主席と北朝鮮を巡り話し合ったと明かした：時事ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RalhYQVdHOE1naWdnZ1k1Q2hUN0FNSjcwT0dYOW9CeW9rdmNLSnFtQ2p5TlZBb0hpVGJWNUZQOTBiOG8xWWZfczhwYXFPeW84UmpiS0JKalRNQ19hcnljc3QtWWJ5dw?oc=5",
+   "source": "時事ドットコム",
+   "country": "JP",
+   "published": "2026-12-16T21:22:00.000Z",
+   "fields": [],
+   "summary": "【속보】미 대통령은 로이터에게 중국 주석과 북한을 둘러싸고 토론했다고 밝혔다: 시사닷컴"
+  },
+  {
+   "id": "leadunadoptsnkoreanhumanrightsresolutionin1stvotesince2015usabstains",
+   "title": "(LEAD) U.N. adopts N. Korean human rights resolution in 1st vote since 2015; U.S. abstains",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BMXR3UDBaeW9uaFJ2NDByRDJRMEgyUW1wWWIweUxtNlN3c0hWMmJCRFZsZGFqZ1M4d0h0S2hFSE5GRG56YXlYa0w1MFV6RjczeFZqMkJENTN3dw?oc=5",
+   "source": "Yonhap News Agency",
+   "country": "US",
+   "published": "2026-12-16T21:19:59.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "(리드) 유엔, 2015년 이후 첫 표결로 북한인권결의안 채택; 미국은 기권"
+  },
+  {
+   "id": "２歳の孫まで公開処刑金正恩軍高官の一派を粛清韓国誌が複数証言金賢エキスパート",
+   "title": "「２歳の孫まで公開処刑」金正恩、軍高官の“一派”を粛清…韓国誌が複数証言（金賢） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc0h4OXNDXzlfdU16OGlEcGx4aWYtUWZ1ekdxSkVPUjZsaHg0T3ZrMzRzdHVoZUljaEZWOHh0cGx1ZG41ZlZqZ0FkU0N3d2laX0xfNTFEb2N6bkZsOUs2NVBiX0hscjNHS0tEZDNiQ0Q0VDd0MHVwOXhSRDdMNmhPSGZIT29sUllD?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-16T21:15:38.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "‘2세의 손자까지 공개처형’ 김정은, 군 고관의 ‘일파’를 숙청… 한국지가 복수증언"
+  },
+  {
+   "id": "northkoreaskiminspectsmunitionsfactorycallsforexpandingweaponsproductionkcnasays",
+   "title": "North Korea's Kim inspects munitions factory, calls for expanding weapons production, KCNA says",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS3JfV2N2UldWS1lQVUpWV091Q2pqVFdvLWZBSlY0bXo3cWFnc1pLdUFRMG1MNGtfczBlbWJkbE1QU3lCQVQySFdaZFROYm01VDlMbjROdU5CTmxhcndNN3J3R0ItYVdvaGViRGV6bk1mWWljSlk4dGwwMkhwVlhrZE9yeHFqa0wxcnZlTWdRa1dTdHN2bFdfcEZJekUwRUJTRnhUM0wzdmh6azBsT2NaOEpGZ2U5VFpxS2RYbkpTSk1DNGd3Ukk2M2NhRWVBX3JUdU9NU1Yyb2haX3ZwSUNiM2Y1WlpnQdIB6wFBVV95cUxNVWxCMVV6clI2UTUwWGdPMDFkVW8wQlU5cVVjLU1nRml5UG84aFlHLUtaNW9KTVhZaGZlcnRWZ0xGTzdJZzVkaldzZ2NISHN6Q0pfcWt1WWQ3LTJXM3dWczc4TlR4Nkd3NFJMUGhCNDcyYWhLRmpzdHRCSWYzeExIenctUndwbjNSZ05hb2pTdkpEdEhQUWtZNkg0T1FvX0Q0bjFaTkJHZENNYXBDWjVEeFhoTUpFemszTHo5U0lMZDBpanVIN2ZuLW5GdjZLVTdyZHdYcktfTndMUHZnalVxWDNBV0ZaRzdNZEJv?oc=5",
+   "source": "Devdiscourse",
+   "country": "US",
+   "published": "2026-12-16T21:14:15.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한 김 위원장이 군수공장을 시찰하고 무기생산 확대를 촉구했다고 KCNA가 밝혔습니다."
+  },
+  {
+   "id": "北朝鮮核方針見直す考え日本に反発年内に標的指定か",
+   "title": "北朝鮮、核方針見直す考え 日本に反発、年内に標的指定か",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ud2ljVU84VzhqQmtFeHJSZHQ4eWpGdWhHa2VHalc3QlN0bzV6dlFuV0x6M2ZJREtZWmtnRDlWUTlDNkxZelUzUU9FNzk1amx3bVE?oc=5",
+   "source": "山陽新聞",
+   "country": "JP",
+   "published": "2026-12-16T21:09:24.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 핵 방침 검토할 생각 일본에 반발, 연내에 표적 지정인가"
+  },
+  {
+   "id": "学校に通わせるカネがない北朝鮮子どもを欠席させた親に強制労働高英起エキスパート",
+   "title": "「学校に通わせるカネがない」北朝鮮、子どもを欠席させた親に強制労働（高英起） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc0VrU1Q0VHVERnN6UEpkem1XSmtwN1dCaDNjTUlkM0dvMmdOLWNlVUs5S1ZvaEFRVXg3NHBOOUNUS3RiTlpCU29VSVNPVUg3SFlSR0I3UHhJWVdGbmJiSVZjbVRULVZUX0tWTGpyN0dqa2FWb240X2o0THFOOV85WE9GSUNtTFU1?oc=5",
+   "source": "Yahoo!ニュース",
+   "country": "JP",
+   "published": "2026-12-16T21:05:23.000Z",
+   "fields": [
+    "education",
+    "youth"
+   ],
+   "summary": "'학교에 다닐 돈이 없다' 북한, 아이를 결석시킨 부모에게 강제노동(고영기) - 전문가"
+  },
+  {
+   "id": "金正恩超越金日成大幅删除宪法序言中的先代业绩",
+   "title": "金正恩超越金日成？大幅删除宪法序言中的先代业绩",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1B3UmdZbFJRNjhNMzlqU1Y3WGdCYXRYYS1lQ3pnQlRIRElSTm1sa1lvLUlWNWx1YjQ2Z0lOd3F3QURGV1czTUlBc1RUREJ6YkVUeFRwUGR3d1BxUXBxQm9YUl9aTEtZMW41VVN4U3JFNzZYcTFwVlQyZlBhMmRtc0xlVjA2MGc?oc=5",
+   "source": "朝鮮日報中文版",
+   "country": "CN",
+   "published": "2026-12-16T20:59:47.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은이 김일성을 능가한다? 헌법전문에 조상의 업적을 대폭 삭제한다."
+  },
+  {
+   "id": "nkoreafiresprojectiletowardwestsea",
+   "title": "N. Korea fires projectile toward West Sea",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBibnQ1ZGh0MzhxRTczVnp4VzRBSUVtWmxpZ2l6WnlIdUlPaWV2Z2xnNGQ5YVRZTWE2TFJTNDJPSkhfYzVJY1FkYTlhR0hBZG0yaUZLaEZxeV9xejhucjNRbWZvYzVwRXBRNW5UcUJQbFAzckJDc0g0bTJacFZXeWfSAX9BVV95cUxPQzlrVmV6eXd1aS03Vk1Zc1dWVXhha1pxN2VRUndjNkNvd2hSZG9VUENxSTVsSVptVzI2TGhtQjl4SC03dExMdGNfcjRGYW00c091a2JoWFNveXFQd043YnNWU09GMkxXdnN3RWU5eWJUZ1BibTJZcFByR2ZYWjNv?oc=5",
+   "source": "Qazinform",
+   "country": "US",
+   "published": "2026-12-16T20:42:47.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북, 서해상으로 발사체 발사"
+  },
+  {
+   "id": "北朝鮮４日発射は対空ミサイル長距離巡航弾の訓練も",
+   "title": "北朝鮮、４日発射は対空ミサイル 長距離巡航弾の訓練も",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PTGJ5NUdmS2pGcU9FdXVkaWVob2U0X2dOWkxUNmhiMVg1bFR1TnpOdUpNaHdRY3A5LXYwQ3ZOblhkaVNTRWRvRXJJNl9iVFp3QVJBUmxib0Fodw?oc=5",
+   "source": "山陽新聞",
+   "country": "JP",
+   "published": "2026-12-16T20:42:15.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 4일 발사는 대공미사일 장거리 순항탄 훈련도"
+  },
+  {
+   "id": "uscourtorderstransferof327millioninfrozennorthkorealinkedfundstofamilyofformerde",
+   "title": "US court orders transfer of $3.27 million in frozen North Korea-linked funds to family of former detainee",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSWw4bHhEQzlGM2xSVi1fTWswUFN3ZVZaWS1JajIwTGktblBCUGRyQklCekNYYk84enh0UDQwZExHRXk3Qnhyei16RFV3Ni03b0pqXzFQX1JTdUFYWm5RWGF5OGpwSlRQZU9PdHNxUTdldmJ2X01DVEF3cXVkUWUybkVzbzhaV0EyVldwNVFVMmMzeG9wUTBDNkJUU3BVNGZucGs5V3QweUtjX3I1QUFMSm9VU1dpOWVqRzktc3ZkT2RIaUpaN29MMmtRSWQyeHVvTHdadHdreEFHcXPSAd4BQVVfeXFMTkdkSFVnc3VNTndxdzhrWkI3dWNmRnBYaDdybEJoTzM1VUMwaGw2RmlKeG1Ba2h0ZG1wVU9wZlBWZlkwR2dDNDBkZkVEVHQtSXM1OU4xaEJobGZrSHFDNVNrWDJVMVdqYTlkNk9fYTNYLWU2VTdsYTBRcWdtbHRWMEpLenhtUjlYd2xqcFljLWFJRDFGWWUyQl9ldDBrN3FHQkVZTVZkTHpXcWNVLVFrZWM5RkFsQzNmZlAyQ2FIX05yTXRlbWc4TUp4S0xkak01empUdnBaY0loQUthWFd3?oc=5",
+   "source": "VOA - Voice of America English News",
+   "country": "US",
+   "published": "2026-12-16T20:41:15.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "미국 법원, 동결된 북한 관련 자금 327만 달러를 전 억류자 가족에게 송금하라고 명령"
+  },
+  {
+   "id": "whatkimjongunsvisitcouldsignalfornorthkoreaandchina",
+   "title": "What Kim Jong Un’s visit could signal for North Korea and China",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAybFYyRXIyM1ZxckxjSGhiNEdGTmVzTjE4TjMtaWJsV19BbVZOdHVmQ0lJOVlmYVp6V1ZiX1NuTXY1d0YxdGo4M2dKVGNELTdwOHJuV0NfRDVjSHJBUVFN0gFcQVVfeXFMTTJhcjlLUGZnYkRnZ1ZWOFl4MmQ3RThkUFNEMG9wa1JWcnVub25Nc0ZHMlMxX0VJUE1zRktaaXJwR24wNURYUk5kYW1PdlNieFg2UXplWUgxLVVlTTk?oc=5",
+   "source": "Modern Ghana",
+   "country": "GB",
+   "published": "2026-12-16T20:23:06.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "김정은 방북이 북한과 중국에 어떤 신호를 줄 것인가"
+  },
+  {
+   "id": "快讯韩军称朝鲜向黄海发射了飞行物",
+   "title": "快讯：韩军称朝鲜向黄海发射了飞行物",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhMWhiVmVlTGFFdmw3UERiUlVUODI2LXE1ZVZMLUh0V2t1X1psMmJkMGZ6azNxTWRmSnREenpLb1Y5VThkN0hRNVRDbEhsOEtsTkx1Q1o0dw?oc=5",
+   "source": "共同网",
+   "country": "CN",
+   "published": "2026-12-16T20:17:58.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "속보: 한국군은 북한이 서해로 미사일을 발사했다고 말했습니다."
+  },
+  {
+   "id": "朝鲜宣布鉴于当前形势变化朝鲜战略武器系统将把日本部署远程攻击武器的地区锁定为重要目标",
+   "title": "朝鲜宣布：鉴于当前形势变化，朝鲜战略武器系统将把日本部署远程攻击武器的地区，锁定为重要目标！",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mb0h2RWZ6RUJDelJNdWlJanR1bWdXTkJkTTFOcHZMdVBTN3diRmh1Zm8tS0hXbjBjdGdZSUtUMGtaQzJjZWxtZUg1YURtSGhqS1dj?oc=5",
+   "source": "网易新闻客户端",
+   "country": "CN",
+   "published": "2026-12-16T20:15:08.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한은 최근 정세변화를 고려해 일본이 장거리 공격무기를 배치하는 지역을 겨냥해 전략무기체계를 운용할 것이라고 밝혔다."
+  },
+  {
+   "id": "一個月內三度射彈朝鮮向黃海發射數枚導彈",
+   "title": "一個月內三度射彈 朝鮮向黃海發射數枚導彈",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TUFdzeUJnLVd1dUVFYkdvOGstZV9XYVlMUzFoNWVRcEtoQzlRczZ2RWdmaFpoeUdwU1FRVE9JQnJJUGlzbkVlX3l5OXJqandNTzdPVDdtX3JWZFdfR0VFctIBZkFVX3lxTE82a1ViVEI4MjJBdld3LWtmdldhRUZjS3RlZnFpVEVBc2VyTDg5SnBoT3g2ZTFpaUx1M3pKTzZYZDhGdlI2NlBTWEp4c2Q1UTdWWFRQUHBka2pJUS1WV3d1bnN4TTNLdw?oc=5",
+   "source": "新唐人電視台",
+   "country": "CN",
+   "published": "2026-12-16T20:10:59.000Z",
+   "fields": [],
+   "summary": "북한은 한 달에 세 번씩 서해상으로 미사일 여러 발을 발사했다."
+  },
+  {
+   "id": "金正恩体制15年核増強と経済再建に注力父の権威継ぎ独裁固める",
+   "title": "金正恩体制15年 核増強と経済再建に注力、父の権威継ぎ独裁固める",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMXJGVW1uVl96UjhFa1I0MUZDbVV5cFJaSmtfYkN5dGdwWk91dk5xN3BHTnFaZFZvcTVYVVN2dlFranc4Y1dCcUU4czNrMFhSWkh5MmxCeEdNZmhuZkhTZTRRRjhqbjQ?oc=5",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-16T20:00:00.000Z",
+   "fields": [
+    "politics",
+    "security",
+    "economy"
+   ],
+   "summary": "김정은 체제 15년 핵 증강과 경제 재건에 주력, 아버지의 권위 계승 독재 굳힌다"
+  },
+  {
+   "id": "強まる独裁にらむ世襲金正恩体制１５年",
+   "title": "強まる独裁、にらむ世襲 金正恩体制１５年",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yTUFKX19WS2xKX0Q2bDU0WUVWdHhwMkxLQkR1LUpHc3NZRzhVemVxZDdacTg1TThYN1ZjN2RwS0dLT1NXVWNGbExtUlJtNXZFVldhX0xkdzZTRENG?oc=5",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-16T20:00:00.000Z",
+   "fields": [
+    "politics"
+   ],
+   "summary": "강해지는 독재, 노래하는 세습 김정은 체제 15년"
+  },
+  {
+   "id": "核戦力と住民生活成果誇示金正恩体制１５年最高指導者の正統性示す",
+   "title": "核戦力と住民生活、成果誇示 金正恩体制１５年、最高指導者の正統性示す",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEMkFXM0p0b1g2V0JHX1l2UHo2U2YwaHJ2bVpURDNTT0ZzSGxaeW8xbURaMGM4WDJ1WFQtN1g2bmtvQ1VqMU52VGZraVMxNlNZWmRucTV5QkQ3LXV5?oc=5",
+   "source": "朝日新聞",
+   "country": "JP",
+   "published": "2026-12-16T20:00:00.000Z",
+   "fields": [
+    "politics",
+    "security",
+    "society"
+   ],
+   "summary": "핵전력과 주민생활, 성과과시 김정은 체제 15년 최고 지도자의 정통성"
+  },
+  {
+   "id": "northkoreasaysitsfurtherexpandingitsnucleararsenalitblamestheusjapanandsouthkore",
+   "title": "North Korea Says Its Further Expanding Its Nuclear Arsenal. It Blames the U.S., Japan and South Korea For It.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSzZ4STNyLTBVMllmNmFPZFJXeWF0SE43anhPM1d5T0NZNHZYWnZORHpoMnJDWDhCakw3MjAtb1EyMDBJM3AtLUZrVGJ4b1E0b1VURDJJVUFNZUlIWUdnR2M1eF9laTZaUUJYTFY1YTJHVUNhb2NkV1J5bHI1OGIwWE92R09HYkZLZjI2SklIM2JmaUl4Mmc?oc=5",
+   "source": "Yahoo",
+   "country": "US",
+   "published": "2026-12-16T19:58:26.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 핵무기 추가 확장 선언. 미국과 일본, 한국을 비난하고 있다."
+  },
+  {
+   "id": "unadoptsnorthkoreahumanrightsresolutionfor22ndconsecutiveyearusabstentionbreaks1",
+   "title": "UN Adopts North Korea Human Rights Resolution for 22nd Consecutive Year... U.S. Abstention Breaks 10-Year Consensus Tradition",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80ek1yOUxJZ2lkSHZXcGFFOUtLaDlhSFNxN0R3QnhjSXN6MEYxNmVTUHIwWEROd0psSHJwc1FGRlY2dTZHeFh4YTdZUXhZWFF6VmRlM3ZkbTYwLUpsTndNQVJjV0J2QUdZRWgxVW16WXIxeUh5alJR?oc=5",
+   "source": "아시아경제",
+   "country": "US",
+   "published": "2026-12-16T19:34:05.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "유엔, 22년 연속 북한인권결의안 채택…미국, 10년 합의 전통 깨뜨려"
+  },
+  {
+   "id": "联合国连续第22年通过朝鲜人权决议案美国弃权打破持续10年的协商一致惯例阿视亚经济",
+   "title": "联合国连续第22年通过朝鲜人权决议案……美国弃权打破持续10年的协商一致惯例- 阿视亚经济",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoazUwWFdQTEZGbXZXSVJFSzRGTHctWVpKTkljQnlEOG9qbjc5c0E3SmI3R3VGcmFSNm1JTkJ6c2NQemZEemxBcUU4Wm45NTdXXzVrakNOZnRXZlNpbHE0bUEwMk8?oc=5",
+   "source": "아시아경제",
+   "country": "CN",
+   "published": "2026-12-16T19:34:05.000Z",
+   "fields": [
+    "politics",
+    "economy",
+    "humanRights"
+   ],
+   "summary": "유엔, 22년 연속 북한인권결의안 통과…미국, 10년 합의 관행 깨고 표결 기권 - ATV이코노믹스"
+  },
+  {
+   "id": "мтспредставилароссийскиеииразработкинамеждународномфоруме6gвюжнойкорее",
+   "title": "МТС представила российские ИИ-разработки на международном форуме 6G в Южной Корее",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVGxiWEwzQk1xeGQ3TWg0dFZtc0tDQUhySDJyQWhuVlo0ZlNiSlZabUNfSDRYWDQ3UVp2TGdOeVp2RFhCZExFdUx3V0FLbW9zWDlSTGZFNWJ3d3lnR3MwdldyREFOVHBUSHc1cE1XMncxMnotMzE4R2J4M1h3d0ZOLWxXZTQ4Y2U4b3JVcTQzcXdZRGw4bVhpRDZVR2VlUVl1MlFOR2hRRkNPU0hKd1pvVTRzT2VMbUNzR0dDZ0hCd28?oc=5",
+   "source": "prospect.com.ru",
+   "country": "RU",
+   "published": "2026-12-16T19:23:53.000Z",
+   "fields": [],
+   "summary": "MTS, 한국에서 열린 국제 6G 포럼에서 러시아 AI 개발 발표"
+  },
+  {
+   "id": "朝鲜黑客今年窃取加密货币74亿美元占全球失窃额逾八成",
+   "title": "朝鲜黑客今年窃取加密货币74亿美元 占全球失窃额逾八成",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SdERobkR6bkhMZGFueGN4bHkzb2pNRjFoRkZoNXFRemxRVWF1ZnhaX3hxSnhvclk2NWd2WGJVM0J6RHRRM1JhMzRFTXE?oc=5",
+   "source": "www.itsdw.cn",
+   "country": "CN",
+   "published": "2026-12-16T19:17:11.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "올해 북한 해커들은 74억 달러 규모의 암호화폐를 훔쳤는데, 이는 전 세계 도난 사건의 80% 이상을 차지한다."
+  },
+  {
+   "id": "ungeneralassemblyadoptsnorthkoreahumanrightsresolutionbyvoteafter11yearsamidusab",
+   "title": "UN General Assembly Adopts North Korea Human Rights Resolution by Vote After 11 Years Amid U.S. Abstention",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pVUFmNlhjVkVHWE5JSjM1MVl2RzdFQUxKa0JoZElFeVpwTV9XNzRqLUdiaS1WQ185a0V0dzlRYTlNb0tCakZKMzA3b1psX2JLSTVHS21kdU1oS05DS1NJLTRFX1VKcTN1UVhES05R?oc=5",
+   "source": "news.sbs.co.kr",
+   "country": "US",
+   "published": "2026-12-16T18:50:28.000Z",
+   "fields": [
+    "humanRights"
+   ],
+   "summary": "유엔총회, 미국 기권에도 11년 만에 북한인권결의안 표결 채택"
+  },
+  {
+   "id": "howbeastgamesworldchampionscharlesryuescapednorthkoreatwiceasateenager",
+   "title": "How Beast Games: World Champions’ Charles Ryu escaped North Korea twice as a teenager",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObjBPMDJsNVNuQnh5SU5NQnRWdEI3aUhtbl9FUEdEU2ZzRnZzWU9iUXViT1VCLTNOQXZ2NC1DZmJKQnktb0h6bVUxRzlicGItX1NzNFp2dm4xYVprbTVCdS1fNUkzaVE5UVV2OGkzSlFJWmFJbVhLSFpCQXlSN3BHTl9NbkJ3Y3BlYmNaXzBRUjVHTU1yWk11QUQ5TFZNTUhJLWxWbWFBV2xDVWRMWGM3ZFBRQTlvR1NZWFkwelhBRHJtNEljOGdF?oc=5",
+   "source": "The Tab",
+   "country": "GB",
+   "published": "2026-12-16T18:47:12.000Z",
+   "fields": [],
+   "summary": "Beast Games: World Champions의 Charles Ryu가 10대 때 두 번이나 북한을 탈출한 방법"
+  },
+  {
+   "id": "美国联邦法院奥托瓦姆比尔的家人将从被冻结的朝鲜资金中获得327万美元",
+   "title": "美国联邦法院／奥托·瓦姆比尔的家人将从被冻结的朝鲜资金中获得327万美元",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSjUtazFTYTdIU2JtNEdUY3B5SGJ2cGtlYlNjRTV2QzNuSHNYRVpiNHEyODN2ejNyaDdwQUNDWHc0RDI5emdWVEZ4TXZUcFdteTZZbExkTlFueGxjaXlzQU1kOWJic1h0YnpwdXNteHJ6ZloyM1hXQUExYjZqUk8wTGdsNFgzaGRSSGFuQmNQZEFCT2xkNnVWaGFR?oc=5",
+   "source": "Informat.ro",
+   "country": "CN",
+   "published": "2026-12-16T18:47:10.000Z",
+   "fields": [],
+   "summary": "미국 연방법원/오토 웜비어 가족, 동결된 북한 자금에서 327만 달러 수령"
+  },
+  {
+   "id": "ajudgejusthandedottowarmbierswyomingparents327millionfromabankaccountfrozensince",
+   "title": "A judge just handed Otto Warmbier's Wyoming parents $3.27 million from a bank account frozen since 1995 — and it barely dents what North Korea owes them",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPZm5xSHFuUnpqQXlGdnl1V1NkX1NNMFIzZDZKMmIwa3JwV19NQzlOMWJsTFlJVmZCeWZTNXJZamdFWkVnQ3RJSzNrTUZ3SzFXU0VIRE05XzFLRnJiUkJmUHVMeFRiQlkyTkRNNEowSVcwUVBwNHBweTc3UHpaMFVWQzRMaW85T1llTWtseGJFTllvenRCSlBhZ1ROUmdZQnlkbERqT1ZWY0h5Q0xDRGI3Zml6ejgwam1mNVg5UHYtX094dXZVQXNKRVRmWi1CSFdqTHNVWE05Zmxzbk5jcXVQajA4cnR2ZUY3UUFBNWVrRmRjd1lvQWRxaWtmelVTNG5BSXFpbnBpUlFvU2ctWHZYTjlYWHhtVmFQUVlxQnJ3?oc=5",
+   "source": "Scioto Valley Guardian",
+   "country": "GB",
+   "published": "2026-12-16T18:35:40.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "판사는 방금 오토 웜비어의 와이오밍 부모에게 1995년 이후 동결된 은행 계좌에서 327만 달러를 주었습니다. 이는 북한이 그들에게 빚진 금액이 거의 없는 금액입니다."
+  },
+  {
+   "id": "whoreallypaysforkimjongunswarships",
+   "title": "Who really pays for Kim Jong Un's warships?",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMm5nWkJzWFV5aGxSd2I5b19WcWY4SEp6bEtkUmZOaEtOd0w0dlVjR1VlaXlMRGZFNTJqczRLVVNvWVQ2enVweUR2bDk3OXdHUkU3Mm9TaWNFRWQ1Mkh2SmVhRXVYZHJ1ZU9qeVBIclJ3UFNvdFhHQllBVTlka2MyZTdmZTVNazBLTDhWTllCTjVrd9IBlwFBVV95cUxQS0dXSE44QUNvRWVfd3VPSGtVNEIzUjlJXzNTTWtPUnRtdFk0MjNPWGlyZmRDeTFKY25xVkZIYjE1bDJmNWhsZmpFRl9SY3k4MmF2OXU1azhqSUVsU0prS3h1R3JTUTZhZU5rVlVNOW9KbXBmeEJMNVhPcUtwaDlBdDVKR2hHOFdmLTFlRzEzeU94VkxiRXRV?oc=5",
+   "source": "upi",
+   "country": "US",
+   "published": "2026-12-16T18:28:16.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은의 군함 비용은 누가 지불하는가?"
+  },
+  {
+   "id": "北海道部署导弹朝鲜罕见警告战略武器已锁定",
+   "title": "北海道部署导弹，朝鲜罕见警告，战略武器已锁定",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nX2ZyVDFNVkNoT092MUdfN0NrZ0xLWlNwWjJQbklVSUdndlJrOFYtZWRDWVJVWXNpUENodkxyVW81UmphdmQwTmx0ZHF2U3ZEa1ZoLWsxbUFQVHNXNUF5ZXR2WFFTb2s?oc=5",
+   "source": "网易新闻客户端",
+   "country": "CN",
+   "published": "2026-12-16T18:26:29.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "홋카이도는 미사일 배치했지만, 북한은 전략무기가 잠겨 있다는 경고를 거의 하지 않았다."
+  },
+  {
+   "id": "кндроткрылановыеобъектынаграницескитаем",
+   "title": "КНДР открыла новые объекты на границе с Китаем",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak1lZGY5Z3poSmQ4YzZqUEFHa0M0aC12U2wxQ1hCVzh1TVlZRUpfZXBmWDN0dHJSRmR0OFpLejI5MWFuUUlsdERHeHZFdTUzOTFNZHZfc3ZEU2FXc3pJZnlXSzJBSEhBMGFPX3IwWTV0WVpoLVVYdklzVUdGLUlTMF9FLVp3dnF3Z3c3OFJOTFlzQdIBlwFBVV95cUxPTWtUN016YlFHQjNNRnVKbUgwU3ZNQmx0dVZyUFp5d3AtNE1yTzIyd1J3OGxaTnJoUndpRERxTV90REF5dDdxOHNvNXZ3ZWZzSllBRlhCWDU0ekNORzk0d2F5TEtSWHRheV9wWlA5eTE3eWthOHRZc0NBdi1rSDNGVGhmREt2N0FsN3Q5bWdoU21QN3Z5Z0tn?oc=5",
+   "source": "24.kz",
+   "country": "RU",
+   "published": "2026-12-16T18:00:42.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 중국 접경 지역에 새로운 시설을 열었다."
+  },
+  {
+   "id": "朝鲜12月16日向黄海发射多枚导弹本月第三次试射",
+   "title": "朝鲜12月16日向黄海发射多枚导弹 本月第三次试射",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UWGsyWG9raTZSWk50aTQ5MVk0cFFJTnduRXpJY18zS0RMaVpfeFVVY3BPaldHa1ktSV8zYVFBTnRXZHB6OFg3MUpyZw?oc=5",
+   "source": "MNewsTV",
+   "country": "CN",
+   "published": "2026-12-16T18:00:13.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한이 이달 들어 세 번째 시험 발사인 12월 16일 서해상으로 여러 발의 미사일을 발사했다."
+  },
+  {
+   "id": "strongerengagementshouldhavetakenplacelongagotoavoidnorthkoreabecomingnuclearpow",
+   "title": "Stronger engagement ‘should have taken place long ago’ to avoid North Korea becoming nuclear power: UN chief",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM2lSLUhOa09oWUpmbHVZWWRKXzA4ckZJSjItcUg3em9tWHg3YlpsYWM1bGRkQVBDM3pJS3AxTHFMcHZSdkRMU01ONENJSlpHbmVYMmlubFpnRU9yVFQ2a1pYbW5KLWhpRG96SUVsSXVvTkdBa0xzN2tpR2d3V3FqVmFnUDhlZElfUGEzZDVpMDB5Z2htT29IanpfTXFwMUY0RERjZU1QT09nMjYxczBuMklLZzBzMGRHSl9RVVpNcG95am00c3JVeDlpdzRINlR5VG84cjlfNHNvWU42?oc=5",
+   "source": "Anadolu Ajansı",
+   "country": "US",
+   "published": "2026-12-16T17:50:43.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "유엔 사무총장 \"북한 핵무장 막으려면 오래 전에 더 강력한 개입이 이뤄졌어야\""
+  },
+  {
    "id": "whythedifferencesbetweenchinaandnorthkoreamatter",
    "title": "Why the Differences Between China and North Korea Matter",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1F4d0ZlaE1pSVM5ZFBWdERoZGswSW1zREdVcHNvU3hXU1RLLW93OXlMZlVRZV9CLU5iSk53WjYwdlVPbUhpbEYyOEw1NnZxaGpyQmQ5Qmw1Ni1SS2RNME0wQ3RjZm1FN2F5RUdLOGZFSjAyZFlBcXpLNWJwaUNCd3ducTIxOExNdzNDb3lxZkdMelk?oc=5",
@@ -10,6 +1590,30 @@
    "published": "2026-12-16T17:35:53.000Z",
    "fields": [],
    "summary": "중국과 북한의 차이점이 중요한 이유"
+  },
+  {
+   "id": "英国防务期刊朝鲜向普京派遣16万名军人参战",
+   "title": "英国防务期刊：朝鲜向普京派遣1.6 万名军人参战",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZTdCTUJKYm5VaXhTR2VFWlBYQm5lekZlT3NxbHNraDRHSXM4NGxmQmtKRnRoU3NPWGNOTTRldmdGYTU4V193Q09oRHZsUFljNzdFVjBWUlBKUnZMSWNndElSM1R4eHFCS25FbTU3NVVfaEhxb3FLYlNNUDlFTi1tSXEwN2ViOTB6bnJwa1c1RGMtdWFDbTNXQnZEdjFZMldOWElBbXlONTQzS055?oc=5",
+   "source": "UA.NEWS",
+   "country": "CN",
+   "published": "2026-12-16T17:34:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "영국 국방저널(British Defense Journal): 북한이 푸틴 대통령에게 전투를 위해 16,000명의 병력을 파견하다"
+  },
+  {
+   "id": "вашингтонбольшенеиграетводниворотаядерныйщитсшаперестраиваютподдвухгигантов",
+   "title": "Вашингтон больше не играет в одни ворота: ядерный щит США перестраивают под двух гигантов",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPanZXVWRQdjREU2VSTnowcmdUUjZlVFVha1JYd2I3SDdZYjVoR1d5NU1DazBQVTVHUmVfSGNqSUJaTFFfaFlzWGM4SE1IdkxFX2ZQVW5YODlweng0ZDJEQUlJYmZxejNXZXd5RlpDNDRFOEU1Z2RKNTZYZXpseEJhOTVlOXU?oc=5",
+   "source": "Правда.Ру",
+   "country": "RU",
+   "published": "2026-12-16T17:29:00.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "워싱턴은 더 이상 하나의 목표를 가지고 놀지 않습니다. 미국의 핵 방패는 두 개의 거인을 수용하기 위해 재건되고 있습니다."
   },
   {
    "id": "유엔총회美기권속북한인권결의안11년만에표결채택",
@@ -23,6 +1627,19 @@
     "humanRights"
    ],
    "summary": "유엔총회, 美 기권 속 북한인권결의안 11년 만에 표결 채택"
+  },
+  {
+   "id": "usawardsover3miltoparentsofstudentwhodiedafternkoreadetention",
+   "title": "US awards over $3 mil. to parents of student who died after N. Korea detention",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNmNabXpyRG1hbU9jclZUYmU0bmctQjYzUFpWTTRmSEFrQVh3ZkVHOE9xSkw5N1dRS2tFbllHLV9QNjlFb0Y2Zng0SUN3NlhjVmVUMy1DSm1KX0RTaUszYzdoRkgzWDBTcENTc3ZyZ0ZoRm9hRHBxU0loeHdNbEZ6YmVteUhxeFFWeUpCQ2YwOThqZjdMSkpIN01RcHZBaXRseVR4SXlQU3VLZW5NQ3NtR09md19ESDg0bmfSAcABQVVfeXFMT0RZWmpLOTM3RUdVMUNlYVdZY1ZkMXJhV0xBMkJSRlR4eFhITVFDRHZBaWZqXzVqMU9OaHJhcER1Z25mVWN4S1V1V19SSW5INW1RQk4tWEJRSFM5NXVYLUVPNkhtcFc4WnkzR0YyUXcwVlhOREFsdUNUalBPNlc1OHd2RjdKTDd3ZERhWk0wQzhvOUJodWNfSy1yRG45Vm80bnZ1R0hFam80cEE3c3F3TF9xaXR1V2VaZnRhLXZaT3ph?oc=5",
+   "source": "The Korea Times",
+   "country": "US",
+   "published": "2026-12-16T17:18:00.000Z",
+   "fields": [
+    "security",
+    "education"
+   ],
+   "summary": "미국은 300만 달러 이상의 보상을 받았습니다. 북한 억류 후 사망한 학생 부모에게"
   },
   {
    "id": "захватывающийповоротвобороннойполитикеминскабылофициальноозвученвчера",
@@ -69,6 +1686,19 @@
     "economy"
    ],
    "summary": "러 구인사이트에 ‘북한 인력 관리직’…“북 노동자는 공개 상품” – RFA 자유아시아방송"
+  },
+  {
+   "id": "кимченынпринялучастиевоткрытиизаводаиразвлекательногокомплексанедалекооткитайско",
+   "title": "Ким Чен Ын принял участие в открытии завода и развлекательного комплекса недалеко от китайской границы",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVRKRUx1bkRWWVVVemxLSjVUWTdGalFsUGM1alF2aUFROVpiRXJrejRidjViRG5pa2dUX2M2QjNYUlFwemZEN3VuS2hVX1VRUDIyZEV5MjdHMmsxZjhyRldPZENHb3BZeGxlMkRvcEh1Rl9ralJiZkhHT0c4X2dQakdyLTRQanIwN1VkSDBSTTBPTXI2U0ZsaFFWSmlYTU9Wb29ZSnY5b1p5dVZvLVVvTnM3RDRnVkhsbjNES01kTUYyU1p1Um5HQVJMNVV2QdIBzgFBVV95cUxPNVRKRUx1bkRWWVVVemxLSjVUWTdGalFsUGM1alF2aUFROVpiRXJrejRidjViRG5pa2dUX2M2QjNYUlFwemZEN3VuS2hVX1VRUDIyZEV5MjdHMmsxZjhyRldPZENHb3BZeGxlMkRvcEh1Rl9ralJiZkhHT0c4X2dQakdyLTRQanIwN1VkSDBSTTBPTXI2U0ZsaFFWSmlYTU9Wb29ZSnY5b1p5dVZvLVVvTnM3RDRnVkhsbjNES01kTUYyU1p1Um5HQVJMNVV2QQ?oc=5",
+   "source": "СБ. Беларусь сегодня",
+   "country": "RU",
+   "published": "2026-12-16T16:57:33.000Z",
+   "fields": [
+    "politics",
+    "security"
+   ],
+   "summary": "김정은 위원장, 중국 접경지역 공장 및 오락단지 개장식에 참석"
   },
   {
    "id": "usawardsover3mtoparentsofstudentwhodiedafternorthkoreadetention",
@@ -142,6 +1772,16 @@
    "summary": "[도발칼럼] 북한은 인터넷 사이트 관리부터 똑바로 해야 한다"
   },
   {
+   "id": "columnnorthkoreamuststartbyproperlymanagingitswebsites",
+   "title": "[Column] North Korea Must Start by Properly Managing Its Websites",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PeGJjVEdpWS05eU5va1RndWU3YmhEejZaaUotUmxodnA3TXNZLVJVNmJEZ0ljei1iMkwtTmJfdnp5aEJlRlc1Y0dJNVFfUy0tazg5dVE3OThvVUlVcUQ4bDJHNS1QbFRiYzdKTXZR0gFuQVVfeXFMTk94YmNUR2lZLTl5Tm9rVGd1ZTdiaER6NlppSi1SbGh2cDdNc1ktUlU2YkRnSWN6LWIyTC1OYl92enloQmVGVzVjR0k1UV9TLS1rODl1UTc5OG9VSVVxRDhsMkc1LVBsVGJjN0pNdlE?oc=5",
+   "source": "NK경제",
+   "country": "US",
+   "published": "2026-12-16T16:16:26.000Z",
+   "fields": [],
+   "summary": "[칼럼] 북한은 홈페이지부터 제대로 관리해야 한다"
+  },
+  {
    "id": "northkoreanhackersstolearecord74billionincryptoin2026trmlabssays",
    "title": "North Korean hackers stole a record $7.4 billion in crypto in 2026, TRM Labs says",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WNkw0cEttV1gyYnpiOHUzcER4OTNQVjhKTzFURUxjOW1xbTR4MG9jQUFjSXQ3dE9nY21QVE9VY01TUmlkaGdCQmwtc1NISTRIeWJpNHBzWXg4alE0WnZMWGhlczV0QnUxNWVKOURkbUxPa3lWUEZXOWdNeDZVZw?oc=5",
@@ -152,6 +1792,16 @@
     "economy"
    ],
    "summary": "TRM Labs는 북한 해커들이 2026년에 암호화폐에서 74억 달러를 훔쳤다고 밝혔습니다."
+  },
+  {
+   "id": "北朝鮮体制の維持力を宗教心理学はどう説明するか",
+   "title": "北朝鮮体制の維持力を宗教心理学はどう説明するか",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQUGQzb1JtMVB4U3JxWUlGN25ram50c0VjaE1TdUJsQVlOeDJHbWhPd2k3WmpfUkUwNXowbVE1M283b21RTDZIT3FSb29mbWdPaFdBZVV0YUhZV0NTMHpEbnBVYmV2Q3BNTU84TGRFRzFCdlNfdXhoSDBrQXRfd21hcVdrTHlmLTF3c3FNVmQtREtBOU5sOXFWV1NrZXFyN2ZHdlFVNlJmdG1sbEZudGpKT1lkeF9NY0ZkeVR3azVBYmV5VnIxTlNpejlhZTJMUDlFTWU4cjFpdXFVRm5sdUg4YXQzZmJWZmxNaEQxZnRXUlhEdHUtazV4QmVSVzlrUDNGQnRGUUpCLTdjYzJlcFRwSkFrTTlOZThsdGhzNkN1TVhpXzVBMHVpa20tODZqaUE3VEF6cFNaOExndXpiUHlXR1hTTUpyLTdlZ2dUZG1R?oc=5",
+   "source": "NK News",
+   "country": "JP",
+   "published": "2026-12-16T16:05:38.000Z",
+   "fields": [],
+   "summary": "북한 체제의 유지력을 종교심리학은 어떻게 설명할까"
   },
   {
    "id": "northkoreanhackersstolearecord74bincryptocurrencyin2026",
@@ -176,6 +1826,31 @@
    "summary": "대만-일본, 경제기본협정 체결, 북한이 2주 연속 미사일 발사"
   },
   {
+   "id": "g20diplomacyputskoreanpeninsulainfocusamidnorthkoreasnuclearbuildup",
+   "title": "G20 Diplomacy Puts Korean Peninsula in Focus amid North Korea’s Nuclear Buildup",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1NZVDdwT2ZqeXRZNklTanlyMmdPMVlZbHlKTm5la1d0NmcxSWI0Y0RGcGVBRVRMNHJuXzhrWGs5dXZKcUdMZGhSVXFPbVNRZmJyb3BXaF9zOTRKZWtGejhIcGJ3WnhxbkRRX3A3cjhyTGhqOG02Z05BVWN2Wm8zRjl6SEpfeHpZM1lfSzVrVkFudmdnRXY4cXBqZzRxZFc2RER1dDFYMjJITmlzZ2ZZQWRpejFZOW1vVFRpWWNCdjY4bHBCU28xWVJkdw?oc=5",
+   "source": "Hudson Institute",
+   "country": "US",
+   "published": "2026-12-16T16:01:32.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "G20 외교, 북한의 핵무기 증강 속에서 한반도에 주목"
+  },
+  {
+   "id": "台日签署经济协议朝鲜连续两周试射导弹",
+   "title": "台日签署经济协议 朝鲜连续两周试射导弹",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zY2FBYkpMajV6TFZxVlZBdFBmYUN2THpvbWxtb0k4UG5fTTlNbXhoaElTa0YwUlV0Q1JnVlpKZVBRRFBRLVA3TTI4WQ?oc=5",
+   "source": "MNewsTV",
+   "country": "CN",
+   "published": "2026-12-16T16:00:14.000Z",
+   "fields": [
+    "security",
+    "economy"
+   ],
+   "summary": "대만-일본 경제협정 체결, 북한이 2주 연속 미사일 시험발사"
+  },
+  {
    "id": "nkorealaunchesballisticmissileintoyellowsea",
    "title": "N Korea launches ballistic missile into Yellow Sea",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE02TlJFOThPdVVmYXktczk2Zy02Q0ZxYjZkOU84a2dGYWNvSmhtWkpRLWs4UGF4NnFVd1dxb2JITGp3X3dzV0xXcEJoYXM1QURSNVcxZnRWdWxCcDVhaGlkSjlnbXkwbUQySzh0dnRoWjRIOXlvU1FEaw?oc=5",
@@ -186,6 +1861,18 @@
     "security"
    ],
    "summary": "북한, 서해상으로 탄도미사일 발사"
+  },
+  {
+   "id": "northkorealaunchesunidentifiedprojectiletowardsyellowsea",
+   "title": "North Korea launches unidentified projectile towards Yellow Sea",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOE1BMUtkQXFwQVdmVFUxR19OR3FWQUxNUXVhcEttT1pCX1hVb24yYTJQZ0VCdktIZUkxVGpRelYzOTFlUW5sc1lJTEU1SHFCdlV3TGMtN2dsUVdNR3JNMFFWUWNNbGRtVWloaC1GV0lSdElGSWZuYnlCVVFYaEZ4Njh1dlJkclNK0gGOAUFVX3lxTE1VT01tUW9hX25kcmZ4bnZQbTVrQlJwR2FZNXc0MlpzVWEwS0haaGhLNUNSdHNra2ktb3ZvbkNRdG9JUU5WLXAyZnlTbUZmdUx0cHNYdjZWdUFXcVRLOUlwMi1EeVJObUIxUThfYlRhTTItRnUzVDRBakJIeThkVl8yNUI1ZDJyNE8wRm5BQ0E?oc=5",
+   "source": "Tribune Online",
+   "country": "GB",
+   "published": "2026-12-16T15:59:15.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한, 서해상으로 미확인 발사체 발사"
   },
   {
    "id": "factoriesfumeovercostlyflagchangeonstudentsupplies",
@@ -259,6 +1946,18 @@
    "summary": "G20서 한반도 문제 논의하는 정상들…北은 미사일 쐈다"
   },
   {
+   "id": "есувеличилсанкциипротивкндр",
+   "title": "ЕС увеличил санкции против КНДР",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS3NKVEZrSl9rVlRQZVZOQVlpSW5GNnhqUWRqYzh5Wm0tWWdSZ0F3eDhSSEV0MXJET25hU21vd1UwMXdBM2VGTkY0NGZHcE1hS3p4Mklva3dxaThLY1pmN25fVkZqQmdpY3VUVWxlYVVZVUI2LWN2YzdXS3lwaDdWM183dV9vUEN5cUlhcWp2Yk1sRmdNOGNhN3JmQ3RRRjh2b3haWjNpV3poVmFDQkNxNkZjbjdmQWxnOXhMX3ZZQVFrVnZoZm9PWVpTbENlNjZU0gF7QVVfeXFMTjNSSVY2SkZnM0NSMEdDSVJSZ3FDQmZ4TnpPcXdScEJHRER6Q085SHFRZmN6RVhXdjNYRDVCY3BfaWJ0OHo2WUU1ZnRLaDNlM1hDWWFmYlBzOEtFeHB5ZEVMeElwZFEzYnpqaHdwT0h1THlkaDBDZF9mUFlB?oc=5",
+   "source": "ТСН",
+   "country": "RU",
+   "published": "2026-12-16T15:38:23.000Z",
+   "fields": [
+    "economy"
+   ],
+   "summary": "EU, 대북 제재 강화"
+  },
+  {
    "id": "오늘의북한날씨북부지역눈중부이남등비눈예보",
    "title": "〔오늘의 북한 날씨〕북부 지역 눈, 중부 이남 등 비·눈 예보",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EQkV0VFF5U1Jlcl9KYnRTeVk5UXFOS3dSN0FrbXczdmtPdDVLR1dBbzdzSF9BMEY3a29Ib21Wb1VpV21DRDl1b2RJYm5sTVVwMVg2MXdScGpFbHlOd0dyWWhfS2s3Sk9Qdm5v?oc=5",
@@ -267,6 +1966,16 @@
    "published": "2026-12-16T15:31:00.000Z",
    "fields": [],
    "summary": "〔오늘의 북한 날씨〕북부 지역 눈, 중부 이남 등 비·눈 예보"
+  },
+  {
+   "id": "コラム北朝鮮はインターネットサイトの管理からきちんと行うべきだ",
+   "title": "[コラム] 北朝鮮はインターネットサイトの管理からきちんと行うべきだ",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yQ1FCd1N1ZVEwSmptWDNHU2V5SDhpcDFuQzAwbTNHV1J3RzFRWGZ4Y0FRNGxIV0xHeTU5a2lmSFIyT1FVSHJ5Yk02dUdNLVJ4N2ZwSXdRMTVYeFZ2TzMzU0JVQnF6b0hjWEV30gFuQVVfeXFMT1BzOENRZUpaQ0RzXzZJN29OOWl5RjlQN1YzVlhTMzJKTHgxbG0xWmY2a2RZcnhKREphdnRza2ZkSFVYVExfZGJUdDUxdXFrM2czYjFkT0twT1Z1OV9iVmdIaENHVzZCMjQ1LUU5a2c?oc=5",
+   "source": "NK경제",
+   "country": "JP",
+   "published": "2026-12-16T15:30:27.000Z",
+   "fields": [],
+   "summary": "[칼럼] 북한은 인터넷 사이트 관리에서 제대로해야합니다."
   },
   {
    "id": "путинпоручилусовершенствоватьподготовкуподразделенийпоборьбесбпла",
