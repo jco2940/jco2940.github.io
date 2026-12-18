@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,28 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.1177/13675494261497858",
+   "title": "Inter-Asian orientalism, inter-Asian referencing: North Korea on RedNote",
+   "authors": [
+    "Xiaofei Yang",
+    "Shiyang Zhu"
+   ],
+   "date": "2026-12-16",
+   "venue": "European Journal of Cultural Studies",
+   "countries": [
+    "CN",
+    "AU"
+   ],
+   "lang": "en",
+   "topics": [
+    "education"
+   ],
+   "url": "https://doi.org/10.1177/13675494261497858",
+   "source": "openalex",
+   "added": "2026-12-18",
+   "titleKo": "아시아 간 오리엔탈리즘, 아시아 간 참조: RedNote의 북한"
   },
   {
    "id": "doi:10.5281/zenodo.25243871",
@@ -165,6 +187,26 @@
    "source": "openalex",
    "added": "2026-12-12",
    "titleKo": "한국에 거주하는 북한 난민의 국가 잠복결핵 검사 및 치료 프로그램 전후의 활동성 결핵 발생, 2008-2023."
+  },
+  {
+   "id": "doi:10.18253/kart.2026.26.3.10",
+   "title": "Applying AEDP portrayals for recovery from ambiguous loss : A case study of a North Korean defector",
+   "authors": [
+    "Myung Hee Jun"
+   ],
+   "date": "2026-12-10",
+   "venue": "Korean Journal of Arts Therapy",
+   "countries": [
+    "KR"
+   ],
+   "lang": "ko",
+   "topics": [
+    "diaspora"
+   ],
+   "url": "https://doi.org/10.18253/kart.2026.26.3.10",
+   "source": "openalex",
+   "added": "2026-12-18",
+   "titleKo": "모호한 상실의 회복을 위한 AEDP 묘사의 적용 : 탈북자의 사례를 중심으로"
   },
   {
    "id": "doi:10.3390/su182312477",
@@ -514,6 +556,25 @@
    "source": "openalex",
    "added": "2026-12-06",
    "titleKo": "한국 근현대사에서 남북 태권도 거버넌스의 차이"
+  },
+  {
+   "id": "doi:10.37582/cspp.2026.20.3.35",
+   "title": "The Limits of Institutions Without Policy : The Impact of North Korea's Socialist Enterprise Responsibility System on Economic Development",
+   "authors": [
+    "Ji Hyung Park",
+    "Myeongsook Baek"
+   ],
+   "date": "2026-11-30",
+   "venue": "The Journal of Convergence Society and Public Policy",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "economy"
+   ],
+   "url": "https://doi.org/10.37582/cspp.2026.20.3.35",
+   "source": "openalex",
+   "added": "2026-12-18",
+   "titleKo": "정책 없는 제도의 한계 : 북한 사회주의 기업책임제가 경제발전에 미치는 영향"
   },
   {
    "id": "doi:10.20970/kasw.2026.78.4.004",
