@@ -18,6 +18,29 @@
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
   },
   {
+   "id": "doi:10.2166/hydro.2026.129",
+   "title": "Adaptive gate-operation scheduling for reservoir safety and aquaculture salinity management in a tide-dominated estuary: a case study of Kangryong Lake, DPRK",
+   "authors": [
+    "Hong Yon Ri",
+    "Ju-Song Kim",
+    "Kum‐Ryong Jo",
+    "Su-Ryon Ri"
+   ],
+   "date": "2026-12-17",
+   "venue": "Journal of Hydroinformatics",
+   "countries": [
+    "KP"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.2166/hydro.2026.129",
+   "source": "openalex",
+   "added": "2026-12-19",
+   "titleKo": "조수가 지배적인 하구의 저수지 안전과 양식 염분 관리를 위한 적응형 수문 작동 일정: 북한 강룡호 사례 연구"
+  },
+  {
    "id": "doi:10.1177/13675494261497858",
    "title": "Inter-Asian orientalism, inter-Asian referencing: North Korea on RedNote",
    "authors": [
@@ -424,6 +447,24 @@
    "source": "openalex",
    "added": "2026-12-03",
    "titleKo": "북한 정책의 신념 기반과 통일 태도: 전투적 국제주의와 협력적 국제주의"
+  },
+  {
+   "id": "doi:10.33518//hs.17.3",
+   "title": "China’s Changing Stance toward the Yan’an Faction and Sino–North Korean Relations : From the Korean War to the Withdrawal of the Chinese People’s Volunteers in 1958",
+   "authors": [
+    "Sangjun Han"
+   ],
+   "date": "2026-11-30",
+   "venue": "Human Sciences",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.33518//hs.17.3",
+   "source": "openalex",
+   "added": "2026-12-19",
+   "titleKo": "옌안파에 대한 중국의 입장변화와 북중관계 : 한국전쟁부터 1958년 중국인민지원군 철수까지"
   },
   {
    "id": "doi:10.18588/202611.00a791",
