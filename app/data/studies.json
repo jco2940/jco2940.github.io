@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -292,6 +292,24 @@
    "titleKo": "프롤레타리아 국제주의와 민족주의 사이: 냉전 시대의 북중 관계"
   },
   {
+   "id": "doi:10.1142/s1793930526000280",
+   "title": "Cold Peace on the Korean Peninsula: A Strategy for Seoul after Pyongyang’s Two-state Turn",
+   "authors": [
+    "Jung KIM"
+   ],
+   "date": "2026-12-01",
+   "venue": "East Asian Policy",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.1142/s1793930526000280",
+   "source": "openalex",
+   "added": "2026-12-19",
+   "titleKo": "한반도의 냉전적인 평화: 북한의 두 국가 전환 이후 서울의 전략"
+  },
+  {
    "id": "doi:10.5038/1944.0472.19.4.2929",
    "title": "Tactical Nuclear Weapons in Comparative Perspective: NATO During the Cold War, Pakistan, North Korea, and Russia in Ukraine",
    "authors": [
@@ -569,7 +587,8 @@
    "countries": [],
    "lang": "en",
    "topics": [
-    "economy"
+    "economy",
+    "politics"
    ],
    "url": "https://doi.org/10.37582/cspp.2026.20.3.35",
    "source": "openalex",
@@ -1713,6 +1732,26 @@
    "source": "openalex",
    "added": "2026-11-20",
    "titleKo": "북한 음악계의 형성, 1945~1950년: 당-국가와 소련의 음악 조직을 참고로"
+  },
+  {
+   "id": "doi:10.24412/2686-7702-2026-3-22-33",
+   "title": "Политический курс Такаити Санаэ в отношении КНДР",
+   "authors": [
+    "Домахина Юлия Андреевна"
+   ],
+   "date": "2026-10-14",
+   "venue": "Восточная Азия: факты и аналитика",
+   "countries": [
+    "RU"
+   ],
+   "lang": "ru",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.24412/2686-7702-2026-3-22-33",
+   "source": "openalex",
+   "added": "2026-12-19",
+   "titleKo": "사나에 다카이치의 대북정책"
   },
   {
    "id": "doi:10.1080/14781158.2026.2743740",
