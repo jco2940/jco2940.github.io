@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -467,6 +467,26 @@
    "titleKo": "옌안파에 대한 중국의 입장변화와 북중관계 : 한국전쟁부터 1958년 중국인민지원군 철수까지"
   },
   {
+   "id": "doi:10.23895/kdijep.2026.48.4.105",
+   "title": "Do North Korean State-Media Reports Track Real Activity? Firm-Level Evidence from Nighttime Light †",
+   "authors": [
+    "Jinwook Nam"
+   ],
+   "date": "2026-11-30",
+   "venue": "한국개발연구",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "economy"
+   ],
+   "url": "https://doi.org/10.23895/kdijep.2026.48.4.105",
+   "source": "openalex",
+   "added": "2026-12-22",
+   "titleKo": "북한 국영 언론 보도는 실제 활동을 추적하는가? 야간 조명을 통한 기업 차원의 증거 †"
+  },
+  {
    "id": "doi:10.18588/202611.00a791",
    "title": "From Appropriation to Alignment: North Korea, China, and South Korea’s Divergent Paths in AI Governance",
    "authors": [
@@ -574,6 +594,25 @@
    "source": "openalex",
    "added": "2026-12-12",
    "titleKo": "롤스의 『인민법』을 평화와 공존의 윤리로 다시 읽기: 공화국에 대한 인식과 도덕교육에 대한 함의"
+  },
+  {
+   "id": "doi:10.31779/plj.27.4.202611.003",
+   "title": "Special Social Security Provisions for North Korean Defectors: Constitutional Justification and Legislative Issues in National Basic Livelihood Security and the National Pension Scheme",
+   "authors": [
+    "Soo Jeong Yun"
+   ],
+   "date": "2026-11-30",
+   "venue": "Public Law Journal",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "diaspora",
+    "elderly"
+   ],
+   "url": "https://doi.org/10.31779/plj.27.4.202611.003",
+   "source": "openalex",
+   "added": "2026-12-22",
+   "titleKo": "탈북자를 위한 사회보장 특별규정: 국민기초생활보장과 국민연금제도의 헌법적 정당성과 입법적 쟁점"
   },
   {
    "id": "doi:10.34243/jcas.13.4.243",
