@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -16,6 +16,46 @@
    "source": "crossref",
    "added": "2026-11-02",
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
+  },
+  {
+   "id": "doi:10.20326/kems.76.4.395",
+   "title": "The Supporting Role of the South Korean Church in Rebuilding the North Korean Church after Reunification : Outsider Limitations and Agency in Contextualization",
+   "authors": [
+    "Jin Jun"
+   ],
+   "date": "2026-12-31",
+   "venue": "The Journal of Korean Evangelical Missiological Society",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.20326/kems.76.4.395",
+   "source": "openalex",
+   "added": "2026-12-23",
+   "titleKo": "통일 후 북한교회 재건을 위한 한국교회의 지원적 역할: 외부인의 제한과 상황화의 주체"
+  },
+  {
+   "id": "doi:10.5281/zenodo.25469713",
+   "title": "Paper: An Interdependence Model of Food, Currency, and Security in East Asia — De-escalation on the Korean Peninsula through Agricultural Labor Complementation in Heilongjiang and RMB Settlement, and the Shift in U.S. Maritime Strategy — Author: Hideo Kajino Date: December 21, 2026 License: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0) Abstract This paper integrates and analyzes three structural challenges within a single economic and geopolitical equilibrium model: China's shortage of agricultural labor and vulnerability in domestic food supply, North Korea's economic isolation and lack of settlement currency, and the United States' pursuit of alliance cost optimization and focus on maritime sea-lane defense. We propose a \"Sino-North Korean Interdependence Model\" in which North Korea establishes global enterprises to cultivate large-scale farmland in China's Heilongjiang Province, the Chinese Communist Party (CCP) and military control the distribution interests of the central market, and North Korea receives Renminbi (RMB) as a settlement currency backed by real demand. By forcing both parties to share \"vital survival interests (food, foreign currency, and vested interests),\" this structure eliminates the rational incentive for military invasion and structurally lowers the risk of war. Furthermore, we argue that establishing this equilibrium on the continent justifies cost reduction through the withdrawal of U.S. Forces Korea (USFK) while relatively enhancing the strategic value of the Japanese archipelago (U.S. Forces Japan and the Japan-U.S. Alliance) as a keystone for sea-lane defense. 1. Introduction Conventional East Asian security theory has focused on ideological confrontation and military deterrence (nuclear/missile capabilities and sanctions). However, international affairs in the late 2020s have shifted to a phase where the sustainability of the real economy, constraints on physical resources (food, water, energy, and labor), and the fiscal viability of states dictate security policy. The purpose of this paper is to logically connect the following three hypotheses to identify a new \"equilibrium point of war deterrence\" in East Asia: * China's food problem is manifesting less as an \"impact on global markets\" and more as a \"domestic risk of starvation for China itself,\" driven by a shortage of agricultural workers and heavy reliance on imports. * If an ecosystem of \"agricultural labor × RMB × shared interests\" is established between China and North Korea, the CCP will lose its rationale to attack the Korean Peninsula by force, thereby easing military tensions. * De-escalation on the continent will simultaneously promote U.S. cost reduction via the withdrawal of USFK and elevate the strategic significance of the U.S. military presence in Japan for sea-lane defense. 2. Structure of Domestic Food Security Risks in China The core of China's food problem lies not in the size of its rural-registered population, but in the rapid decline and aging of the active farming population actually engaged in agriculture. 2.1 Physical Constraints and the Severance of Human Capital While China accounts for approximately 18% of the world's population, it possesses only about 9% of the world's arable land and roughly 6% of its freshwater resources [1], [2]. In addition to farmland conversion caused by industrialization and water depletion in the north, the outflow of younger generations to urban areas (migrant workers) is severing the transmission of agricultural technology and on-site farming capacity [3]. 2.2 \"Domestic Starvation Risk\" Driven by Import Dependency As dietary habits have become more Westernized and meat-intensive, demand for feed grains and soybeans has surged, driving down China's calorie-based food self-sufficiency rate (from 90.4% in 2014 to 73.7% in 2023) [4]. Depending on imports for over 26% of its food means that if sea lanes are disrupted or international sanctions are imposed, \"approximately one-quarter of the domestic food supply disappears the moment imports stop.\" Even if the government attempted an emergency increase in production during a contingency or extreme weather event, the farming population required to execute it no longer exists. Consequently, a \"scenario in which its own citizens starve\" has become a realistic risk to regime survival for the Chinese government. In response to this sense of crisis, Beijing enacted the Food Security Law in 2024 to strengthen legal mandates for farmland protection and stockpiling [5]. 3. Design of the \"Sino-North Korean Interdependence Model\" and Deterrence Mechanism By connecting China's food and labor shortages identified in the previous chapter with the economic needs of neighboring North Korea, an interdependence scheme composed of the following three elements is derived: * Production (North Korean side): North Korea establishes legally incorporated global enterprises to deploy organized labor",
+   "authors": [
+    "Hideo Kajino",
+    "Hideo Kajino"
+   ],
+   "date": "2026-12-21",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "diaspora",
+    "economy",
+    "elderly",
+    "politics"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.25469713",
+   "source": "openalex",
+   "added": "2026-12-23",
+   "titleKo": "논문: 동아시아의 식량, 통화, 안보의 상호의존 모델 — 헤이룽장성 및 위안화 정착지의 농업 노동 보완을 통한 한반도의 긴장 완화 및 미국 해양 전략의 변화 — 저자: Hideo Kajino 날짜: 2026년 12월 21일 라이센스: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0) Abstract This 이 논문은 단일 경제 및 지정학적 균형 모델 내에서 세 가지 구조적 문제, 즉 중국의 농업 노동력 부족과 국내 식량 공급의 취약성, 북한의 경제적 고립 및 결제 통화 부족, 미국의 동맹 비용 최적화 추구 및 해상 항로 방어에 중점을 두고 통합하고 분석합니다. 우리는 북한이 중국 흑룡강성에 대규모 농지를 경작하기 위해 글로벌 기업을 설립하고, 중국 공산당(CCP)이 군사적으로 중앙시장의 분배 이익을 통제하고, 북한이 실수요에 의해 뒷받침되는 결제통화로 위안화(RMB)를 받는 '중북 상호의존 모델'을 제안한다. 이 구조는 양측이 '생존이익(식량, 외화, 기득권)'을 공유하도록 함으로써 군사적 침략에 대한 합리적인 유인을 제거하고 전쟁 위험을 구조적으로 낮추는 구조이다. 또한, 대륙에서 이러한 균형을 구축하는 것은 주한미군 철수를 통한 비용 절감을 정당화하는 동시에 해로방어의 핵심인 일본 열도(주일미군과 일미동맹)의 전략적 가치를 상대적으로 높이는 것이라고 주장한다. 1. 서론 기존의 동아시아 안보이론은 이념대결과 군사억제(핵·미사일 능력 및 제재)에 초점을 맞춰왔다. 그러나 2020년대 후반 국제정세는 실물경제의 지속가능성, 물적자원(식량, 물, 에너지, 노동)의 제약, 국가의 재정적 생존가능성이 안보정책을 좌우하는 국면으로 전환됐다. 본 논문의 목적은 동아시아의 새로운 \"전쟁 억제 균형점\"을 확인하기 위해 다음 세 가지 가설을 논리적으로 연결하는 것입니다. * 중국의 식량 문제는 농업 노동자 부족과 수입에 대한 과도한 의존으로 인해 \"세계 시장에 대한 영향\"이라기보다는 \"중국 자체의 국내 기아 위험\"으로 나타나고 있습니다. * 중국과 북한 사이에 '농업노동×위안화×공동 이익'의 생태계가 구축되면 중국 공산당이 한반도를 무력으로 공격할 명분을 잃어 군사적 긴장이 완화될 것이다. * 대륙에서의 긴장 완화는 주한미군 철수를 통한 미국의 비용 절감을 동시에 촉진하는 동시에 해상로 방어를 위한 주일 미군 주둔의 전략적 중요성을 높일 것입니다. 2. 중국 국내 식량안보 위험구조 중국 식량문제의 핵심은 농촌등록인구의 규모에 있는 것이 아니라 실제로 농업에 종사하는 영농인구의 급격한 감소와 노령화에 있다. 2.1 물리적 제약과 인적 자본의 단절 중국은 세계 인구의 약 18%를 차지하지만 세계 경작지의 약 9%와 담수 자원의 약 6%를 보유하고 있다[1], [2]. 북부지역의 산업화와 물 고갈로 인한 농지전용과 더불어 젊은 세대(이주노동자)의 도시지역 유출로 인해 농업기술의 전승과 현장 농업능력이 단절되고 있다[3]. 2.2 수입의존으로 인한 '국내 기아위험' 식습관이 서구화되고 육류집약화되면서 사료용 곡물과 대두에 대한 수요가 급증하여 중국의 칼로리 기반 식량 자급률이 2014년 90.4%에서 2023년 73.7%로 하락했다[4]. 식량의 26% 이상을 수입에 의존한다는 것은 해상 항로가 중단되거나 국제 제재가 가해질 경우 \"수입이 중단되는 순간 국내 식량 공급의 약 4분의 1이 사라진다\"는 의미입니다. 만일의 사태나 기상 이변이 발생하는 동안 정부가 긴급 생산량 증대를 시도하더라도 이를 실행하는 데 필요한 농업인구는 더 이상 존재하지 않습니다. 결과적으로 '자국민이 굶어 죽는 시나리오'는 중국 정부에게 정권 생존에 대한 현실적인 위험이 됐다. 이러한 위기감에 대응하여 중국은 농지 보호 및 비축에 대한 법적 의무를 강화하기 위해 2024년 식량 안보법을 제정했습니다[5]. 3. '중·북 상호의존모델' 및 억제기제 설계 앞 장에서 파악한 중국의 식량 및 노동력 부족과 이웃 북한의 경제적 수요를 연결함으로써 다음 세 가지 요소로 구성된 상호의존 방안이 도출된다."
   },
   {
    "id": "doi:10.2166/hydro.2026.129",
@@ -409,6 +449,24 @@
    "titleKo": "북한 체제위기와 '적대적 두 국가론'으로의 전환에 관한 연구"
   },
   {
+   "id": "doi:10.35559/tjoh.69.11",
+   "title": "A Study on the Conceptualization Patterns of Surgical Technical Terms in South and North Korea",
+   "authors": [
+    "JiaWang Chen"
+   ],
+   "date": "2026-11-30",
+   "venue": "The Journal of Humanities",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "health"
+   ],
+   "url": "https://doi.org/10.35559/tjoh.69.11",
+   "source": "openalex",
+   "added": "2026-12-23",
+   "titleKo": "남북한의 외과기술용어 개념화 패턴에 관한 연구"
+  },
+  {
    "id": "doi:10.21716/tkfl.84.7",
    "title": "An Analysis of South Korean Research Trends in Korean Language Education in North Korea",
    "authors": [
@@ -465,6 +523,28 @@
    "source": "openalex",
    "added": "2026-12-19",
    "titleKo": "옌안파에 대한 중국의 입장변화와 북중관계 : 한국전쟁부터 1958년 중국인민지원군 철수까지"
+  },
+  {
+   "id": "doi:10.37248/krpt.2026.11.32.2.35",
+   "title": "Divergent Historical Understandings and Fractures in the Empathetic Sphere between South and North Korea: The Donghak Peasant Revolution and the Jeju 4·3",
+   "authors": [
+    "Youngjae Yi"
+   ],
+   "date": "2026-11-30",
+   "venue": "정치사상연구",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "education",
+    "humanrights",
+    "politics"
+   ],
+   "url": "https://doi.org/10.37248/krpt.2026.11.32.2.35",
+   "source": "openalex",
+   "added": "2026-12-23",
+   "titleKo": "남북한의 서로 다른 역사적 이해와 공감장의 균열: 동학농민혁명과 제주4·3"
   },
   {
    "id": "doi:10.23895/kdijep.2026.48.4.105",
@@ -525,6 +605,24 @@
    "source": "openalex",
    "added": "2026-11-29",
    "titleKo": "남한의 대안학교에 다니는 탈북 학생들의 미디어 표현: 비판적 담론 분석에 대한 사회 행위자 네트워크 모델 접근"
+  },
+  {
+   "id": "doi:10.46322/krinsq.11.3.6",
+   "title": "North Korea’s Parallel Development of Nuclear and Conventional Forces: Intent and Prospects Through the Lens of ‘Combination’",
+   "authors": [
+    "Tae Hyun Kim"
+   ],
+   "date": "2026-11-30",
+   "venue": "KRINS QUARTERLY",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.46322/krinsq.11.3.6",
+   "source": "openalex",
+   "added": "2026-12-23",
+   "titleKo": "북한의 핵무기와 재래식 무기 병진개발: ‘병합’으로 본 의도와 전망"
   },
   {
    "id": "doi:10.52946/jfp.2026.6.2.117",
@@ -607,7 +705,8 @@
    "lang": "en",
    "topics": [
     "diaspora",
-    "elderly"
+    "elderly",
+    "youth"
    ],
    "url": "https://doi.org/10.31779/plj.27.4.202611.003",
    "source": "openalex",
@@ -633,6 +732,43 @@
    "source": "openalex",
    "added": "2026-12-03",
    "titleKo": "코로나19 이후 중국-북한 식품산업의 구조적 재구성 - 생산-소비 관계를 중심으로 분석 -"
+  },
+  {
+   "id": "doi:10.46226/jss.2026.7.33.3.569",
+   "title": "Tasks and Policy Recommendations for the South Korean Government and Military to Achieve Superiority in Drone and Counter-Drone Warfare against North Korea: Focusing on a Whole-of-Government Approach to the Revolution in Military Affairs",
+   "authors": [
+    "Chang-kuk Choi"
+   ],
+   "date": "2026-11-30",
+   "venue": "",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "humanrights",
+    "politics"
+   ],
+   "url": "https://doi.org/10.46226/jss.2026.7.33.3.569",
+   "source": "openalex",
+   "added": "2026-12-23",
+   "titleKo": "대북 드론 및 대드론전의 우위 확보를 위한 우리 정부와 군의 과제와 정책제언: 군사혁명에 대한 범정부적 접근을 중심으로"
+  },
+  {
+   "id": "doi:10.46322/krinsq.11.3.2",
+   "title": "The Dilemma Between Deterrence Credibility and Crisis Stability: A Study of South Korea’s Deterrence Posture toward North Korea",
+   "authors": [
+    "Jihyeon Kang"
+   ],
+   "date": "2026-11-30",
+   "venue": "KRINS QUARTERLY",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.46322/krinsq.11.3.2",
+   "source": "openalex",
+   "added": "2026-12-23",
+   "titleKo": "억제 신뢰성과 위기안정성 사이의 딜레마: 한국의 대북 억제태세에 관한 연구"
   },
   {
    "id": "doi:10.51223/kosoma.2026.11.20.4.57-77",
