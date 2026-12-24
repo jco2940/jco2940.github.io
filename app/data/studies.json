@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -1910,6 +1910,25 @@
    "source": "openalex",
    "added": "2026-10-24",
    "titleKo": "조선민주주의인민공화국 이념담론의 변천, 1994~2000년: “붉은 깃발”과 “강성대국”"
+  },
+  {
+   "id": "openalex:W7254025058",
+   "title": "Masovni mediji u totalitarističkom režimu na primjeru Sjeverne Koreje",
+   "authors": [
+    "Patricia Sabalić"
+   ],
+   "date": "2026-10-19",
+   "venue": "University of Zadar Institutional Repository",
+   "countries": [],
+   "lang": "hr",
+   "topics": [
+    "health",
+    "politics"
+   ],
+   "url": "https://urn.nsk.hr/urn:nbn:hr:162:207417",
+   "source": "openalex",
+   "added": "2026-12-24",
+   "titleKo": "전체주의 정권의 대중매체에서 북한을 예로 든다."
   },
   {
    "id": "doi:10.71069/bhr3.26.ml06",
