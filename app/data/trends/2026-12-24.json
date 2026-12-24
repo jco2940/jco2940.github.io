@@ -2,6 +2,28 @@
  "date": "2026-12-24",
  "items": [
   {
+   "id": "russianorthkoreaopenfirsteverroadbridge",
+   "title": "Russia, North Korea Open First-Ever Road Bridge",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObVFUNmd1RTRpMjY5WFJYc3V5akg5MjVCWW9kYzlYQ2ZyUXlMNGh4c1pWaTRRVzFUZ3hkdlJWUW9OT2VndWx4bzFIbl9JVmJJaEFSNzVVVy1LbldfaXBjV0pYMFJsZ2toUlBaTDJjRFRGaTQ0S2hHc1RKa3QxRUotV0hR0gGHAUFVX3lxTFBvdW1CNGZ1NFRkcjVmVEdXQV91Nnh2LXRtdDFGSkw5aWVrWktvZkZOM2N6MnJZQmNwdnZfcGFacWMyWkdIS1dRRnRESWdwN0labk5rZFN3R2xEUU5HNTRzR05lQkpVZm1RM285aEFOdXQ3OWZlclNPdE5ZT3VvUzZJam5nV0NuNA?oc=5",
+   "source": "tovima.com",
+   "country": "GB",
+   "published": "2026-12-24T14:58:19.000Z",
+   "fields": [],
+   "summary": "러시아와 북한이 사상 최초로 도로 교량을 개통했습니다."
+  },
+  {
+   "id": "whydoesnorthkoreainvestsomuchinnuclearweapons",
+   "title": "Why does North Korea invest so much in nuclear weapons?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdU5zdUFpMnNxSnVPcFpTQjZJV2k1LU1oMjQ2V3lMUHN3NjRIcDlRQ00zSEVVVkJGU2ZrRklnNnJwY2VHWllPckk0TThhNmdsSUJlR3ZfLUJ5QTRpS2VGODVWQlp0NVlGNGFXSDc1aGZBTWFwaEdMekVhZXpRcmdhQ2VsSDRTSVdhdWRoY0JMZDdGMWh0Y0RGRkppQzBNdw?oc=5",
+   "source": "The Business Standard",
+   "country": "GB",
+   "published": "2026-12-24T14:48:11.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "북한은 왜 핵무기에 그렇게 많은 투자를 하는가?"
+  },
+  {
    "id": "ножвспинукремлюлисныйотомпочемукимченынвнезапноперекрылпоставкиоружияпутину",
    "title": "Нож в спину Кремлю: Лисный о том, почему Ким Чен Ын внезапно перекрыл поставки оружия Путину",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcTZhUk5lNlZTVjB0YmJzblFVcXp3ZFVJSnVLOEJ3NjZzRlA0a0h6dnF4c044ekFxV280RkFjZEtFTThBODBkTWk5SG05aFd2cFU3aEt1TGN5S1RkWlUtWVloRUdGb1lYYTdlbmZxaG1WTVIwdmlqRV9BejNrMzNrWjNCVGt4b1hkRmVueDNhUmM5WjIySTMxTWFnRdIBoAFBVV95cUxPYnlHeG8zcnRZQ3RLRVNlZG5NdUNpbGEwZVZxaEN6NUdfdFcxbXZPZUdiUUlPY2p0bnoxNUFmOGViMGdtRlhrZ3NLRG0tV3FTQkwxS05DTUQtZVVERzFjOUxyYW5mSnkwSU5mYnphSTRYSWtGLWR2QmM0dGJKekY3cmRHWkd3SzNTSnoxbUVPQ2RxVHU5MjlIUGtrbXQ5Z2pv?oc=5",
@@ -238,6 +260,18 @@
     "security"
    ],
    "summary": "[사설] 한국이 내세우지 않으면 미국과 중국이 '북한 비핵화'를 추진할 것인가."
+  },
+  {
+   "id": "写真北朝鮮の軍事力最新2026年11月23438",
+   "title": "【写真】北朝鮮の軍事力 最新(2026年11月) (23/438)",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PVlM4VnVoVWhWTkYxX1lxSFpPU1RxUG5acnVrZXNfdGt3WjZqY1R1WFFyRGk1bHd5aU51V3lHa1VaVkNSUmlqVWJPQ29mb3BnZ3V3YV90NnhJQW9HN0o4a01SUWQySndQY1B1T1hQSFVFT243Y3NvSA?oc=5",
+   "source": "時事通信ニュース",
+   "country": "JP",
+   "published": "2026-12-24T10:56:14.000Z",
+   "fields": [
+    "security"
+   ],
+   "summary": "【사진】북한의 군사력 최신(2026년 11월) (23/438)"
   },
   {
    "id": "поставляетликндроружиероссиивbloombergраскрылиданные",
@@ -1504,6 +1538,18 @@
     "security"
    ],
    "summary": "블룸버그 “북한, 드론 사용 증가로 대러 무기 공급 사실상 중단”"
+  },
+  {
+   "id": "サンタクロース世界一周へ出発子どもにプレゼントをフィンランドで恒例の出発式",
+   "title": "サンタクロース 世界一周へ出発 子どもにプレゼントを フィンランドで恒例の出発式",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKTHZjdEU3bThib21wV0cxMUVrTFdVY21VckRrcVhObXVoc3JsMWVJWkZFOGU4bGwxYzRIcmdEOUdaVVFUS0RybEtUekE3UlBFYzZzM3RFVktOaDQ?oc=5",
+   "source": "ABEMA",
+   "country": "JP",
+   "published": "2026-12-24T04:37:59.000Z",
+   "fields": [
+    "youth"
+   ],
+   "summary": "산타클로스 세계 일주로 출발 아이에게 선물을 핀란드에서 항례의 출발식"
   },
   {
    "id": "кндрпочтипрекратилапоставлятьоружиеибоеприпасывроссиюbloomberg",
@@ -2885,6 +2931,16 @@
     "security"
    ],
    "summary": "미국의 전시작전통제권 전환 이후 증원계획 수정될 듯"
+  },
+  {
+   "id": "ハルビン冬季アジア大会北朝鮮に初メダルフィギュアペアが銀",
+   "title": "＜ハルビン冬季アジア大会＞北朝鮮に初メダル…フィギュアペアが「銀」",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSzJpa2VnNmpwMFhSaUU1c1dpYTVpYVZCU0lra1dqSmxfRlJ5Yjg3R29FUFVzSGh6N2t5WnVrVUJZZjF1enIzczNDRTRVZ2JsM2RwRzl6U0ZyNVhXNU05SUFtT1pWMExvSEE4SC1XT0d2Nkc1R0VfYk5raUxMZmFRRW5PNmc2Zw?oc=5",
+   "source": "中央日報",
+   "country": "JP",
+   "published": "2026-12-23T22:12:00.000Z",
+   "fields": [],
+   "summary": "<하얼빈 동계아시아대회> 북한 첫 메달…피규어 페어가 '은'"
   },
   {
    "id": "特朗普推动年内会见朝鲜金正恩11月apec会面可能性",
