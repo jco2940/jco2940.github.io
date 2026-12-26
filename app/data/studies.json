@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -18,6 +18,28 @@
    "titleKo": "부록 C: 북한의 인권, 거버넌스, 발전을 모니터링하고 발전시키는 주요 기관"
   },
   {
+   "id": "doi:10.7780/kjrs.2026.42.6.11",
+   "title": "Satellite-Inferred Annual Land-Use and Land-Cover Trajectory Analysis in Five North Korean Urban Regions from 2020 to 2025",
+   "authors": [
+    "Hyeonseong Choi",
+    "Yeseok Lee",
+    "Yongil Kim"
+   ],
+   "date": "2026-12-31",
+   "venue": "대한원격탐사학회지",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "economy"
+   ],
+   "url": "https://doi.org/10.7780/kjrs.2026.42.6.11",
+   "source": "openalex",
+   "added": "2026-12-26",
+   "titleKo": "2020년부터 2025년까지 북한 5개 도시 지역의 위성 추정 연간 토지 이용 및 토지 피복 궤적 분석"
+  },
+  {
    "id": "doi:10.20326/kems.76.4.395",
    "title": "The Supporting Role of the South Korean Church in Rebuilding the North Korean Church after Reunification : Outsider Limitations and Agency in Contextualization",
    "authors": [
@@ -34,6 +56,84 @@
    "source": "openalex",
    "added": "2026-12-23",
    "titleKo": "통일 후 북한교회 재건을 위한 한국교회의 지원적 역할: 외부인의 제한과 상황화의 주체"
+  },
+  {
+   "id": "doi:10.1111/pafo.70050",
+   "title": "Finding My Place in the Stars: North Korea's Space Discourse and Regime Legitimation",
+   "authors": [
+    "Yun Hee‐Soo",
+    "Park Min‐Hyoung"
+   ],
+   "date": "2026-12-23",
+   "venue": "Pacific Focus",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.1111/pafo.70050",
+   "source": "openalex",
+   "added": "2026-12-26",
+   "titleKo": "별 속에서 나의 자리 찾기: 북한의 우주 담론과 정권 합법화"
+  },
+  {
+   "id": "doi:10.14456/pulsejournal.2026.10",
+   "title": "IDEOLOGICAL ENCODING IN NORTH KOREAN CLASSICAL MUSIC: A COMPARATIVE MUSICOLOGICAL ANALYSIS OF SOCIALIST REALISM AND JUCHE DURING THE COLD WAR",
+   "authors": [
+    "Sang-eun Hwang"
+   ],
+   "date": "2026-12-23",
+   "venue": "NRCT Data Center",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.14456/pulsejournal.2026.10",
+   "source": "openalex",
+   "added": "2026-12-26",
+   "titleKo": "북한 클래식음악의 사상적 부호화: 냉전시기 사회주의 리얼리즘과 주체사상의 음악학적 비교 분석"
+  },
+  {
+   "id": "doi:10.24158/spp.2026.11.14",
+   "title": "Innovations in the Education System of the DPRK in 2025–2026: A Case Study of Official Sources",
+   "authors": [
+    "А.Ф. Синякова"
+   ],
+   "date": "2026-12-23",
+   "venue": "Общество социология психология педагогика",
+   "countries": [
+    "RU"
+   ],
+   "lang": "en",
+   "topics": [
+    "education",
+    "politics"
+   ],
+   "url": "https://doi.org/10.24158/spp.2026.11.14",
+   "source": "openalex",
+   "added": "2026-12-26",
+   "titleKo": "2025~2026년 북한 교육 시스템 혁신: 공식 출처 사례 연구"
+  },
+  {
+   "id": "doi:10.5281/zenodo.25570503",
+   "title": "The North Korean Intelligence & State Secrets Iceberg — Companion Bibliography & Documentary Sources",
+   "authors": [
+    "Seung-Il Ryu"
+   ],
+   "date": "2026-12-23",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.25570503",
+   "source": "openalex",
+   "added": "2026-12-26",
+   "titleKo": "북한 정보 및 국가기밀 빙산 — 동반 참고문헌 및 다큐멘터리 출처"
   },
   {
    "id": "doi:10.5281/zenodo.25469713",
@@ -160,6 +260,26 @@
    "source": "openalex",
    "added": "2026-12-16",
    "titleKo": "북한 비핵화의 전망: 도전, 위험, 제안 – 오스카 피에트레비츠 박사와의 인터뷰"
+  },
+  {
+   "id": "openalex:W7254384263",
+   "title": "ASEAN regional forum needs to engage North Korea too",
+   "authors": [
+    "Kim Beng Phar",
+    "Luthfy Hamzah"
+   ],
+   "date": "2026-12-14",
+   "venue": "The International Islamic University Malaysia Repository (The International Islamic University Malaysia)",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "economy",
+    "politics"
+   ],
+   "url": "https://irep.iium.edu.my/134377/7/134377_ASEAN%20regional%20forum%20needs%20to%20engage%20North%20Korea%20too%20_%20Awani%20International.pdf",
+   "source": "openalex",
+   "added": "2026-12-26",
+   "titleKo": "아세안 지역포럼, 북한도 참여해야"
   },
   {
    "id": "doi:10.1017/nps.2026.10199",
