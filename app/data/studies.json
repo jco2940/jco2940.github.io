@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -56,6 +56,27 @@
    "source": "openalex",
    "added": "2026-12-23",
    "titleKo": "통일 후 북한교회 재건을 위한 한국교회의 지원적 역할: 외부인의 제한과 상황화의 주체"
+  },
+  {
+   "id": "openalex:W7254744795",
+   "title": "BETWEEN SOCIALIST REALISM AND JUCHE:: NORTH KOREAN CLASSICAL MUSIC IN THE COLD WAR CULTURAL SPHERE",
+   "authors": [
+    "Sang-eun Hwang",
+    "Yoonil Auh"
+   ],
+   "date": "2026-12-23",
+   "venue": "Pulse: Journal for Music and Interdisciplinary Practices",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://so18.tci-thaijo.org/index.php/pulsejournal/article/view/Vol7_2_4",
+   "source": "openalex",
+   "added": "2026-12-27",
+   "titleKo": "사회주의 리얼리즘과 주체 사이:: 냉전 문화권 속의 북한 고전음악"
   },
   {
    "id": "doi:10.1111/pafo.70050",
