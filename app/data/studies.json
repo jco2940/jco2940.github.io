@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -56,6 +56,33 @@
    "source": "openalex",
    "added": "2026-12-23",
    "titleKo": "통일 후 북한교회 재건을 위한 한국교회의 지원적 역할: 외부인의 제한과 상황화의 주체"
+  },
+  {
+   "id": "doi:10.25055/jksrnt.2026.17.4.182",
+   "title": "Tobacco between Authority and Deprivation: Defectors’ Accounts of Smoking in North Korea",
+   "authors": [
+    "Kwanwook Kim",
+    "Kum Hei Ryu",
+    "Sang Hoon Lee",
+    "Yeol Kim"
+   ],
+   "date": "2026-12-28",
+   "venue": "Journal of the Korean Society for Research on Nicotine and Tobacco",
+   "countries": [
+    "KR",
+    "US"
+   ],
+   "lang": "en",
+   "topics": [
+    "diaspora",
+    "economy",
+    "health",
+    "women"
+   ],
+   "url": "https://doi.org/10.25055/jksrnt.2026.17.4.182",
+   "source": "openalex",
+   "added": "2026-12-30",
+   "titleKo": "권위와 박탈 사이의 담배: 탈북자들의 북한 흡연 경험"
   },
   {
    "id": "openalex:W7254744795",
