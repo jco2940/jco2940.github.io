@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -56,6 +56,26 @@
    "source": "openalex",
    "added": "2026-12-23",
    "titleKo": "통일 후 북한교회 재건을 위한 한국교회의 지원적 역할: 외부인의 제한과 상황화의 주체"
+  },
+  {
+   "id": "doi:10.5281/zenodo.25799186",
+   "title": "Russie / Corée du Nord : comment Pyongyang transforme la guerre en outil de légitimation",
+   "authors": [
+    "Elma Duval"
+   ],
+   "date": "2026-12-28",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "countries": [
+    "FR"
+   ],
+   "lang": "fr",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.5281/zenodo.25799186",
+   "source": "openalex",
+   "added": "2027-01-01",
+   "titleKo": "러시아/북한: 평양은 어떻게 전쟁을 합법화의 도구로 전환하는가"
   },
   {
    "id": "doi:10.25055/jksrnt.2026.17.4.182",
