@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "id": "doi:10.12987/9780300291841-013",
@@ -569,6 +569,27 @@
    "titleKo": "탈북여성의 장기정착 과정에서 나타난 트라우마와 변화: 서술적 현상학적 연구"
   },
   {
+   "id": "doi:10.33728/ijkus.2026.35.2.004",
+   "title": "Adapting Resistance: North Korea’s Human Rights Diplomacy under International Normative Pressure, 2016–2023",
+   "authors": [
+    "Sooyoo Park"
+   ],
+   "date": "2026-12-01",
+   "venue": "International Journal of Korean Unification Studies",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "humanrights",
+    "politics"
+   ],
+   "url": "https://doi.org/10.33728/ijkus.2026.35.2.004",
+   "source": "openalex",
+   "added": "2027-01-02",
+   "titleKo": "저항의 적응: 국제 규범적 압력 하에 있는 북한의 인권 외교(2016~2023년)"
+  },
+  {
    "id": "doi:10.25501/soas.1252906",
    "title": "Between Proletarian Internationalism and Nationalism: China–North Korea Relations during the Cold War Era",
    "authors": [
@@ -621,6 +642,26 @@
    "source": "openalex",
    "added": "2026-12-03",
    "titleKo": "비교 관점에서 본 전술핵무기: 냉전 시기 NATO, 파키스탄, 북한, 우크라이나의 러시아"
+  },
+  {
+   "id": "doi:10.33728/ijkus.2026.35.2.001",
+   "title": "The Effects of the Peaceful Coexistence Policy on North Korea’s Nuclear Development and Escalation Risk",
+   "authors": [
+    "요르단카 알렉산드로바"
+   ],
+   "date": "2026-12-01",
+   "venue": "International Journal of Korean Unification Studies",
+   "countries": [
+    "KR"
+   ],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.33728/ijkus.2026.35.2.001",
+   "source": "openalex",
+   "added": "2027-01-02",
+   "titleKo": "평화공존정책이 북한 핵개발 및 고조위험에 미치는 영향"
   },
   {
    "id": "doi:10.1093/ahr/rhag537",
@@ -816,6 +857,24 @@
    "source": "openalex",
    "added": "2026-11-29",
    "titleKo": "전유에서 조정까지: AI 거버넌스에서 북한, 중국, 한국의 다양한 경로"
+  },
+  {
+   "id": "doi:10.36432/csmkh.61.202611.5",
+   "title": "Historicizing North Korea and the Cold War: Research on North Korean and Cold War History in Critical Studies on Modern Korean History and Perspectives on Contemporary Korean History",
+   "authors": [
+    "Tae Hyun Kim"
+   ],
+   "date": "2026-11-30",
+   "venue": "Critical Studies on Modern Korean History",
+   "countries": [],
+   "lang": "en",
+   "topics": [
+    "politics"
+   ],
+   "url": "https://doi.org/10.36432/csmkh.61.202611.5",
+   "source": "openalex",
+   "added": "2027-01-02",
+   "titleKo": "북한과 냉전의 역사화: 한국근대사 비판적 연구와 한국현대사 관점에서의 북한사와 냉전사 연구"
   },
   {
    "id": "doi:10.18588/202611.00a779",
